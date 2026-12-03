@@ -75,7 +75,7 @@ Most roof repairs in the Bronx cost **$300–$1,200**. A typical 1,000 sq ft fla
 
 ## Who you're hiring
 
-Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing. Owner Marke is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars from 157 reviews. Every job starts with a free inspection with photos and a written, itemized price, usually within 24 hours.
+Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing. Owner Marke is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars from 163 reviews. Every job starts with a free inspection with photos and a written, itemized price, usually within 24 hours.
 
 ## Bronx neighborhoods we serve
 

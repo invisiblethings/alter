@@ -92,7 +92,7 @@ Great Kills uses the same Staten Island prices as the rest of the island. Most r
 - **The owner is on every job.** Marke, the owner, is part of every job, and our own crew does the work.
 - **Leaks found, not guessed.** We trace leaks with an infrared (thermal imaging) camera and show you photos of the source.
 - **Most new roofs in one day.** Tear-off to cleanup, with up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
-- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 157 reviews.
+- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews.
 
 ## Nearby neighborhoods we serve
 

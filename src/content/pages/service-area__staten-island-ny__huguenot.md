@@ -110,7 +110,7 @@ Huguenot uses the same Staten Island prices as the rest of the island. Most roof
 - **The owner on every job.** Marke, the owner, is part of every job, and our own crew does the work.
 - **Leaks traced with infrared.** A thermal imaging camera shows where storm water got in, even when the ceiling still looks dry.
 - **Roofs installed for South Shore weather.** High-wind nailing, algae-resistant shingles and leak barrier where it matters.
-- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 157 reviews. Up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
+- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews. Up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
 
 ## Nearby neighborhoods we serve
 

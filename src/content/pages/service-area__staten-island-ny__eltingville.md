@@ -106,7 +106,7 @@ Eltingville uses the same Staten Island prices as the rest of the island. Most r
 - **The owner on every job.** Marke, the owner, is part of every job, and our own crew does the work.
 - **The whole roof fixed, not just the shingles.** Tear-off, decking, ventilation and flashing, done together.
 - **Leaks traced with infrared.** A thermal imaging camera shows where the water is, and you get photos of the source.
-- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 157 reviews. Up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
+- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews. Up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
 
 ## Nearby neighborhoods we serve
 

@@ -119,6 +119,6 @@ We replace and repair roofs on brownstones, limestone and brick row houses, two-
 
 ## Why Brooklyn townhouse owners hire us
 
-We've replaced hundreds of townhouse, row house and brownstone roofs in Brooklyn, so we know how these buildings are put together: shared walls, parapets, plank decks and roofs that have been patched for decades. Alter Phase Roofing Contracting is family-owned, with 19+ years in roofing. Owner Marke is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars from 157 reviews. New roofs come with GAF system warranties of up to 50 years and up to 25 years on our workmanship, in writing.
+We've replaced hundreds of townhouse, row house and brownstone roofs in Brooklyn, so we know how these buildings are put together: shared walls, parapets, plank decks and roofs that have been patched for decades. Alter Phase Roofing Contracting is family-owned, with 19+ years in roofing. Owner Marke is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars from 163 reviews. New roofs come with GAF system warranties of up to 50 years and up to 25 years on our workmanship, in writing.
 
 **Next step:** call or text (929) 370-1552 for a free townhouse roof inspection anywhere in Brooklyn, or [request your free estimate online](/free-estimate/). Leaking right now? We answer 24/7.

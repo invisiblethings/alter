@@ -1,7 +1,7 @@
 // Real customer reviews, copied unedited (apart from trimming platform
 // labels) from the public Trustindex profile, which aggregates Google, Yelp,
 // HomeAdvisor, Angi and BBB: https://www.trustindex.io/reviews/alterphaseroofing.com
-// Last pulled 2026-11-11. Shown as visible text only; no self-serving Review
+// Last pulled 2026-12-03. Shown as visible text only; no self-serving Review
 // or AggregateRating markup (Google doesn't allow it for a business's own site).
 // Left out: the two critical reviews (kept on the platforms, not hidden there),
 // a reviewer who shares the owner's surname, cross-posted duplicates, and one
@@ -11,14 +11,19 @@ export interface Review { name: string; source: 'Google' | 'Yelp' | 'HomeAdvisor
 
 export const reviewStats = {
   average: '5.0',
-  total: 157,
-  fiveStar: 155,
-  bySource: { Google: 112, Yelp: 22, HomeAdvisor: 16, Angi: 6, BBB: 1 },
+  total: 163,
+  fiveStar: 161,
+  bySource: { Google: 118, Yelp: 22, HomeAdvisor: 16, Angi: 6, BBB: 1 },
   profileUrl: 'https://www.trustindex.io/reviews/alterphaseroofing.com',
-  updated: '2026-11-11',
+  updated: '2026-12-03',
 };
 
 export const reviews: Review[] = [
+  {"name": "Catherine Y.", "source": "Google", "date": "2026-12", "text": "Had a great experience with this company. The brothers are very responsive, kind, informative, and efficient. The pricing was very reasonable and they walked us through the whole repair process. It was a quick fix, they took no more than 20-30 mins, and took photos as well. Will recommend them moving forward, very glad we found them!", "tags": ["repair", "fast", "price", "honest"]},
+  {"name": "Michael", "source": "Google", "date": "2026-11", "text": "I'm very impressed with Alter. They finished the job in one day! Every question I had was answered satisfactorily. Every concern was addressed. Hire them.", "tags": ["oneday"]},
+  {"name": "Joann P.", "source": "Google", "date": "2026-11", "text": "Alter phase roofing was excellent Professional, job was done well, the crew worked until job was completed Cost effective, professional, excellent workmanship You couldn’t ask for more Highly recommended", "tags": ["replacement", "price"]},
+  {"name": "Albina K.", "source": "Google", "date": "2026-11", "text": "We had a wonderful experience with Alter Phase Roofing Contracting! Very professional, reliable, and excellent quality of work. We are extremely happy with the results and highly recommend them!", "tags": []},
+  {"name": "Steven R.", "source": "Google", "date": "2026-11", "text": "A leak repair on an older roof may not be a simple fix, but the first two roofing companies I asked appeared to have invasive and illogical suggestions. Mark at Alter Phase Roofing suggested a much less invasive option and even guaranteed his work to be leak free. We’ve since had two heavy downpours and there isn’t a single drop of water in sight. Thank you Mark, we are very appreciative of your efforts. Looking forward to working with you again in the spring.", "tags": ["repair", "leak", "honest"]},
   {"name": "Roselita K.", "source": "Google", "date": "2026-10", "text": "I highly recommend Alterphase Roofing! From start to finish, the experience was excellent. Their team was professional, knowledgeable, reliable, and attentive to every detail. They took the time to explain everything, answered all my questions, and made sure I felt comfortable throughout the process. It's not easy to find a company that truly cares about its customers and takes pride in its work. I really appreciate their honesty, quality of service, and professionalism. I would definitely recommend Alterphase Roofing to anyone looking for a trustworthy roofing company!", "tags": ["honest"]},
   {"name": "Bryan K.", "source": "Google", "date": "2026-10", "text": "Reasonable price, very quick and efficient 10/10 come here for a good roofing job.", "tags": ["price", "fast"]},
   {"name": "KT", "source": "Google", "date": "2026-10", "text": "Called them up thinking I needed a new roof and gutters. They stopped by the same day, gave me an assessment of everything and it turns out the roof was repairable. They didn't try to pressure me into any unnecessary work. Just simply he gave me a couple of prices depending on what I decided to do. They were able to schedule the job quickly for a few days later and by the middle of the afternoon everything was done and it looks great!", "tags": ["replacement", "repair", "gutters", "honest", "oneday", "fast"]},
