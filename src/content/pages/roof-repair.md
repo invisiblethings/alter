@@ -118,7 +118,7 @@ Repair is usually right when the roof is **under about 15 years old**, the damag
 
 Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing. Owner Marke is part of every job, so the person who quotes your repair is accountable for it, and our own crew does the work. We're rated 5.0 stars across 163 reviews, 118 of them on Google.
 
-We repair roofs in every Staten Island neighborhood, from St. George and Stapleton to [New Springville](/service-area/staten-island-ny/new-springville/), [Eltingville](/service-area/staten-island-ny/eltingville/), Great Kills and [Tottenville](/service-area/staten-island-ny/tottenville/).
+We repair roofs in every Staten Island neighborhood, from [St. George](/service-area/staten-island-ny/st-george/) and [Stapleton](/service-area/staten-island-ny/stapleton/) to [New Springville](/service-area/staten-island-ny/new-springville/), [Eltingville](/service-area/staten-island-ny/eltingville/), Great Kills and [Tottenville](/service-area/staten-island-ny/tottenville/).
 
 **Next step:** call or text (929) 370-1552 for a free inspection. Mon–Fri 8–8, Sat 8–5, emergencies 24/7.
 

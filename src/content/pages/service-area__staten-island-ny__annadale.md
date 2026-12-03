@@ -109,6 +109,6 @@ Annadale uses the same Staten Island prices as the rest of the island: asphalt s
 - **Photos of everything.** You see every roof section, valley and flashing detail we find before you decide.
 - **Credentials you can check.** BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews, based at 61 Appleby Ave on Staten Island.
 
-## Nearby neighborhoods we serve
+## More Staten Island neighborhoods near Annadale
 
-Annadale sits between [Eltingville](/service-area/staten-island-ny/eltingville/) and [Huguenot](/service-area/staten-island-ny/huguenot/). We also work in [Great Kills](/service-area/staten-island-ny/great-kills/), [Tottenville](/service-area/staten-island-ny/tottenville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/) and across [all of Staten Island](/service-area/staten-island-ny/).
+Annadale sits between [Eltingville](/service-area/staten-island-ny/eltingville/) and [Huguenot](/service-area/staten-island-ny/huguenot/). We also work in [Great Kills](/service-area/staten-island-ny/great-kills/), [Tottenville](/service-area/staten-island-ny/tottenville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/) and across [all of Staten Island](/service-area/staten-island-ny/). On the North Shore, see [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/) and [Stapleton](/service-area/staten-island-ny/stapleton/).

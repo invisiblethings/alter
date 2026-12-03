@@ -108,6 +108,6 @@ Eltingville uses the same Staten Island prices as the rest of the island. Most r
 - **Leaks traced with infrared.** A thermal imaging camera shows where the water is, and you get photos of the source.
 - **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews. Up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
 
-## Nearby neighborhoods we serve
+## More Staten Island neighborhoods near Eltingville
 
-Eltingville sits between [Great Kills](/service-area/staten-island-ny/great-kills/) and [Annadale](/service-area/staten-island-ny/annadale/). We also work in [Huguenot](/service-area/staten-island-ny/huguenot/), [Tottenville](/service-area/staten-island-ny/tottenville/), [New Springville](/service-area/staten-island-ny/new-springville/) and across [all of Staten Island](/service-area/staten-island-ny/).
+Eltingville sits between [Great Kills](/service-area/staten-island-ny/great-kills/) and [Annadale](/service-area/staten-island-ny/annadale/). We also work in [Huguenot](/service-area/staten-island-ny/huguenot/), [Tottenville](/service-area/staten-island-ny/tottenville/), [New Springville](/service-area/staten-island-ny/new-springville/) and across [all of Staten Island](/service-area/staten-island-ny/). On the North Shore, see [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/) and [Stapleton](/service-area/staten-island-ny/stapleton/).

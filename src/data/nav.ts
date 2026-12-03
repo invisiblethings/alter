@@ -45,6 +45,9 @@ export const areas: NavLink[] = [
   {
     title: 'Staten Island', url: '/service-area/staten-island-ny/', blurb: 'Home base. Fastest response.',
     children: [
+      { title: 'St. George', url: '/service-area/staten-island-ny/st-george/' },
+      { title: 'Tompkinsville', url: '/service-area/staten-island-ny/tompkinsville/' },
+      { title: 'Stapleton', url: '/service-area/staten-island-ny/stapleton/' },
       { title: 'New Springville', url: '/service-area/staten-island-ny/new-springville/' },
       { title: 'Todt Hill', url: '/service-area/staten-island-ny/todt-hill/' },
       { title: 'Arrochar', url: '/service-area/staten-island-ny/arrochar/' },

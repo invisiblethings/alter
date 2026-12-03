@@ -54,6 +54,8 @@ const facts = [
   { i: 'shield', t: `Up to ${business.warranty.manufacturerYears}-yr warranty`, s: `Plus ${business.warranty.workmanshipYears} yrs on workmanship` },
 ];
 const service = d.service || d.h1.split(':')[0];
+// Neighborhood pages name the neighborhood in their section headings, so each page's H2s are its own.
+const hood = 'neighborhood' in d ? d.neighborhood : undefined;
 ---
 <section class="hero">
   <div class="hero-bg"><img src={d.image || '/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-15.jpg'} alt={d.imageAlt || ''} width="1200" height="800" loading="eager" fetchpriority="high" decoding="async" /></div>
@@ -73,7 +75,7 @@ const service = d.service || d.h1.split(':')[0];
         <li><Icon name="license" /><span>Lic. <strong>#{business.license.number}</strong></span></li>
       </ul>
     </div>
-    <QuoteWizard id="pg" service={d.wizard} />
+    <QuoteWizard id="pg" service={d.wizard} {...(hood ? { title: `Get your free ${hood} roof estimate` } : {})} />
   </div>
 </section>
 
@@ -97,7 +99,7 @@ const service = d.service || d.h1.split(':')[0];
   <section class="sec dark price-sec" id="prices" aria-labelledby="prices-h">
     <div class="wrap">
       <div class="head-split" data-reveal>
-        <div><span class="kicker">Real prices, not "call for a quote"</span><h2 id="prices-h">What {service.toLowerCase()} costs{d.area && d.area !== 'New York City' ? ` ${d.area === 'Staten Island' ? 'on' : 'in'} ${d.area}` : ''}</h2></div>
+        <div><span class="kicker">Real prices, not "call for a quote"</span><h2 id="prices-h">{hood ? `${hood} roof prices: repairs and new roofs` : <>What {service.toLowerCase()} costs{d.area && d.area !== 'New York City' ? ` ${d.area === 'Staten Island' ? 'on' : 'in'} ${d.area}` : ''}</>}</h2></div>
         <p class="lead">Averages from our own jobs. Your exact price comes in writing after a free inspection.</p>
       </div>
       {d.prices.length > 0 && <div data-reveal><PriceTables kinds={d.prices} area={d.area} /></div>}
@@ -123,7 +125,7 @@ const service = d.service || d.h1.split(':')[0];
   <section class="sec" aria-labelledby="pj-h">
     <div class="wrap">
       <div class="head-split" data-reveal>
-        <div><span class="kicker">Recent work</span><h2 id="pj-h">Recent projects{d.area ? ` in ${d.area}` : ''}</h2></div>
+        <div><span class="kicker">Recent work</span><h2 id="pj-h">{hood ? `Recent Staten Island roofs near ${hood}` : `Recent projects${d.area ? ` in ${d.area}` : ''}`}</h2></div>
         <p class="lead">Our own crew on our own jobs. No stock photos.</p>
       </div>
       <div class="mosaic">
@@ -135,19 +137,19 @@ const service = d.service || d.h1.split(':')[0];
   </section>
 )}
 
-<Process />
-<Reviews limit={6} tags={reviewTags} title={d.area && d.area !== 'New York City' ? `What ${d.area} customers say` : 'What our customers say'} />
+<Process {...(hood ? { title: `How a ${hood} roof job works, start to finish` } : {})} />
+<Reviews limit={6} tags={reviewTags} title={hood ? `Hiring a roofer in ${hood}? Read our reviews first` : d.area && d.area !== 'New York City' ? `What ${d.area} customers say` : 'What our customers say'} />
 
 {d.faq.length > 0 && (
   <section class="sec bone">
     <div class="wrap faq-split">
       <div data-reveal>
         <span class="kicker">FAQ</span>
-        <h2>{service}: your questions, answered</h2>
+        <h2>{hood ? `Roofing in ${hood}: your questions, answered` : `${service}: your questions, answered`}</h2>
         <p class="lead">Don't see yours? Call or text and you'll talk to someone who actually works on roofs.</p>
         <a class="btn btn-lg" href={telHref}><Icon name="phone" /> {business.phone}</a>
       </div>
-      <div data-reveal data-reveal-d="1"><Faq items={d.faq} title={`${service}: common questions`} bare /></div>
+      <div data-reveal data-reveal-d="1"><Faq items={d.faq} title={hood ? `${hood} roofing: common questions` : `${service}: common questions`} bare /></div>
     </div>
   </section>
 )}
@@ -175,7 +177,7 @@ const service = d.service || d.h1.split(':')[0];
   <nav class="sec related-sec" aria-labelledby="rel-h">
     <div class="wrap">
       <div class="head-split" data-reveal>
-        <div><span class="kicker">Keep exploring</span><h2 id="rel-h">Related services and guides</h2></div>
+        <div><span class="kicker">Keep exploring</span><h2 id="rel-h">{hood ? `Roofing services and guides for ${hood} homes` : 'Related services and guides'}</h2></div>
       </div>
       <div class="rel-grid">
         {related.map((r) => (
@@ -189,7 +191,7 @@ const service = d.service || d.h1.split(':')[0];
   </nav>
 )}
 
-<FinalCta service={d.wizard} />
+<FinalCta service={d.wizard} {...(hood ? { title: `Get an honest answer about your ${hood} roof.` } : {})} />
 {d.trackingPhone && (
   <script is:inline define:vars={{ shown: d.trackingPhone, digits: d.trackingPhone.replace(/\D/g, '') }}>
     // Ads landing page: show the campaign's tracking number everywhere.

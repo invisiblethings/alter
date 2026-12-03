@@ -94,6 +94,6 @@ Great Kills uses the same Staten Island prices as the rest of the island. Most r
 - **Most new roofs in one day.** Tear-off to cleanup, with up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
 - **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews.
 
-## Nearby neighborhoods we serve
+## More Staten Island neighborhoods near Great Kills
 
-We work all over Staten Island from our base at 61 Appleby Ave. See our pages for [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/), or [all of Staten Island](/service-area/staten-island-ny/).
+We work all over Staten Island from our base at 61 Appleby Ave. See our pages for [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/), [Stapleton](/service-area/staten-island-ny/stapleton/), [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/), or [all of Staten Island](/service-area/staten-island-ny/).

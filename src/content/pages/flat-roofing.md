@@ -103,7 +103,7 @@ Our own crew, not subcontractors. Owner Marke is part of every job.
 
 Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing. We're a GAF Master Elite® contractor, BBB Accredited, and rated 5.0 stars across 163 reviews, 118 of them on Google. New flat roofs come with up to 50-year manufacturer and up to 25-year workmanship warranties, in writing.
 
-We work on flat roofs in every neighborhood, from St. George and Rosebank to New Dorp, [Eltingville](/service-area/staten-island-ny/eltingville/) and [Tottenville](/service-area/staten-island-ny/tottenville/). For stores and larger buildings, see [commercial roofing](/commercial-roofing/).
+We work on flat roofs in every neighborhood, from [St. George](/service-area/staten-island-ny/st-george/) and Rosebank to New Dorp, [Eltingville](/service-area/staten-island-ny/eltingville/) and [Tottenville](/service-area/staten-island-ny/tottenville/). For stores and larger buildings, see [commercial roofing](/commercial-roofing/).
 
 **Next step:** call or text (929) 370-1552 for a free inspection with photos. You'll usually have a written estimate within 24 hours.
 

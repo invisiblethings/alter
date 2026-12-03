@@ -92,7 +92,7 @@ Manufacturer system warranties plus our own workmanship warranty, in writing.
 
 Alter Phase Roofing Contracting is family-owned, with 19+ years in roofing. Owner Marke is part of every job, and the work is done by our own crew, not subcontractors. We're a GAF Master Elite® contractor, BBB Accredited, and rated 5.0 stars across 163 reviews, 118 of them on Google.
 
-We work in St. George, Port Richmond, [New Springville](/service-area/staten-island-ny/new-springville/), Travis, Dongan Hills, New Dorp, [Great Kills](/service-area/staten-island-ny/great-kills/) and everywhere in between.
+We work in [St. George](/service-area/staten-island-ny/st-george/), Port Richmond, [New Springville](/service-area/staten-island-ny/new-springville/), Travis, Dongan Hills, New Dorp, [Great Kills](/service-area/staten-island-ny/great-kills/) and everywhere in between.
 
 **Next step:** call (929) 370-1552 to book a roof inspection with photos. You'll usually have a written estimate within 24 hours. Office hours are Mon–Fri 8–8 and Sat 8–5; emergencies 24/7.
 

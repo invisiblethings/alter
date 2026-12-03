@@ -112,6 +112,6 @@ Huguenot uses the same Staten Island prices as the rest of the island. Most roof
 - **Roofs installed for South Shore weather.** High-wind nailing, algae-resistant shingles and leak barrier where it matters.
 - **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews. Up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
 
-## Nearby neighborhoods we serve
+## More Staten Island neighborhoods near Huguenot
 
-Huguenot sits next to [Annadale](/service-area/staten-island-ny/annadale/), a short drive from [Eltingville](/service-area/staten-island-ny/eltingville/) and [Tottenville](/service-area/staten-island-ny/tottenville/). We also work in [Great Kills](/service-area/staten-island-ny/great-kills/), [Arrochar](/service-area/staten-island-ny/arrochar/) and across [all of Staten Island](/service-area/staten-island-ny/).
+Huguenot sits next to [Annadale](/service-area/staten-island-ny/annadale/), a short drive from [Eltingville](/service-area/staten-island-ny/eltingville/) and [Tottenville](/service-area/staten-island-ny/tottenville/). We also work in [Great Kills](/service-area/staten-island-ny/great-kills/), [Arrochar](/service-area/staten-island-ny/arrochar/) and across [all of Staten Island](/service-area/staten-island-ny/). On the North Shore, see [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/) and [Stapleton](/service-area/staten-island-ny/stapleton/).

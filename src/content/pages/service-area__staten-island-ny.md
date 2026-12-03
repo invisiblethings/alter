@@ -77,13 +77,13 @@ South and East Shore homes take the brunt of nor'easters. Wind-rated shingles an
 
 ## Staten Island neighborhoods we serve
 
-**North Shore:** St. George, Tompkinsville, Stapleton, Clifton, Rosebank, Port Richmond, West Brighton, Livingston, Mariners Harbor, Elm Park, Westerleigh, Castleton Corners.
+**North Shore:** [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/), [Stapleton](/service-area/staten-island-ny/stapleton/), Clifton, Rosebank, Port Richmond, West Brighton, Livingston, Mariners Harbor, Elm Park, Westerleigh, Castleton Corners.
 
 **Mid-Island:** Grymes Hill, Silver Lake, [Todt Hill](/service-area/staten-island-ny/todt-hill/), Emerson Hill, Dongan Hills, Grant City, Midland Beach, South Beach, [Arrochar](/service-area/staten-island-ny/arrochar/), New Dorp, Oakwood, Bulls Head, [New Springville](/service-area/staten-island-ny/new-springville/), Willowbrook, Heartland Village.
 
 **South Shore:** [Great Kills](/service-area/staten-island-ny/great-kills/), Bay Terrace, [Eltingville](/service-area/staten-island-ny/eltingville/), Arden Heights, [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/), Prince's Bay, Woodrow, Rossville, Charleston, Pleasant Plains, [Tottenville](/service-area/staten-island-ny/tottenville/), Travis.
 
-See our neighborhood pages for [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Great Kills](/service-area/staten-island-ny/great-kills/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/).
+See our neighborhood pages for [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/), [Stapleton](/service-area/staten-island-ny/stapleton/), [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Great Kills](/service-area/staten-island-ny/great-kills/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/).
 
 ## Why Staten Island hires us
 
