@@ -71,7 +71,7 @@ Active leak or storm damage? We answer 24/7 and stop the water the same day.
 
 ## What Staten Island weather does to a roof
 
-Nor'easters peel shingles, especially near the water in South Beach, Midland Beach and Great Kills. Salt air wears out flashing and metal faster on the East and South Shores. Freeze-thaw winters crack sealants and open seams on flat-roofed extensions. Heavy summer storms find every weak spot at once.
+Nor'easters peel shingles, especially near the water in South Beach, Midland Beach and [Great Kills](/service-area/staten-island-ny/great-kills/). Salt air wears out flashing and metal faster on the East and South Shores. Freeze-thaw winters crack sealants and open seams on flat-roofed extensions. Heavy summer storms find every weak spot at once.
 
 That's why we inspect the whole roof, not just the stain on your ceiling, and why we recommend wind-rated architectural shingles and install new flashing on every replacement.
 
@@ -89,6 +89,6 @@ That's why we inspect the whole roof, not just the stain on your ceiling, and wh
 
 Most homeowners want a number before anything else, so the price table below shows our real ranges for shingle and sloped roofs. For a closer estimate, read the [roof replacement cost guide](/roof-replacement-guide-nyc/) or the [roof leak repair cost guide](/cost-to-repair-roof-leak/), or ask for a free inspection.
 
-**Next step:** call or text (929) 370-1552. We're open Mon–Fri 8–8 and Sat 8–5, and we answer emergencies 24/7. We work in every neighborhood, from St. George and West Brighton to New Springville, Annadale and Tottenville.
+**Next step:** call or text (929) 370-1552. We're open Mon–Fri 8–8 and Sat 8–5, and we answer emergencies 24/7. We work in every neighborhood, from St. George and West Brighton to [New Springville](/service-area/staten-island-ny/new-springville/), [Annadale](/service-area/staten-island-ny/annadale/) and [Tottenville](/service-area/staten-island-ny/tottenville/).
 
 We also serve [Brooklyn](/service-area/brooklyn-ny/), [Manhattan](/service-area/manhattan-ny/) and [Queens](/service-area/queens-ny/).

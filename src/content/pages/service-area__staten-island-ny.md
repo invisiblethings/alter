@@ -81,9 +81,9 @@ South and East Shore homes take the brunt of nor'easters. Wind-rated shingles an
 
 **Mid-Island:** Grymes Hill, Silver Lake, [Todt Hill](/service-area/staten-island-ny/todt-hill/), Emerson Hill, Dongan Hills, Grant City, Midland Beach, South Beach, [Arrochar](/service-area/staten-island-ny/arrochar/), New Dorp, Oakwood, Bulls Head, [New Springville](/service-area/staten-island-ny/new-springville/), Willowbrook, Heartland Village.
 
-**South Shore:** [Great Kills](/service-area/staten-island-ny/great-kills/), Bay Terrace, Eltingville, Arden Heights, Annadale, Huguenot, Prince's Bay, Woodrow, Rossville, Charleston, Pleasant Plains, [Tottenville](/service-area/staten-island-ny/tottenville/), Travis.
+**South Shore:** [Great Kills](/service-area/staten-island-ny/great-kills/), Bay Terrace, [Eltingville](/service-area/staten-island-ny/eltingville/), Arden Heights, [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/), Prince's Bay, Woodrow, Rossville, Charleston, Pleasant Plains, [Tottenville](/service-area/staten-island-ny/tottenville/), Travis.
 
-See our neighborhood pages for [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Great Kills](/service-area/staten-island-ny/great-kills/) and [Tottenville](/service-area/staten-island-ny/tottenville/).
+See our neighborhood pages for [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Great Kills](/service-area/staten-island-ny/great-kills/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/).
 
 ## Why Staten Island hires us
 

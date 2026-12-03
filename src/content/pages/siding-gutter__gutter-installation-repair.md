@@ -73,7 +73,7 @@ Gutters and downspouts cleared by hand, downspouts flushed with water to make su
 
 ## Why gutters fail on Staten Island homes
 
-Heavy summer storms dump more water than undersized gutters can carry. Every fall, leaves from tree-lined streets in Westerleigh, Todt Hill, Dongan Hills and Huguenot clog them. Winter ice adds weight and pulls hangers loose. On two-families and attached townhouses, one downspout often has to handle too much roof. Each of these has a fix, and it's usually cheaper than the water damage it prevents.
+Heavy summer storms dump more water than undersized gutters can carry. Every fall, leaves from tree-lined streets in Westerleigh, [Todt Hill](/service-area/staten-island-ny/todt-hill/), Dongan Hills and [Huguenot](/service-area/staten-island-ny/huguenot/) clog them. Winter ice adds weight and pulls hangers loose. On two-families and attached townhouses, one downspout often has to handle too much roof. Each of these has a fix, and it's usually cheaper than the water damage it prevents.
 
 ## Straight answers before you call
 

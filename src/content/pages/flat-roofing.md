@@ -51,7 +51,7 @@ Flat roofs don't fail at random. On Staten Island homes, almost every leak we tr
 - **Penetrations** like vent pipes, exhaust fans and AC lines
 - **Blisters and splits** in older modified bitumen or tar roofs
 
-Salt air and wind near the water in South Beach, Midland Beach and Great Kills, and freeze-thaw cycles all winter, speed all of this up. Water can travel a long way under a flat roof before it shows up inside, so we scan the roof with an infrared (thermal imaging) camera to see where wet insulation is hiding. We find the real entry point, which is often several feet from the stain on your ceiling, and repair it with materials that match your existing roof. Most of these repairs cost $400–$1,200. See our full [roof leak repair cost guide](/cost-to-repair-roof-leak/) for more detail.
+Salt air and wind near the water in South Beach, Midland Beach and [Great Kills](/service-area/staten-island-ny/great-kills/), and freeze-thaw cycles all winter, speed all of this up. Water can travel a long way under a flat roof before it shows up inside, so we scan the roof with an infrared (thermal imaging) camera to see where wet insulation is hiding. We find the real entry point, which is often several feet from the stain on your ceiling, and repair it with materials that match your existing roof. Most of these repairs cost $400–$1,200. See our full [roof leak repair cost guide](/cost-to-repair-roof-leak/) for more detail.
 
 Water coming in right now? Call our [24/7 emergency line](/roof-repair/emergency-service/) at (929) 370-1552.
 
@@ -103,7 +103,7 @@ Our own crew, not subcontractors. Owner Marke is part of every job.
 
 Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing. We're a GAF Master Elite® contractor, BBB Accredited, and rated 5.0 stars across 163 reviews, 118 of them on Google. New flat roofs come with up to 50-year manufacturer and up to 25-year workmanship warranties, in writing.
 
-We work on flat roofs in every neighborhood, from St. George and Rosebank to New Dorp, Eltingville and Tottenville. For stores and larger buildings, see [commercial roofing](/commercial-roofing/).
+We work on flat roofs in every neighborhood, from St. George and Rosebank to New Dorp, [Eltingville](/service-area/staten-island-ny/eltingville/) and [Tottenville](/service-area/staten-island-ny/tottenville/). For stores and larger buildings, see [commercial roofing](/commercial-roofing/).
 
 **Next step:** call or text (929) 370-1552 for a free inspection with photos. You'll usually have a written estimate within 24 hours.
 

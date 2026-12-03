@@ -29,7 +29,7 @@ modified: "2026-10-26"
 
 ### [Staten Island](/service-area/staten-island-ny/)
 
-Home base. Every neighborhood from St. George to Tottenville, with the fastest response.
+Home base. Every neighborhood from St. George to [Tottenville](/service-area/staten-island-ny/tottenville/), with the fastest response.
 
 ### [Brooklyn](/service-area/brooklyn-ny/)
 

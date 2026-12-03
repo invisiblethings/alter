@@ -90,4 +90,4 @@ Todt Hill uses the same Staten Island prices as the rest of the island. Most roo
 
 ## Nearby neighborhoods we serve
 
-We work all over Staten Island from our base at 61 Appleby Ave. See our pages for [New Springville](/service-area/staten-island-ny/new-springville/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Great Kills](/service-area/staten-island-ny/great-kills/) and [Tottenville](/service-area/staten-island-ny/tottenville/), or [all of Staten Island](/service-area/staten-island-ny/).
+We work all over Staten Island from our base at 61 Appleby Ave. See our pages for [New Springville](/service-area/staten-island-ny/new-springville/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Great Kills](/service-area/staten-island-ny/great-kills/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/), or [all of Staten Island](/service-area/staten-island-ny/).

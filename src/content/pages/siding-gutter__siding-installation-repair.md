@@ -60,7 +60,7 @@ Old siding removed, sheathing checked and repaired, and new siding and trim inst
 
 ## What Staten Island weather does to siding
 
-Nor'easters drive rain sideways, straight into any loose panel or gap at a window. Salt air near the water in South Beach, Midland Beach and Great Kills is hard on trim and fasteners. Freeze-thaw winters make old vinyl brittle, so it cracks when something hits it. On colonials, high-ranches and two-families, the tall wall faces take the most wind.
+Nor'easters drive rain sideways, straight into any loose panel or gap at a window. Salt air near the water in South Beach, Midland Beach and [Great Kills](/service-area/staten-island-ny/great-kills/) is hard on trim and fasteners. Freeze-thaw winters make old vinyl brittle, so it cracks when something hits it. On colonials, high-ranches and two-families, the tall wall faces take the most wind.
 
 ## Straight answers before you call
 
@@ -88,4 +88,4 @@ Because we're a roofing company first, we pay attention to where siding meets th
 
 Alter Phase Roofing Contracting is a family-owned contractor based on Staten Island, with 19+ years in roofing. We're licensed by NYC DCWP (#2129904-DCWP), fully insured, BBB Accredited and rated 5.0 stars across 163 reviews, 118 of them on Google. Our work comes with a written workmanship warranty.
 
-**Next step:** call or text (929) 370-1552 for a free estimate. Mon–Fri 8–8, Sat 8–5. We work across the Island, from Port Richmond and West Brighton to Great Kills, Annadale and Tottenville.
+**Next step:** call or text (929) 370-1552 for a free estimate. Mon–Fri 8–8, Sat 8–5. We work across the Island, from Port Richmond and West Brighton to Great Kills, [Annadale](/service-area/staten-island-ny/annadale/) and [Tottenville](/service-area/staten-island-ny/tottenville/).

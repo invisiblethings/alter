@@ -48,7 +48,7 @@ Chimney flashing is one of the most common leak points on Staten Island homes. W
 
 ### Missing or damaged shingles
 
-Nor'easters lift and tear shingles, especially on exposed homes near the water in South Beach, Midland Beach and Great Kills. We replace them and reseal the area around them.
+Nor'easters lift and tear shingles, especially on exposed homes near the water in South Beach, Midland Beach and [Great Kills](/service-area/staten-island-ny/great-kills/). We replace them and reseal the area around them.
 
 ### Valleys
 

@@ -66,8 +66,8 @@ Once the roof is dry and safe, we make the permanent repair. If the roof is beyo
 
 ## Common Staten Island roofing emergencies
 
-- **Wind damage** from nor'easters and summer storms: missing shingles, peeled flat-roof membrane, loose metal edges. Homes near the water in South Beach, Midland Beach, Oakwood and Great Kills take the hardest hits.
-- **Fallen trees and branches** on wooded streets in Todt Hill, Westerleigh and Huguenot
+- **Wind damage** from nor'easters and summer storms: missing shingles, peeled flat-roof membrane, loose metal edges. Homes near the water in South Beach, Midland Beach, Oakwood and [Great Kills](/service-area/staten-island-ny/great-kills/) take the hardest hits.
+- **Fallen trees and branches** on wooded streets in [Todt Hill](/service-area/staten-island-ny/todt-hill/), Westerleigh and [Huguenot](/service-area/staten-island-ny/huguenot/)
 - **Sudden leaks** around chimneys, vents and [skylights](/residential-roofing/skylight-installation-repair/)
 - **Ponding and drain backups** on [flat roofs](/flat-roofing/) over rear extensions and garages after heavy rain
 - **Ice dams** forcing meltwater under shingles in winter

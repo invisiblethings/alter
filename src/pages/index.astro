@@ -83,13 +83,16 @@ const projects = [
   { img: '/wp-content/uploads/2025/04/New-roof-replacement-in-Staten-Island.jpg', t: 'New roof replacement', w: 'Staten Island, NY' },
 ];
 
+// Neighborhoods that have their own page link to it (from the Areas menu).
+const hoodUrl = Object.fromEntries((areas.find((a) => a.title === 'Staten Island')?.children || []).map((c) => [c.title, c.url]));
 const shores = [
   { n: 'North Shore', l: ['St. George', 'Stapleton', 'Rosebank', 'Port Richmond', 'West Brighton', 'Westerleigh', 'Castleton Corners'] },
   { n: 'Mid-Island', l: ['Todt Hill', 'Dongan Hills', 'Grant City', 'New Dorp', 'Bulls Head', 'New Springville', 'Travis'] },
-  { n: 'East Shore', l: ['South Beach', 'Midland Beach', 'Oakwood', 'Bay Terrace'] },
+  { n: 'East Shore', l: ['Arrochar', 'South Beach', 'Midland Beach', 'Oakwood', 'Bay Terrace'] },
   { n: 'South Shore', l: ['Great Kills', 'Eltingville', 'Annadale', 'Huguenot', "Prince's Bay", 'Rossville', 'Tottenville'] },
 ];
 import CallButton from '../components/CallButton.astro';
+import { areas } from '../data/nav';
 ---
 <Base title={title} description={description} path="/" image="/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-15.jpg" imageAlt={`The ${business.name} crew on a Staten Island roof`} schema={schema} preloadImage={hero.src}>
   <section class="hero home">
@@ -251,7 +254,7 @@ import CallButton from '../components/CallButton.astro';
     <div class="wrap">
       <div class="head-split" data-reveal>
         <div><span class="kicker">Local knowledge</span><h2 id="homes-h">We know Staten Island roofs, house by house.</h2></div>
-        <p class="lead">From high-ranches in New Springville to colonials on Todt Hill and townhouses in Annadale, every type of home has its own weak spots. We know where to look.</p>
+        <p class="lead">From high-ranches in <a href="/service-area/staten-island-ny/new-springville/">New Springville</a> to colonials on <a href="/service-area/staten-island-ny/todt-hill/">Todt Hill</a> and townhouses in <a href="/service-area/staten-island-ny/annadale/">Annadale</a>, every type of home has its own weak spots. We know where to look.</p>
       </div>
       <div class="homes">
         {homes.map((h, i) => (
@@ -332,7 +335,7 @@ import CallButton from '../components/CallButton.astro';
       </div>
       <div class="shores" data-reveal>
         {shores.map((s) => (
-          <div><h3>{s.n}</h3><p>{s.l.join(' · ')}</p></div>
+          <div><h3>{s.n}</h3><p>{s.l.map((n, i) => <>{i > 0 && ' · '}{hoodUrl[n] ? <a href={hoodUrl[n]}>{n}</a> : n}</>)}</p></div>
         ))}
       </div>
       <p class="also" data-reveal>

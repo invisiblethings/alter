@@ -144,7 +144,7 @@ On a pitched roof, we match the shingle brand, style and color as closely as pos
 
 ## Why skylights leak on Staten Island homes
 
-Wind-driven rain from nor'easters pushes water into any gap in the flashing. Freeze-thaw winters crack sealant around the frame. Salt air near the water in South Beach, Midland Beach and Great Kills rusts metal flashing faster. And some skylights were installed with caulk instead of a real flashing kit, which works for a few years and then fails.
+Wind-driven rain from nor'easters pushes water into any gap in the flashing. Freeze-thaw winters crack sealant around the frame. Salt air near the water in South Beach, Midland Beach and [Great Kills](/service-area/staten-island-ny/great-kills/) rusts metal flashing faster. And some skylights were installed with caulk instead of a real flashing kit, which works for a few years and then fails.
 
 ## Your questions, answered straight
 
