@@ -5,6 +5,8 @@ import ServiceView from '../components/ServiceView.astro';
 import PostView from '../components/PostView.astro';
 import GuideHybridView from '../components/GuideHybridView.astro';
 import LeakCostView from '../components/LeakCostView.astro';
+import BoroughCostView from '../components/BoroughCostView.astro';
+import { bkImages } from '../data/brooklynCost';
 import { leakImages } from '../data/leakGuide';
 import { replaceImages } from '../data/replaceGuide';
 import SimpleView from '../components/SimpleView.astro';
@@ -52,6 +54,7 @@ const schema = pageGraph({
   neighborhood: 'neighborhood' in d ? d.neighborhood : undefined,
   hasMap: 'map' in d && d.map ? d.map.link : undefined,
   images: 'layout' in d && d.layout === 'leak' ? Object.values(leakImages).map((i) => i.src)
+    : 'layout' in d && d.layout === 'borough-cost' ? [bkImages.types.src, bkImages.boroughs.src, bkImages.drivers.src]
     : d.path === '/roof-replacement-guide-nyc/' ? [d.image, ...Object.values(replaceImages).map((i) => i.src)].filter(Boolean) as string[]
     : 'figures' in d && d.figures.length ? d.figures.map((f) => f.src) : undefined,
   serviceName: 'service' in d ? d.service : undefined,
@@ -61,6 +64,7 @@ const schema = pageGraph({
 <Base title={d.seoTitle} description={d.description} path={d.path} image={d.image} imageAlt={d.imageAlt} noindex={d.noindex}
   ogType={t === 'post' ? 'article' : 'website'} published={d.published} modified={d.modified} schema={schema} bare={t === 'landing'}>
   {t === 'post' && 'layout' in d && d.layout === 'leak' ? <LeakCostView entry={entry as PostEntry} html={html} crumbs={crumbs} headings={headings} />
+    : t === 'post' && 'layout' in d && d.layout === 'borough-cost' ? <BoroughCostView entry={entry as PostEntry} html={html} crumbs={crumbs} headings={headings} />
     : t === 'post' && 'layout' in d && d.layout === 'hybrid' ? <GuideHybridView entry={entry as PostEntry} html={html} crumbs={crumbs} headings={headings} />
     : t === 'post' ? <PostView entry={entry as PostEntry} html={html} crumbs={crumbs} headings={headings} />
     : t === 'landing' ? <LandingView entry={entry as PageEntry} html={html} />

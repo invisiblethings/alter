@@ -73,6 +73,24 @@ TOWNHOUSE = {
     ),
 }
 
+BROOKLYN = {
+    'brooklyn-roof-replacement-cost-by-building-type.jpg': (
+        'Roof replacement cost in Brooklyn by building type (2026)',
+        'What a new roof costs in Brooklyn in 2026, with tear-off: row house flat roof (600-800 sq ft) $3,900-$13,600, brownstone (1,000 sq ft) $6,500-$17,000, two- or three-family (1,200 sq ft) $7,800-$20,400, detached house shingle roof (1,500 sq ft) $4,500-$15,000. Most roof repairs $300-$1,200. Average prices from Alter Phase Roofing Contracting jobs.',
+        ['brownstone roof replacement cost', 'row house roof cost', 'flat roof replacement cost Brooklyn', 'infographic'],
+    ),
+    'brooklyn-roof-cost-vs-other-nyc-boroughs.jpg': (
+        'Brooklyn roof replacement cost vs. other NYC boroughs (2026)',
+        'Cost to replace a 1,000 sq ft flat roof in 2026: Manhattan $8,000-$22,000+, Brooklyn $6,500-$17,000, Bronx $6,000-$16,000, Queens $5,500-$15,000, Staten Island $5,000-$13,000. Brooklyn runs about 30% above Staten Island.',
+        ['NYC roof cost by borough', 'Brooklyn vs Manhattan roof cost', 'chart'],
+    ),
+    'what-drives-roof-replacement-cost-brooklyn.jpg': (
+        '7 things that set the price of a Brooklyn roof',
+        'What drives roof replacement cost in Brooklyn: old layers to tear off, rotted deck boards, drainage and tapered insulation, parapets and coping, party-wall flashing, access and hoisting, and permits and approvals.',
+        ['roof cost factors', 'parapet flashing', 'party wall', 'infographic'],
+    ),
+}
+
 GUIDES = [
     ('public/images/guides/roof-leak-repair-cost', '/cost-to-repair-roof-leak/',
      ['roof leak repair', 'roof leak repair cost', 'NYC roofing', 'Staten Island roofer', BRAND], LEAK),
@@ -80,6 +98,8 @@ GUIDES = [
      ['roof replacement cost NYC', 'roof replacement NYC', 'new roof cost', 'NYC roofing', BRAND], REPLACE),
     ('public/images/guides/brooklyn-townhouse-roof', '/service-area/brooklyn-ny/townhouse-roof-replacement/',
      ['townhouse roof replacement', 'townhouse roof repair Brooklyn', 'Brooklyn roofer', BRAND], TOWNHOUSE),
+    ('public/images/guides/brooklyn-roof-cost', '/roof-replacement-cost-in-brooklyn-ny/',
+     ['roof replacement cost Brooklyn', 'new roof cost Brooklyn', 'Brooklyn roofer', BRAND], BROOKLYN),
 ]
 
 for folder, page, base_kw, images in GUIDES:
