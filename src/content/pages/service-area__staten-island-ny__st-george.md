@@ -42,7 +42,7 @@ faq:
   - q: "Do you work in St. George?"
     a: "Yes. We repair and replace roofs across St. George (ZIP 10301), from the homes on Hamilton Avenue, St. Marks Place and Westervelt Avenue to the apartment buildings and storefronts near the ferry terminal and Richmond Terrace. We answer emergency leak calls 24/7."
   - q: "Do I need landmark approval to replace my roof in the St. George historic district?"
-    a: "Homes in the St. George/New Brighton Historic District can need Landmarks Preservation Commission approval for roof work that is visible from the street, such as changing the material or the color. We check what your building needs before work starts and prepare the paperwork when it applies."
+    a: "It depends on whether the roof can be seen from the street. The Landmarks Preservation Commission lists replacing a flat roofing system as work that doesn't need its permit, but changing visible pitched roofing on a home in the St. George/New Brighton Historic District can. We check what your building needs and prepare the paperwork when it applies."
   - q: "Can you work with our co-op or condo board?"
     a: "Yes. Boards usually ask for a scope of work, certificates of insurance naming the building and the managing agent, and a contractor application. We prepare those documents and plan the work around building rules, so allow a few weeks for board approval."
   - q: "How much does a new roof cost in St. George?"
@@ -95,7 +95,7 @@ St. George uses the same Staten Island prices as the rest of the island. Most ro
 
 ## Why St. George owners and boards hire Alter Phase Roofing Contracting
 
-- **Older homes done right.** 19+ years in roofing, with flashing and ventilation rebuilt properly, not covered over.
+- **Older homes done right.** Our owner has 19+ years in roofing, with flashing and ventilation rebuilt properly, not covered over.
 - **Paperwork handled.** Board documents, insurance certificates and landmark approvals when they apply.
 - **The owner on every job.** Marke, the owner, is part of every job, and our own crew does the work.
 - **Leaks traced with infrared.** A thermal imaging camera shows where water is getting in, with photos of the source.

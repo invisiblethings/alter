@@ -27,7 +27,7 @@ const guides: BoroughGuide[] = [
     points: [
       'Materials go up through the building or by hoist, and sidewalks may need protection, which is why Manhattan costs the most.',
       'Co-op and condo boards need a scope of work, insurance certificates and a contractor application: we prepare them for you.',
-      'Full roof deck replacements can trigger Local Laws 92/94 (solar or green roof requirements); we check before you sign.',
+      'Replacing the whole roof deck or assembly can trigger Local Laws 92/94 (solar or green roof requirements); we check before you sign.',
     ],
     link: { url: '/service-area/manhattan-ny/', label: 'Roofing in Manhattan' },
   },
@@ -38,7 +38,7 @@ const guides: BoroughGuide[] = [
     points: [
       'Attached buildings share walls, so parapet and neighbor flashing is where most of the skill (and leaks) are.',
       'No driveways: debris goes into a permitted street container or straight onto a truck, itemized in your estimate.',
-      'Brownstones in landmark districts may need Landmarks Preservation Commission sign-off before work starts.',
+      'In landmark districts, visible work on parapets, cornices or pitched roofs can need Landmarks approval; replacing a flat roof usually doesn’t.',
     ],
     link: { url: '/service-area/brooklyn-ny/roof-replacement/', label: 'Roof replacement in Brooklyn' },
   },
@@ -60,7 +60,7 @@ const guides: BoroughGuide[] = [
     points: [
       'Shared walls mean careful flashing where your roof meets your neighbors’, so water can’t find its way between buildings.',
       'Street staging and debris haul-away are planned before the job and itemized in your estimate.',
-      'Flat roofs here are a good fit for white TPO, which also meets NYC cool-roof rules.',
+      'Flat roofs here are a good fit for white TPO, which meets NYC’s cool-roof rule without a coating.',
     ],
     link: { url: '/service-area/bronx-ny/', label: 'Roofing in the Bronx' },
   },
@@ -108,8 +108,9 @@ export const verdicts = [
 
 // Permit check: any "yes" on a permit question means a DOB permit is likely.
 export const permitQuestions = [
-  { id: 'deck', t: 'Will the roof deck (the boards or plywood under the roofing) be replaced, or are you changing the roof type?', permit: true },
-  { id: 'commercial', t: 'Is it a commercial or mixed-use building?', permit: true },
-  { id: 'landmark', t: 'Is the building landmarked or in a historic district?', permit: true, note: 'Landmarks Preservation Commission approval may also be needed.' },
+  { id: 'deck', t: 'Will any of the roof deck (the boards or plywood under the roofing) be replaced?', permit: true },
+  { id: 'insulation', t: 'Will insulation be added to meet the energy code?', permit: true, note: 'Not sure? We check this for you when we price the roof.' },
+  { id: 'structure', t: 'Is the shape or structure of the roof changing?', permit: true },
+  { id: 'landmark', t: 'Is the building landmarked or in a historic district?', permit: false, note: 'Replacing a flat roof usually needs no Landmarks permit. Visible pitched roofing, parapets and cornices can.' },
   { id: 'board', t: 'Is it a co-op or condo?', permit: false, note: 'Board approval is needed even without a DOB permit; allow 2–8 weeks.' },
 ];

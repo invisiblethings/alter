@@ -44,7 +44,7 @@ faq:
   - q: "What's the best flat roof for a Brooklyn brownstone?"
     a: "EPDM is the most cost-effective and very common on row homes. TPO's white surface keeps top-floor apartments cooler and helps meet NYC cool-roof rules. Modified bitumen is best if you use the roof or have equipment on it. We recommend based on your building and budget."
   - q: "Do I need a permit to replace a flat roof in Brooklyn?"
-    a: "Like-for-like covering replacement often doesn't need a DOB permit, but changing the roofing system, replacing the deck, commercial buildings and work triggering Local Laws 92/94 do. Landmarked buildings may also need LPC approval. We check and file when required."
+    a: "Often not. NYC doesn't require a DOB permit to replace roofing and insulation above the roof deck, unless the energy code calls for added insulation. Replacing any of the deck or sheathing does need one. In historic districts, the Landmarks Preservation Commission lists replacing a flat roofing system as work that doesn't need its permit, but parapet, cornice or other visible work can. We check and file when required."
   - q: "Can I put solar panels or a roof deck on my flat roof?"
     a: "Yes. Flat roofs are ideal for solar and roof decks, but the roof should be in good condition first. Replacing an aging roof before installing solar avoids paying to remove and reinstall panels later."
   - q: "Why does water pond on my flat roof?"

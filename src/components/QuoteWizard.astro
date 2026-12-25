@@ -80,6 +80,7 @@ const needs = [
 <script>
   import { leadThen } from '../lib/track';
   import { fillContext } from '../lib/leadContext';
+  import { checkFields, sendFailed } from '../lib/leadForm';
   document.querySelectorAll<HTMLElement>('[data-wizard]').forEach((w) => {
     const form = w.querySelector('form')!;
     const steps = [...w.querySelectorAll<HTMLFieldSetElement>('[data-step]')];
@@ -100,7 +101,7 @@ const needs = [
       submit.hidden = n !== steps.length - 1;
       if (focus) steps[n].querySelector<HTMLElement>('input:not([type=hidden])')?.focus({ preventScroll: true });
     };
-    const valid = () => [...steps[i].querySelectorAll<HTMLInputElement>('input[required]')].every((el) => el.reportValidity());
+    const valid = () => checkFields(steps[i].querySelectorAll<HTMLInputElement>('input[required]'));
     next.addEventListener('click', () => { if (valid()) show(i + 1); });
     back.addEventListener('click', () => show(i - 1));
     steps[0].querySelectorAll<HTMLInputElement>('input[name=service]').forEach((r) => r.addEventListener('change', () => {
@@ -124,7 +125,7 @@ const needs = [
         leadThen({ event: 'generate_lead', form_name: 'estimate', page_path: location.pathname });
       } catch {
         submit.disabled = false;
-        status.textContent = 'Sorry, that didn’t go through. Please call (929) 370-1552 and we’ll help right away.';
+        status.textContent = sendFailed();
       }
     });
   });

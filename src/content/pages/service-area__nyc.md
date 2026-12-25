@@ -15,7 +15,7 @@ area: "New York City"
 prices: ["boroughs", "flat", "pitched"]
 image: "/wp-content/uploads/2024/04/NYC-Roofs-From-Above.jpg"
 imageAlt: "Aerial view of New York City rooftops"
-answer: "Alter Phase Roofing Contracting is a family-owned NYC roofing contractor based on Staten Island and serving Staten Island, Brooklyn, Manhattan, Queens and the Bronx. Most NYC roof repairs cost $300–$1,200 and full replacements $10,000–$30,000+, depending on the borough, roof type and access."
+answer: "Alter Phase Roofing Contracting is a family-owned NYC roofing contractor based on Staten Island and serving Staten Island, Brooklyn, Manhattan, Queens and the Bronx. Most NYC roof repairs cost $300–$1,200 and full replacements $5,500–$30,000+, depending on the size, borough, roof type and access."
 related:
   - "/service-area/staten-island-ny/"
   - "/service-area/brooklyn-ny/"
@@ -28,7 +28,7 @@ faq:
   - q: "Which parts of NYC do you serve?"
     a: "We're based on Staten Island and work across Staten Island, Brooklyn, Manhattan, Queens and the Bronx."
   - q: "How much does a new roof cost in NYC?"
-    a: "Most NYC roof replacements cost $10,000–$30,000+. A 1,000 sq ft flat roof ranges from about $5,000–$13,000 on Staten Island to $8,000–$22,000+ in Manhattan. Our NYC cost guide breaks it down by material and borough."
+    a: "Most NYC roof replacements cost $5,500–$30,000+. A 1,000 sq ft flat roof ranges from about $5,000–$13,000 on Staten Island to $8,000–$22,000+ in Manhattan. Our NYC cost guide breaks it down by material and borough."
   - q: "Are you licensed to work in New York City?"
     a: "Yes. We hold an active NYC Department of Consumer and Worker Protection Home Improvement Contractor license (#2129904-DCWP) and are fully insured."
   - q: "Do you handle NYC roofing permits?"
@@ -61,11 +61,11 @@ Row houses and two- and three-family homes with flat roofs, plus shingle-roofed 
 
 **A licensed contractor.** NYC requires a DCWP Home Improvement Contractor license for residential work; ours is #2129904-DCWP. Only licensed contractors can file DOB permits.
 
-**The right permit decision.** Like-for-like reroofing often doesn't need a permit, but deck replacement, roof-type changes, commercial roofs and some full replacements do. Read more in our [NYC roof replacement guide](/roof-replacement-guide-nyc/).
+**The right permit decision.** NYC doesn't require a permit for roofing work above the deck unless the energy code calls for added insulation; replacing the deck does need one ([DOB rule 101-14](https://www.nyc.gov/assets/buildings/rules/1_RCNY_101-14.pdf)). Read more in our [NYC roof replacement guide](/roof-replacement-guide-nyc/).
 
-**Code-compliant materials.** Most new and replacement low-slope roofs need a reflective cool-roof surface, and full replacements can trigger Local Laws 92/94 sustainable roofing zones.
+**Code-compliant materials.** NYC sets minimum reflectance for new and replacement roofs ([Building Code 1504.9](https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter15_RoofsRooftopsWBwm.pdf)), and replacing an entire roof deck or roof assembly can trigger Local Laws 92/94 sustainable roofing zones ([DOB bulletin](https://www.nyc.gov/assets/buildings/bldgs_bulletins/bb_2019-010.pdf)).
 
-**A written contract.** NYC consumer protection rules require written contracts for home improvement work. Ours itemize materials, labor, disposal and permits.
+**A written contract.** NYC [requires a written contract](https://www.nyc.gov/site/dca/consumers/shopping-services-home-improvement.page) for home improvement work. Ours itemize materials, labor, disposal and permits.
 
 ## Services across NYC
 

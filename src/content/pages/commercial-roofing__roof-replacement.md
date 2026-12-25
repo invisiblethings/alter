@@ -30,9 +30,9 @@ faq:
   - q: "Should we tear off the old roof or recover it?"
     a: "A recover over the existing roof can be allowed when there's only one layer and the insulation is dry. If the insulation is wet or there are already several layers, a full tear-off is required and is the better long-term investment."
   - q: "What are Local Laws 92 and 94?"
-    a: "They are NYC laws from 2019 that can require a sustainable roofing zone, such as solar panels or a green roof, on new roofs and certain full replacements. Whether they apply depends on the building and the scope. We check before you sign and plan for it."
+    a: "NYC laws from 2019. When a project replaces an entire existing roof deck or roof assembly, they can require a sustainable roofing zone: solar panels, a green roof or both. New membrane and insulation over the existing deck is a different scope. We check which applies before you sign."
   - q: "Does a white TPO roof really save energy?"
-    a: "A reflective roof absorbs much less heat than a dark one. That helps keep top floors cooler in summer and eases the load on rooftop AC. NYC's cool-roof rules require reflective surfaces on most low-slope roofs for that reason."
+    a: "A reflective roof absorbs much less heat than a dark one. That helps keep top floors cooler in summer and eases the load on rooftop AC. NYC's building code sets minimum reflectance for new and replacement roofs, and the strictest numbers are for low-slope roofs."
   - q: "Can we repair instead of replacing?"
     a: "Often, yes, if the insulation is mostly dry and the problems are local. A commercial roof inspection with photos shows which situation you're in, and we'll price both when it's close."
 modified: "2026-10-27"
@@ -81,7 +81,7 @@ Compare them all on our [flat roofing](/flat-roofing/) page.
 
 ## Why Staten Island owners hire us
 
-Alter Phase Roofing Contracting is family-owned, based on Staten Island, with 19+ years in roofing. Owner Marke is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP) and fully insured. Certificates of insurance are available before work starts.
+Alter Phase Roofing Contracting is family-owned, based on Staten Island. Owner Marke has 19+ years in roofing and is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP) and fully insured. Certificates of insurance are available before work starts.
 
 **Next step:** call (929) 370-1552 to book an inspection. You'll usually have a written scope and price within 24 hours.
 

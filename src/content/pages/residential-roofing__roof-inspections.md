@@ -103,6 +103,6 @@ Licensed by NYC DCWP (#2129904-DCWP), insured, a GAF Master Elite® contractor a
 
 ## Book your free inspection
 
-Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing and a 5.0-star rating across 163 reviews (118 on Google). Call or text (929) 370-1552, Mon–Fri 8–8 or Sat 8–5. Managing a commercial property or HOA? See [commercial roof inspections](/commercial-roofing/roof-inspection/).
+Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island with a 5.0-star rating across 163 reviews (118 on Google). Call or text (929) 370-1552, Mon–Fri 8–8 or Sat 8–5. Managing a commercial property or HOA? See [commercial roof inspections](/commercial-roofing/roof-inspection/).
 
 We also serve [Brooklyn](/service-area/brooklyn-ny/), [Manhattan](/service-area/manhattan-ny/) and [Queens](/service-area/queens-ny/).

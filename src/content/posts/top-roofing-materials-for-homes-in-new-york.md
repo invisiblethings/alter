@@ -82,7 +82,7 @@ When comparing quotes, ask which product line (not just which brand) is included
 1. **Roof type:** pitched roofs get shingles, metal, slate or tile; flat roofs get a membrane.
 2. **How long you'll stay:** under 15 years, shingles usually win on value; longer, consider metal.
 3. **Building and neighborhood:** landmarked buildings may need specific materials; heavy materials need a structural check.
-4. **Energy:** a white TPO roof keeps top floors cooler and meets NYC cool-roof rules.
+4. **Energy and code:** a white TPO roof keeps top floors cooler and meets NYC's [minimum roof reflectance](https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter15_RoofsRooftopsWBwm.pdf). Black membranes need a reflective surface, and shingles have a lower minimum of their own.
 5. **Budget:** see real prices in our [NYC roof replacement cost guide](/roof-replacement-guide-nyc/).
 
 Not sure? We'll inspect your roof, explain the options that fit your house, and give you prices for each, with no upselling. [Request a free estimate](/free-estimate/).

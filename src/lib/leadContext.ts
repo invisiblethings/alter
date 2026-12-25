@@ -2,7 +2,9 @@
 // right before a lead form is sent. The visit data is saved by the small
 // script in Base.astro: apr_src (localStorage, 30 days) holds the latest ad or
 // campaign visit, apr_pv / apr_st (sessionStorage) count pages and time.
-const read = (s: Storage, k: string) => { try { return s.getItem(k); } catch { return null; } };
+// Reading window.localStorage itself throws when a browser blocks storage, so it is only touched inside the try.
+const read = (s: () => Storage, k: string) => { try { return s().getItem(k); } catch { return null; } };
+const local = () => localStorage, session = () => sessionStorage;
 
 function source(s: any): string {
   if (s.gclid) return 'Google Ads';
@@ -26,10 +28,15 @@ function device(): string {
   return `${type} · ${os} · ${browser}`;
 }
 
+// Extra details only: whatever goes wrong here must never stop a lead from being sent.
 export function fillContext(form: HTMLFormElement) {
+  try { fill(form); } catch {}
+}
+
+function fill(form: HTMLFormElement) {
   let s: any = {};
-  try { s = JSON.parse(read(localStorage, 'apr_src') || '{}') || {}; } catch {}
-  const start = +(read(sessionStorage, 'apr_st') || 0);
+  try { s = JSON.parse(read(local, 'apr_src') || '{}') || {}; } catch {}
+  const start = +(read(session, 'apr_st') || 0);
   const mins = start ? Math.max(0, Math.round((Date.now() - start) / 60000)) : 0;
   const set = (name: string, value: string) => { const el = form.querySelector<HTMLInputElement>(`input[name="${name}"]`); if (el) el.value = value; };
   set('source', source(s));
@@ -40,6 +47,6 @@ export function fillContext(form: HTMLFormElement) {
   set('first_referrer', s.ref || '');
   set('device', device());
   set('screen', `${screen.width}×${screen.height}`);
-  set('pages_viewed', read(sessionStorage, 'apr_pv') || '1');
+  set('pages_viewed', read(session, 'apr_pv') || '1');
   set('time_on_site', mins < 1 ? 'under 1 min' : `${mins} min`);
 }

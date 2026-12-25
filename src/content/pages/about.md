@@ -2,10 +2,10 @@
 path: "/about/"
 template: company
 seoTitle: "About Us | Family-Owned Staten Island Roofers | Alter Phase"
-description: "Family-owned Staten Island roofing contractor with 19+ years in roofing. Owner Marke is on every job. GAF Master Elite®, BBB accredited, NYC licensed."
+description: "Family-owned Staten Island roofing contractor. Owner Marke has 19+ years in roofing and is on every job. GAF Master Elite®, BBB accredited, NYC licensed."
 kicker: "About us"
 h1: "A family-owned roofing company where the owner is on every job"
-intro: "Alter Phase Roofing Contracting is a local, family-owned roofing contractor based on Staten Island. We've been in roofing for 19+ years, and we still run the business the way we started it: honest advice, careful work, and our name on every roof."
+intro: "Alter Phase Roofing Contracting is a local, family-owned roofing contractor based on Staten Island. Our owner, Marke, has 19+ years in roofing, and we still run the business the way we started it: honest advice, careful work, and our name on every roof."
 image: "/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-15.jpg"
 imageAlt: "The Alter Phase Roofing Contracting crew on a roof in Staten Island"
 answer: "Alter Phase Roofing Contracting is a family-owned roofing contractor based on Staten Island, NY, serving Staten Island, Brooklyn, Manhattan, Queens and the Bronx. Owner Marke is part of every job. The company is a GAF Master Elite® contractor, BBB accredited, and licensed by NYC DCWP (#2129904-DCWP)."
@@ -13,7 +13,7 @@ faq:
   - q: "Who owns Alter Phase Roofing Contracting?"
     a: "The company is family-owned and run by Marke, who is part of every job it does."
   - q: "How long have you been in business?"
-    a: "Our team has 19+ years of experience in roofing."
+    a: "Our owner, Marke, has 19+ years of experience in roofing."
   - q: "Do you use subcontractors?"
     a: "Your roof is installed by our own crew, with the owner involved from the first inspection to the final walkthrough."
   - q: "What certifications do you have?"
@@ -50,7 +50,7 @@ Property protected, neighbors considered, and the site left cleaner than we foun
 - **BBB Accredited** business
 - **NYC DCWP Home Improvement Contractor** license #2129904-DCWP
 - **Fully insured**, with certificates of insurance available on request
-- **Warranties:** up to 50 years on materials and up to 25 years on workmanship
+- **Warranties:** up to 50 years on GAF shingle systems and up to 25 years on workmanship
 
 ## Where we work
 

@@ -1,0 +1,12 @@
+<script>
+  // Highlight the jump-nav chip for the section in view (cost guides).
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.gh-jump a')];
+  const map = new Map(links.map((a) => [a.hash.slice(1), a]));
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    links.forEach((a) => a.classList.remove('on'));
+    const a = map.get(e.target.id) || map.get(e.target.getAttribute('aria-labelledby') || '');
+    if (a) { a.classList.add('on'); const bar = a.closest('.wrap')!; bar.scrollTo({ left: a.offsetLeft - bar.clientWidth / 2 + a.offsetWidth / 2, behavior: 'smooth' }); }
+  }), { rootMargin: '-40% 0px -55% 0px' });
+  map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el.closest('section') || el); });
+</script>

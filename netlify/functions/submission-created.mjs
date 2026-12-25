@@ -32,6 +32,16 @@ function section(title, rows) {
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;table-layout:fixed">${body}</table>`;
 }
 
+// A link to one of our own pages from a form field. Anything that isn't a plain
+// path on this site is shown as text, so a fake lead can't put a bad link in the email.
+function sitePath(v) {
+  const s = typeof v === 'string' ? v : '';
+  try { const u = new URL(s, SITE); return s.startsWith('/') && u.origin === SITE ? u : null; } catch { return null; }
+}
+function siteLink(v) {
+  const u = sitePath(v);
+  return u ? link(u.href, u.pathname) : esc(v);
+}
 const link = (href, text) => `<a href="${esc(href)}" style="color:#0b4fa8">${esc(text)}</a>`;
 
 export function buildEmail(p) {
@@ -74,9 +84,9 @@ export function buildEmail(p) {
     row('Campaign', d.campaign),
     row('Keyword', d.keyword),
     row('Google Ads click', d.gclid ? 'Yes (gclid recorded)' : ''),
-    row('First page', null, d.landing_page ? link(SITE + d.landing_page, d.landing_page.split('?')[0]) : ''),
+    row('First page', null, d.landing_page ? siteLink(d.landing_page) : ''),
     row('Came from', d.first_referrer),
-    row('Form sent from', null, page ? link(SITE + page, page) : ''),
+    row('Form sent from', null, page ? siteLink(page) : ''),
   ])}
   ${section('Device & visit', [
     row('Device', d.device),
@@ -96,7 +106,7 @@ export function buildEmail(p) {
     d.details && `Details: ${d.details}`, d.estimated_range && `Price shown: ${d.estimated_range}`,
     d.message && `Message: ${d.message}`, '',
     `Source: ${d.source || ''}`, d.campaign && `Campaign: ${d.campaign}`, d.keyword && `Keyword: ${d.keyword}`,
-    d.landing_page && `First page: ${d.landing_page.split('?')[0]}`, page && `Form sent from: ${page}`, '',
+    d.landing_page && `First page: ${String(d.landing_page).split('?')[0]}`, page && `Form sent from: ${page}`, '',
     d.device && `Device: ${d.device} (${d.screen || ''})`, ip && `IP: ${ip}`,
     d.pages_viewed && `Pages viewed: ${d.pages_viewed}`, d.time_on_site && `Time on site: ${d.time_on_site}`,
     `Received: ${when}`,

@@ -6,7 +6,7 @@
 // result so it says something useful before (or without) JavaScript.
 import Icon from './Icon.astro';
 import LeadContextFields from './LeadContextFields.astro';
-import { materials, boroughs, repairs, money, range } from '../data/costs';
+import { materials, boroughs, repairs, money, range, MIN_SHINGLE_ROOF } from '../data/costs';
 import { telHref, business } from '../data/business';
 
 interface Props { heading?: 'h2' | 'h3'; title?: string; home?: 'detached' | 'semi' | 'attached' | 'flat' }
@@ -14,7 +14,7 @@ const { heading = 'h2', title = 'What will a new roof on your home cost?', home:
 const H = heading;
 const si = boroughs[0];
 const factors = Object.fromEntries(boroughs.map((b) => [b.name, (b.low + b.high) / (si.low + si.high)]));
-const data = { materials: materials.map(({ id, name, type, low, high, life }) => ({ id, name, type, low, high, life })), factors };
+const data = { materials: materials.map(({ id, name, type, low, high, life }) => ({ id, name, type, low, high, life })), factors, min: MIN_SHINGLE_ROOF };
 const round = (n: number) => Math.round(n / 100) * 100;
 // Typical roof areas we see on Staten Island homes (sloped roof surface, sq ft).
 const homes = [
@@ -38,7 +38,7 @@ const defSize = startHome.size;
   <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
   <div class="est-form">
     <H class="est-title">{title}</H>
-    <p class="muted est-sub">Based on what our Staten Island customers actually paid in 2026. Three taps, no email needed.</p>
+    <p class="muted est-sub">An estimate calculated from our 2026 price per square foot. Three taps, no email needed.</p>
     <fieldset class="group">
       <legend><span class="n">1</span> Your home</legend>
       <div class="home-pick">
@@ -69,7 +69,7 @@ const defSize = startHome.size;
   </div>
   <div class="est-out">
     <span class="lbl">Your estimated price, installed</span>
-    <span class="val" data-val aria-live="polite">{money(round(def.low * defSize))} – {money(round(def.high * defSize))}</span>
+    <span class="val" data-val aria-live="polite">{money(round(Math.max(def.low * defSize, def.type === 'pitched' ? MIN_SHINGLE_ROOF : 0)))} – {money(round(def.high * defSize))}</span>
     <span class="meta" data-meta>{def.name} · {defSize.toLocaleString('en-US')} sq ft · Staten Island · lasts {def.life}</span>
     <ul class="est-incl">
       <li><Icon name="check" /> Tear-off, cleanup and disposal</li>
@@ -96,6 +96,7 @@ const defSize = startHome.size;
 <script>
   import { leadThen } from '../lib/track';
   import { fillContext } from '../lib/leadContext';
+  import { checkFields, sendFailed } from '../lib/leadForm';
   document.querySelectorAll<HTMLFormElement>('form[data-est]').forEach((el) => {
     const d = JSON.parse(el.dataset.est!);
     const f = el.querySelector<HTMLElement>('.est-form')!;
@@ -117,9 +118,12 @@ const defSize = startHome.size;
       const m = d.materials.find((x: any) => x.id === sel.value);
       const s = +size.value;
       const b = (f.querySelector('input[name=borough]:checked') as HTMLInputElement).value;
-      const k = d.factors[b];
+      const pitched = m.type === 'pitched';
+      const k = pitched ? 1 : d.factors[b]; // borough difference applies to flat roofs only
+      const min = pitched ? d.min : 0;
       sizeOut.textContent = s.toLocaleString('en-US') + ' sq ft';
-      val.textContent = `${money(m.low * s * k)} – ${money(m.high * s * k)}`;
+      const lo = Math.max(m.low * s * k, min), hi = Math.max(m.high * s * k, min);
+      val.textContent = hi > lo ? `${money(lo)} – ${money(hi)}` : `About ${money(lo)}`;
       meta.textContent = `${m.name} · ${s.toLocaleString('en-US')} sq ft · ${b} · lasts ${m.life}`;
       const homeLabel = home.closest('label')?.textContent?.trim() || '';
       out('job').value = `New roof: ${m.name}`;
@@ -137,7 +141,7 @@ const defSize = startHome.size;
 
     el.addEventListener('submit', async (e) => {
       e.preventDefault();
-      if (![...el.querySelectorAll<HTMLInputElement>('input[required]')].every((i) => i.reportValidity())) return;
+      if (!checkFields(el.querySelectorAll<HTMLInputElement>('input[required]'))) return;
       const status = el.querySelector('.form-status')!;
       const btn = el.querySelector<HTMLButtonElement>('[data-submit]')!;
       btn.disabled = true; status.textContent = '';
@@ -149,7 +153,7 @@ const defSize = startHome.size;
         leadThen({ event: 'generate_lead', form_name: 'calculator', job: out('job').value, estimated_range: out('range').value, page_path: location.pathname });
       } catch {
         btn.disabled = false;
-        status.textContent = 'Sorry, that didn’t go through. Please call us and we’ll help right away.';
+        status.textContent = sendFailed();
       }
     });
   });

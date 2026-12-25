@@ -89,9 +89,9 @@ ${areaLines}
 
 ## Prices (NYC, ${COSTS_UPDATED.slice(0, 7)})
 
-Job averages from our own work; the exact price is confirmed in writing after a free inspection.
+Our average prices (the Bronx range and totals by roof size are estimates); the exact price is confirmed in writing after a free inspection.
 
-- Roof replacement (typical home): ${range(typicalReplacement.low, typicalReplacement.high)}+
+- Roof replacement, small to large home: ${range(typicalReplacement.low, typicalReplacement.high)}+
 - Asphalt shingle roof replacement: $${shingle.low}–$${shingle.high} per sq ft installed (lasts ${shingle.life})
 ${flat.map((m) => `- ${m.name} flat roof: $${m.low}–$${m.high} per sq ft installed (lasts ${m.life})`).join('\n')}
 - New flat roof, about 1,000 sq ft, by borough: ${boroughs.map((b) => `${b.name} ${money(b.low)}–${money(b.high)}`).join('; ')}

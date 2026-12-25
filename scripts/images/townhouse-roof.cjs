@@ -52,7 +52,7 @@ const cost = `
 </style>
 <div class="head"><span class="kick">Brooklyn townhouse roofs · 2026</span>
 <h1>Townhouse roof replacement cost in Brooklyn</h1>
-<p class="sub">Full flat roof replacement with tear-off, from our average prices on hundreds of Brooklyn townhouse, row house and brownstone roofs.</p></div>
+<p class="sub">Full flat roof replacement with tear-off. Estimates by roof size, from our average Brooklyn price.</p></div>
 <div class="grid">${sizes.map((x) => `<div class="sz"><div><h2>${x.s.toLocaleString('en-US')} sq ft roof</h2><p>${x.t} · ${x.d}</p></div><b>${$(x.s * 6.5)}–${$(x.s * 17)}</b></div>`).join('')}</div>
 <div class="note"><span><small>Most townhouse roof repairs</small><strong>$400–$1,200</strong></span><em>Free inspection<br>Written price in 24 hrs</em></div>`;
 

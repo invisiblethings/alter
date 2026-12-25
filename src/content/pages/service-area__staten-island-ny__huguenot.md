@@ -56,7 +56,7 @@ faq:
   - q: "Are gutter guards worth it in Huguenot?"
     a: "On a tree-shaded lot, usually yes. Clogged gutters overflow behind the fascia, rot the roof edge and help ice dams form in winter. Guards keep leaves out so the gutters keep draining. Ask about our current gutter guard offer when you book a roof replacement."
   - q: "How much does a new roof cost in Huguenot?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island: about $4,500–$15,000 for a 1,500 sq ft roof and $6,000–$20,000 for a 2,000 sq ft roof. You get an exact written price after a free inspection."
+    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island: about $5,500–$15,000 for a 1,500 sq ft roof and $6,000–$20,000 for a 2,000 sq ft roof. You get an exact written price after a free inspection."
 published: "2026-11-24"
 modified: "2026-11-25"
 ---
@@ -102,7 +102,7 @@ Older houses may have several layers of roofing and worn flashing. Newer homes f
 
 ## What a roof costs in Huguenot
 
-Huguenot uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and storm- or tree-damaged sections that need decking replaced cost **$1,500–$3,500**. Asphalt shingle roofs cost **$3–$10 per sq ft** installed, about **$4,500–$15,000 for a 1,500 sq ft roof**. You get an itemized price in writing, usually within 24 hours of a free inspection. See [what a roof leak repair costs](/cost-to-repair-roof-leak/) or the full [roof replacement cost guide](/roof-replacement-guide-nyc/).
+Huguenot uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and storm- or tree-damaged sections that need decking replaced cost **$1,500–$3,500**. Asphalt shingle roofs cost **$3–$10 per sq ft** installed, about **$5,500–$15,000 for a 1,500 sq ft roof**. You get an itemized price in writing, usually within 24 hours of a free inspection. See [what a roof leak repair costs](/cost-to-repair-roof-leak/) or the full [roof replacement cost guide](/roof-replacement-guide-nyc/).
 
 ## Why Huguenot homeowners call Alter Phase Roofing Contracting
 

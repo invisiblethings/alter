@@ -48,7 +48,7 @@ faq:
   - q: "Can you repair the roof on an older Tottenville house?"
     a: "Yes. Older homes often have steeper roofs, dormers and chimneys, and the flashing around them is where leaks start. We repair what can be saved and tell you honestly when a section needs replacing."
   - q: "How much does a new roof cost in Tottenville?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island, and most full replacements land between $10,000 and $30,000. Steep or complex roofs cost more. You get an exact written price after a free inspection."
+    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island, and most full replacements land between $5,500 and $30,000, depending mostly on size. Steep or complex roofs cost more. You get an exact written price after a free inspection."
 published: "2026-11-11"
 modified: "2026-11-11"
 ---
@@ -78,7 +78,7 @@ Some of Tottenville's houses are much older, with steep roofs, dormers, porches 
 
 ## What a roof costs in Tottenville
 
-Tottenville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$10,000 and $30,000**. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
+Tottenville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$5,500 and $30,000**, depending mostly on size. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
 
 ## Why Tottenville homeowners call Alter Phase Roofing Contracting
 

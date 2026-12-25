@@ -16,6 +16,8 @@ area: "Staten Island"
 wizard: "Gutters / siding / skylight"
 prices: ["skylights"]
 image: "/wp-content/uploads/2024/04/Skylight-Services-Alter-Phase-Roofing.jpg"
+heroImage: "/wp-content/uploads/2025/04/AlterPhaseRoofing-BG-Home.webp"
+heroAlt: "Asphalt shingle roof with ridges, valleys and vents seen from above"
 imageAlt: "Skylight installed in a shingle roof by Alter Phase Roofing Contracting"
 answer: "Skylight repair on Staten Island typically costs <strong>$450–$1,500</strong>, replacing a skylight <strong>$2,000–$5,300</strong>, and a new installation <strong>$2,500–$6,000</strong>. Most skylight leaks come from failed flashing or seals, not the glass. If the glass is fogged between the panes, the unit needs replacing. If you don't want the skylight anymore, we can remove it and roof over the opening, priced in writing after a free inspection."
 related:
@@ -166,7 +168,7 @@ If your roof is due for [replacement](/residential-roofing/roof-replacement/) in
 
 ## Who you're hiring
 
-Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing. Owner Marke is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars across 163 reviews, 118 of them on Google. Repairs come with a written workmanship warranty.
+Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island. Owner Marke has 19+ years in roofing and is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars across 163 reviews, 118 of them on Google. Repairs come with a written workmanship warranty.
 
 For full cost detail on leak repairs, see our [roof leak repair cost guide](/cost-to-repair-roof-leak/).
 

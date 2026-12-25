@@ -84,4 +84,4 @@ Every attic is different, so we price ventilation work in writing after a free i
 
 ## Why homeowners call Alter Phase Roofing Contracting
 
-We're a family-owned roofer based at 61 Appleby Ave on Staten Island, with 19+ years in roofing. Owner Marke is part of every job and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP) and rated 5.0 stars from 163 reviews. We serve Staten Island, Brooklyn, Queens, Manhattan and the Bronx.
+We're a family-owned roofer based at 61 Appleby Ave on Staten Island. Owner Marke has 19+ years in roofing and is part of every job and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP) and rated 5.0 stars from 163 reviews. We serve Staten Island, Brooklyn, Queens, Manhattan and the Bronx.

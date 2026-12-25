@@ -11,7 +11,7 @@ intro: "Flat roofs on row homes and brownstones, shingle roofs on houses. We ins
 highlights:
   - "Free inspection with photos, written price in 24 hours"
   - "Most roof replacements done in a single day"
-  - "Up to 50-year material and 25-year workmanship warranties"
+  - "Up to 50-year GAF shingle and 25-year workmanship warranties"
 service: "Roof repair and replacement"
 area: "Brooklyn"
 wizard: "Roof leak / repair"
@@ -43,7 +43,7 @@ modified: "2026-10-29"
 - **We climb up and look.** No drone photos or guesses from the street. You get pictures of what we find.
 - **Honest advice.** If a repair will do, that's what we quote. No pressure, no "sign today" pricing.
 - **One-day roofs.** Most roof replacements are torn off, installed and cleaned up in a single day.
-- **Warranties in writing.** Up to 50 years from the manufacturer and up to 25 years on our workmanship.
+- **Warranties in writing.** Up to 50 years from GAF on shingle roof systems and up to 25 years on our workmanship.
 - **Owner on every job.** A family-owned company with our own crew, not subcontractors.
 - **Clean job sites.** Your property protected with tarps, and debris gone before we leave.
 

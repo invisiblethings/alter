@@ -10,7 +10,7 @@ h1: "Roof replacement on Staten Island, starting at $5,500"
 intro: "Every roof is different, so we inspect yours for free and send a written, itemized price within 24 hours. No pushy sales, no surprise fees."
 highlights:
   - "Most roofs replaced in a single day"
-  - "Up to 50-year material and 25-year workmanship warranties"
+  - "Up to 50-year GAF shingle and 25-year workmanship warranties"
   - "GAF Master Elite® installer, licensed and insured"
 service: "Roof replacement"
 area: "Staten Island"

@@ -59,9 +59,11 @@ const skills = ['Asphalt shingles', 'Flat roofing (EPDM, TPO, mod-bit)', 'Flashi
 </section>
 
 <script>
+  import { checkFields } from '../lib/leadForm';
   document.querySelectorAll<HTMLFormElement>('[data-ja]').forEach((f) => {
     f.addEventListener('submit', async (e) => {
       e.preventDefault();
+      if (!checkFields(f.querySelectorAll<HTMLInputElement>('input[required]:not([type=radio])'))) return;
       const status = f.querySelector('.form-status')!;
       const btn = f.querySelector<HTMLButtonElement>('[data-submit]')!;
       btn.disabled = true; status.textContent = '';

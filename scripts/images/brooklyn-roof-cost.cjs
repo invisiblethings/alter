@@ -45,12 +45,12 @@ const page = (body) => `<!doctype html><html><head><meta charset="utf-8"><style>
 const bar = (lo, hi, max) => `<div class="track"><div class="bar" style="left:${(lo / max) * 100}%;width:${((hi - lo) / max) * 100}%"></div></div>`;
 
 
-// 1. Cost by building type (Brooklyn flat roofs $6.50–$17 per sq ft; detached shingle homes at base $3–$10).
+// 1. Cost by building type (Brooklyn flat roofs $6.50–$17 per sq ft; detached shingle homes at $3–$10, $5,500 minimum).
 const types = [
   { t: 'Row house', d: 'Flat roof, about 600–800 sq ft', p: '$3,900–$13,600' },
   { t: 'Brownstone', d: 'Flat roof, about 1,000 sq ft', p: '$6,500–$17,000' },
   { t: 'Two- or three-family', d: 'Flat roof, about 1,200 sq ft', p: '$7,800–$20,400' },
-  { t: 'Detached house', d: 'Shingle roof, about 1,500 sq ft', p: '$4,500–$15,000' },
+  { t: 'Detached house', d: 'Shingle roof, about 1,500 sq ft', p: '$5,500–$15,000' },
 ];
 const typeCard = `
 <style>
@@ -62,7 +62,7 @@ const typeCard = `
 </style>
 <div class="head"><span class="kick">Brooklyn roof replacement · 2026</span>
 <h1>What a new roof costs in Brooklyn</h1>
-<p class="sub">Full replacement with tear-off, by type of building. Average prices from our own Brooklyn jobs.</p></div>
+<p class="sub">Full replacement with tear-off. Estimates by roof size, from our average Brooklyn price.</p></div>
 <div class="grid">${types.map((x) => `<div class="bt"><div><h2>${x.t}</h2><p>${x.d}</p></div><b>${x.p}</b></div>`).join('')}</div>
 <div class="note"><span><small>Most Brooklyn roof repairs</small><strong>$300–$1,200</strong></span><em>Free inspection<br>Written price in 24 hrs</em></div>`;
 
@@ -80,7 +80,7 @@ const borCard = `
 <h1>Brooklyn roof prices vs. the other boroughs</h1>
 <p class="sub">Brooklyn runs about 30% above Staten Island: attached buildings, no driveways and street-only access add labor.</p></div>
 <div class="rows" style="gap:30px">${bor.map((b) => `<div class="row${b.hl ? ' hl' : ''}"><div class="t">${b.n}<span>${$(b.lo)}–${$(b.hi)}${b.n === 'Manhattan' ? '+' : ''}</span></div>${bar(b.lo, b.hi, 24000)}</div>`).join('')}</div>
-<div class="note"><span><small>Brooklyn, typical 1,000 sq ft flat roof</small><strong>$6,500–$17,000</strong></span><em>Average prices from<br>our own jobs</em></div>`;
+<div class="note"><span><small>Brooklyn, typical 1,000 sq ft flat roof</small><strong>$6,500–$17,000</strong></span><em>Bronx range is<br>an estimate</em></div>`;
 
 // 3. What drives the price of a Brooklyn roof.
 const drivers = [

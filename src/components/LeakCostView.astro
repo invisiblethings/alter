@@ -6,6 +6,8 @@
 // then the article, reviews and FAQ. Images and leak sources: src/data/leakGuide.ts.
 import { thumb } from '../lib/thumb';
 import Icon from './Icon.astro';
+import JumpSpy from './JumpSpy.astro';
+import { srcset, FIG } from '../lib/responsive';
 import CallButton from './CallButton.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import QuoteWizard from './QuoteWizard.astro';
@@ -52,7 +54,7 @@ const steps = [
 ];
 ---
 <section class="hero gh-hero">
-  <div class="hero-bg"><img src={img.photo.src} alt={img.photo.alt} width={img.photo.w} height={img.photo.h} loading="eager" fetchpriority="high" decoding="async" /></div>
+  <div class="hero-bg"><img src={img.photo.src} {...srcset(img.photo.src)} alt={img.photo.alt} width={img.photo.w} height={img.photo.h} loading="eager" fetchpriority="high" decoding="async" /></div>
   <div class="wrap">
     <div>
       <Breadcrumbs crumbs={crumbs} />
@@ -106,7 +108,7 @@ const steps = [
       <div class="cta-row"><CallButton label="Emergency leak repair · 24/7" /></div>
     </div>
     <figure class="lk-fig" data-reveal data-reveal-d="1">
-      <img src={img.now.src} alt={img.now.alt} width={img.now.w} height={img.now.h} loading="lazy" decoding="async" />
+      <img src={img.now.src} {...srcset(img.now.src, FIG)} alt={img.now.alt} width={img.now.w} height={img.now.h} loading="lazy" decoding="async" />
       <figcaption>{img.now.caption}</figcaption>
     </figure>
   </div>
@@ -124,7 +126,7 @@ const steps = [
     </div>
     <div class="lk-cost">
       <figure class="lk-fig lk-fig-dark" data-reveal>
-        <img src={img.chart.src} alt={img.chart.alt} width={img.chart.w} height={img.chart.h} loading="lazy" decoding="async" />
+        <img src={img.chart.src} {...srcset(img.chart.src, FIG)} alt={img.chart.alt} width={img.chart.w} height={img.chart.h} loading="lazy" decoding="async" />
         <figcaption>{img.chart.caption}</figcaption>
       </figure>
       <div data-reveal data-reveal-d="1"><PriceTables kinds={['repairs', 'tiers']} /></div>
@@ -147,7 +149,7 @@ const steps = [
       </ol>
     </div>
     <figure class="lk-fig" data-reveal data-reveal-d="1">
-      <img src={img.diagram.src} alt={img.diagram.alt} width={img.diagram.w} height={img.diagram.h} loading="lazy" decoding="async" />
+      <img src={img.diagram.src} {...srcset(img.diagram.src, FIG)} alt={img.diagram.alt} width={img.diagram.w} height={img.diagram.h} loading="lazy" decoding="async" />
       <figcaption>{img.diagram.caption}</figcaption>
     </figure>
   </div>
@@ -161,7 +163,7 @@ const steps = [
     </div>
     <ReplaceCheck formHref={form} />
     <figure class="lk-fig lk-fig-c" data-reveal>
-      <img src={img.decide.src} alt={img.decide.alt} width={img.decide.w} height={img.decide.h} loading="lazy" decoding="async" />
+      <img src={img.decide.src} {...srcset(img.decide.src, FIG)} alt={img.decide.alt} width={img.decide.w} height={img.decide.h} loading="lazy" decoding="async" />
       <figcaption>{img.decide.caption}</figcaption>
     </figure>
   </div>
@@ -212,6 +214,8 @@ const steps = [
 
 <FinalCta title="Stop the leak before it spreads." text="Free inspection with an infrared scan, photos of the real cause and a written price. If a small repair will do, that's all we'll quote." service="Roof leak / repair" />
 
+<JumpSpy />
+
 <style>
   .gh-by { display: flex; align-items: center; gap: 0.6rem; margin: 1.25rem 0 0; font-size: 0.86rem; color: #c8d3e8; }
   .gh-by a { color: #fff; }
@@ -223,7 +227,8 @@ const steps = [
   .gh-jump ul { display: flex; gap: 0.4rem; list-style: none; margin: 0; padding: 0; }
   .gh-jump a { display: block; white-space: nowrap; padding: 0.4rem 0.85rem; border-radius: 999px; background: var(--bone); color: var(--ink); font-weight: 700; font-size: 0.86rem; text-decoration: none; }
   .gh-jump a:hover, .gh-jump a.on { background: var(--navy); color: #fff; }
-  #leaking-now, #costs, #where, #repair-or-replace, #faq, :global(.csec) { scroll-margin-top: calc(var(--head) + 3rem); }
+  :global(html) { scroll-padding-top: calc(var(--head) + 4.75rem); }
+  .sec[id] { scroll-margin-top: -2.5rem; }
   .gh-author { margin: 0; }
   .gh-related { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
   .gh-related h2 { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); margin: 0 0 1.25rem; }
@@ -257,15 +262,3 @@ const steps = [
   }
 </style>
 
-<script>
-  // Highlight the jump-nav chip for the section in view.
-  const links = [...document.querySelectorAll<HTMLAnchorElement>('.gh-jump a')];
-  const map = new Map(links.map((a) => [a.hash.slice(1), a]));
-  const io = new IntersectionObserver((es) => es.forEach((e) => {
-    if (!e.isIntersecting) return;
-    links.forEach((a) => a.classList.remove('on'));
-    const a = map.get(e.target.id) || map.get(e.target.getAttribute('aria-labelledby') || '');
-    if (a) { a.classList.add('on'); const bar = a.closest('.wrap')!; bar.scrollTo({ left: a.offsetLeft - bar.clientWidth / 2 + a.offsetWidth / 2, behavior: 'smooth' }); }
-  }), { rootMargin: '-40% 0px -55% 0px' });
-  map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el.closest('section') || el); });
-</script>

@@ -6,11 +6,12 @@ import Icon from '../components/Icon.astro';
 import QuoteWizard from '../components/QuoteWizard.astro';
 import Marquee from '../components/ProofStrip.astro';
 import Estimator from '../components/Estimator.astro';
+import Offers from '../components/Offers.astro';
 import Process from '../components/Process.astro';
 import Faq from '../components/Faq.astro';
 import FinalCta from '../components/FinalCta.astro';
 import { business, telHref } from '../data/business';
-import { materials, repairs, skylights, boroughs, range, typicalReplacement, byId } from '../data/costs';
+import { materials, repairs, skylights, boroughs, range, money, shingleRange, typicalReplacement, byId } from '../data/costs';
 import { reviews, reviewStats, mentions } from '../data/reviews';
 import { pageGraph } from '../lib/schema';
 import heroImg from '../assets/hero-new-roof.jpg';
@@ -22,6 +23,7 @@ const description = 'Family-owned roofing contractor on Staten Island. Roof repa
 const h1 = "Staten Island roofers who'll tell you if a repair is enough";
 
 const asphalt = byId('asphalt');
+const epdm = byId('epdm');
 const si = boroughs[0];
 const leak = repairs.find((r) => /leak patch/i.test(r.name)) || repairs[0];
 const shingle = repairs.find((r) => /shingle/i.test(r.name)) || repairs[1];
@@ -31,21 +33,22 @@ const gutter = repairs.find((r) => /gutter/i.test(r.name)) || repairs[5];
 const skyLeak = repairs.find((r) => /skylight/i.test(r.name)) || skylights[0];
 
 const faq = [
-  { q: 'How much does a new roof cost on Staten Island?', a: `Most Staten Island roof replacements cost ${range(typicalReplacement.low, typicalReplacement.high)}. Asphalt shingles run about $${asphalt.low}–$${asphalt.high} per square foot installed, so a typical detached house with about 1,800 sq ft of roof lands around ${range(asphalt.low * 1800, asphalt.high * 1800)}. A 1,000 sq ft flat roof is about ${range(si.low, si.high)}. You get an exact, written price after a free inspection.` },
+  { q: 'How much does a new roof cost on Staten Island?', a: `A new shingle roof on Staten Island starts at about ${money(shingleRange(1800).low)}. Asphalt shingles run about $${asphalt.low}–$${asphalt.high} per square foot installed, so a typical detached house with about 1,800 sq ft of roof lands around ${range(shingleRange(1800).low, shingleRange(1800).high)}, and large or complex roofs up to about ${money(typicalReplacement.high)}. A 1,000 sq ft flat roof is about ${range(si.low, si.high)}. You get an exact, written price after a free inspection.` },
   { q: 'How much does roof repair cost on Staten Island?', a: `Most roof repairs on Staten Island cost ${range(repairs[0].low, 1200)}. A small leak patch is ${range(leak.low, leak.high)}, a shingle repair ${range(shingle.low, shingle.high)} and new flashing ${range(flash.low, flash.high)}. Larger storm or deck repairs can run $1,500–$3,500. The inspection and written estimate are free.` },
   { q: 'How do I choose a roofing company on Staten Island?', a: `Check five things before you sign. Ask for the NYC DCWP Home Improvement Contractor license number and a certificate of insurance. Make sure someone actually climbs your roof and shows you photos, not just drone shots. Get an itemized, written estimate and the warranty terms in writing. Then read the reviews: ${business.name} is license #${business.license.number}, a GAF Master Elite® contractor and rated ${business.rating.value} stars from ${business.rating.count} reviews.` },
   { q: 'Do I need a new roof, or can it be repaired?', a: 'If your roof is under about 15 years old and the damage is in one area, a repair usually makes sense. If it leaks in several places, the shingles are curling or brittle all over, or it is over 20 years old, replacement is usually cheaper in the long run. We show you photos and tell you honestly. Many homeowners who call us about a new roof end up with a repair.' },
   { q: 'How long does a roof replacement take?', a: 'Most Staten Island homes are done in a single day. We tear off the old roof, inspect and repair the deck, install the new system and clean up before we leave.' },
-  { q: 'Do I need a permit to replace my roof on Staten Island?', a: 'Not always. Replacing shingles like-for-like usually does not need a NYC DOB permit, but replacing the deck, changing the roof type and some full replacements do. We check this for every job and file the permit for you when it is needed.' },
+  { q: 'Do I need a permit to replace my roof on Staten Island?', a: 'Usually not. NYC does not require a DOB permit to replace roofing above the deck, unless the energy code calls for added insulation. Replacing any of the roof deck does need one. We check this for every job and file the permit for you when it is needed.' },
   { q: 'Will you help with my insurance claim after storm damage?', a: 'Yes. We document the damage with photos and a written report you can send to your insurance company, make emergency repairs to stop further damage, and explain what the permanent repair involves.' },
   { q: 'Are you licensed and insured?', a: `Yes. ${business.name} is a licensed NYC Home Improvement Contractor (DCWP license #${business.license.number}), fully insured, a GAF Master Elite® contractor and BBB accredited.` },
-  { q: 'What warranty do I get on a new roof?', a: `Up to ${business.warranty.manufacturerYears} years from the manufacturer on materials and up to ${business.warranty.workmanshipYears} years on our workmanship, in writing.` },
+  { q: 'What warranty do I get on a new roof?', a: `On shingle roofs, up to ${business.warranty.manufacturerYears} years from GAF on a complete system, and up to ${business.warranty.workmanshipYears} years on our workmanship, in writing.` },
 ];
 
 const schema = pageGraph({ url: '/', title, description, crumbs: [{ name: 'Home', url: '/' }], kind: 'home', h1, image: '/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-15.jpg', faq });
 const hero = await getImage({ src: heroImg, width: 1024, format: 'webp', quality: 72 });
 const band = await getImage({ src: crew, width: 1284, format: 'webp', quality: 62 });
-const kt = reviews[0];
+// The hero quote is KT's review: pick it by name, never by position.
+const kt = reviews.find((r) => r.name === 'KT')!;
 // What customers praise most, counted from the published reviews (src/data/reviews.ts).
 const quote = (name: string, part: string) => { const r = reviews.find((x) => x.name === name && x.text.includes(part)); if (!r) throw new Error(`Review quote not found: ${name}`); return { q: part, who: `${r.name}, ${r.source}` }; };
 const praise = [
@@ -105,17 +108,17 @@ import { areas } from '../data/nav';
           {business.rating.value} · {business.rating.count} reviews
         </a>
         <h1>Best Roofing Company in Staten Island <span class="gold">for Roof Repairs, Replacements and more.</span></h1>
-        <p class="lead">Family-owned roofing contractor on Staten Island for {business.yearsInRoofing}+ years. Free inspection with photos, a written price usually within 24 hours, and the owner on every job. Most new roofs are done in a single day.</p>
+        <p class="lead">Family-owned Staten Island roofing contractor, led by an owner with {business.yearsInRoofing}+ years in roofing. Free inspection with photos, a written price usually within 24 hours, and the owner on every job. Most new roofs are done in a single day.</p>
         <div class="cta-row" style="margin-top:1.75rem">
           <CallButton />
         </div>
         <figure class="hero-quote">
-          <blockquote>“Called them thinking I needed a new roof… <strong>turns out the roof was repairable.</strong> They didn't try to pressure me into any unnecessary work.”</blockquote>
+          <blockquote>“Called them up thinking I needed a new roof and gutters. […] <strong>it turns out the roof was repairable.</strong> They didn't try to pressure me into any unnecessary work.”</blockquote>
           <figcaption><span class="stars" aria-hidden="true">{[1, 2, 3, 4, 5].map(() => <Icon name="star" />)}</span> {kt.name}, Google review</figcaption>
         </figure>
         <ul class="hero-proof">
           <li><img class="gaf-badge gaf-xs" src="/images/gaf-master-elite.webp" alt="GAF Master Elite® Residential Roofing Contractor" width="256" height="256" loading="eager" decoding="async" /><span><strong>GAF Master Elite®</strong> contractor</span></li>
-          <li><Icon name="shield" /><span><strong>{business.warranty.manufacturerYears}-yr</strong> warranty</span></li>
+          <li><Icon name="shield" /><span><strong>Up to {business.warranty.manufacturerYears}-yr</strong> shingle warranty</span></li>
           <li><Icon name="license" /><span>Lic. <strong>#{business.license.number}</strong></span></li>
         </ul>
       </div>
@@ -203,7 +206,7 @@ import { areas } from '../data/nav';
         <a class="tile b-c" href="/flat-roofing/" data-reveal data-reveal-d="2">
           <img src="/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-7.jpg" alt="New white flat roof being installed" width="1284" height="1268" loading="lazy" decoding="async" />
           <span class="go"><Icon name="arrow" /></span>
-          <span class="price">From $8 per sq ft</span>
+          <span class="price">From ${epdm.low} per sq ft</span>
           <h3>Flat roofs</h3>
           <p>Rear extensions, garages, attached homes.</p>
         </a>
@@ -239,11 +242,13 @@ import { areas } from '../data/nav';
     </div>
   </section>
 
+  <Offers />
+
   <section class="sec dark" aria-labelledby="cost-h">
     <div class="wrap">
       <div class="head-split" data-reveal>
         <div><span class="kicker">See your price before anyone climbs a ladder</span><h2 id="cost-h">How much does a new roof cost on Staten Island?</h2></div>
-        <p class="lead">Pick your type of house. The range comes from what our Staten Island customers actually paid in {new Date().getFullYear()}. Then we confirm the exact number, free.</p>
+        <p class="lead">Pick your type of house. The range is calculated from our 2026 price per square foot. Then we confirm the exact number, free.</p>
       </div>
       <div data-reveal><Estimator /></div>
       <p style="margin-top:1.5rem"><a class="link-arrow" style="color:var(--gold)" href="/roof-replacement-guide-nyc/">Full roof cost guide: every material, every borough <Icon name="arrow" /></a></p>

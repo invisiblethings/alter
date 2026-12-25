@@ -7,6 +7,9 @@
 // reviews and FAQ. Data and images: src/data/brooklynCost.ts.
 import { thumb } from '../lib/thumb';
 import Icon from './Icon.astro';
+import JumpSpy from './JumpSpy.astro';
+import Offers from './Offers.astro';
+import { srcset, FIG } from '../lib/responsive';
 import CallButton from './CallButton.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import QuoteWizard from './QuoteWizard.astro';
@@ -46,7 +49,7 @@ const facts = [
 ];
 ---
 <section class="hero gh-hero">
-  <div class="hero-bg"><img src={img.hero.src} alt={img.hero.alt} width={img.hero.w} height={img.hero.h} loading="eager" fetchpriority="high" decoding="async" /></div>
+  <div class="hero-bg"><img src={img.hero.src} {...srcset(img.hero.src)} alt={img.hero.alt} width={img.hero.w} height={img.hero.h} loading="eager" fetchpriority="high" decoding="async" /></div>
   <div class="wrap">
     <div>
       <Breadcrumbs crumbs={crumbs} />
@@ -96,12 +99,12 @@ const facts = [
 <section class="sec dark price-sec" id="costs" aria-labelledby="costs-h">
   <div class="wrap">
     <div class="head-split" data-reveal>
-      <div><span class="kicker">2026 prices from our own Brooklyn jobs</span><h2 id="costs-h">How much does a new roof cost in Brooklyn?</h2></div>
-      <p class="lead">A typical 1,000 sq ft flat roof in Brooklyn costs <strong>$6,500–$17,000</strong> to replace, including tear-off. These are {business.name}'s average prices from our own jobs across Brooklyn, not national estimates.</p>
+      <div><span class="kicker">2026 Brooklyn prices</span><h2 id="costs-h">How much does a new roof cost in Brooklyn?</h2></div>
+      <p class="lead">A typical 1,000 sq ft flat roof in Brooklyn costs <strong>$6,500–$17,000</strong> to replace, including tear-off. That is {business.name}'s average for Brooklyn; the other sizes and building types here are estimates calculated from it.</p>
     </div>
     <div class="bc-cost">
       <figure class="bc-fig bc-fig-dark" data-reveal>
-        <img src={img.types.src} alt={img.types.alt} width={img.types.w} height={img.types.h} loading="lazy" decoding="async" />
+        <img src={img.types.src} {...srcset(img.types.src, FIG)} alt={img.types.alt} width={img.types.w} height={img.types.h} loading="lazy" decoding="async" />
         <figcaption>{img.types.caption}</figcaption>
       </figure>
       <div data-reveal data-reveal-d="1">
@@ -124,7 +127,7 @@ const facts = [
   <div class="wrap">
     <div class="head-split" data-reveal>
       <div><span class="kicker">Row houses to detached homes</span><h2 id="bb-h">Brooklyn roof replacement cost by type of building</h2></div>
-      <p class="lead">The building sets the size of the roof and how hard it is to reach, which is most of the price. Here's what we typically charge for each kind of Brooklyn home.</p>
+      <p class="lead">The building sets the size of the roof and how hard it is to reach, which is most of the price. Here's an estimate for each kind of Brooklyn home, calculated from our average Brooklyn price.</p>
     </div>
     <div class="bc-types">
       {bkTypes.map((b) => (
@@ -150,12 +153,12 @@ const facts = [
         <li><strong>Attached buildings.</strong> Parapets and party walls on both sides need careful flashing into the neighbors' roofs.</li>
         <li><strong>No driveway.</strong> Materials go up through the roof hatch or by hoist from the street, and debris comes down the same way.</li>
         <li><strong>Older roofs.</strong> Two or three old layers and decades of patches have to come off first.</li>
-        <li><strong>Paperwork.</strong> Co-op and condo boards, landmark districts and DOB permits add time before work starts.</li>
+        <li><strong>Paperwork.</strong> Co-op and condo boards, landmark rules for visible work and any DOB permit add time before work starts.</li>
       </ul>
       <p>Detached homes with driveways in southern Brooklyn, like Marine Park and Mill Basin, price closer to our base shingle rate of <strong>$3–$10 per sq ft</strong>.</p>
     </div>
     <figure class="bc-fig" data-reveal data-reveal-d="1">
-      <img src={img.boroughs.src} alt={img.boroughs.alt} width={img.boroughs.w} height={img.boroughs.h} loading="lazy" decoding="async" />
+      <img src={img.boroughs.src} {...srcset(img.boroughs.src, FIG)} alt={img.boroughs.alt} width={img.boroughs.w} height={img.boroughs.h} loading="lazy" decoding="async" />
       <figcaption>{img.boroughs.caption}</figcaption>
     </figure>
   </div>
@@ -173,11 +176,13 @@ const facts = [
       <div class="cta-row"><a class="btn btn-lg" href={form}>Get an itemized Brooklyn quote <Icon name="arrow" /></a></div>
     </div>
     <figure class="bc-fig" data-reveal data-reveal-d="1">
-      <img src={img.drivers.src} alt={img.drivers.alt} width={img.drivers.w} height={img.drivers.h} loading="lazy" decoding="async" />
+      <img src={img.drivers.src} {...srcset(img.drivers.src, FIG)} alt={img.drivers.alt} width={img.drivers.w} height={img.drivers.h} loading="lazy" decoding="async" />
       <figcaption>{img.drivers.caption}</figcaption>
     </figure>
   </div>
 </section>
+
+<Offers href={form} />
 
 <section class="sec bone" id="repair-or-replace" aria-labelledby="rr-h">
   <div class="wrap">
@@ -213,7 +218,7 @@ const facts = [
       <span class="avatar-s" aria-hidden="true">M</span>
       <div>
         <h2>Written by Marke, owner of {business.name}</h2>
-        <p>Marke runs {business.name}, a family-owned roofing contractor based on Staten Island with {business.yearsInRoofing}+ years in roofing, and is part of every job the company does across Brooklyn, Staten Island, Queens, Manhattan and the Bronx, including hundreds of Brooklyn brownstone, row house and townhouse roofs. The prices on this page are the company's average prices from its own jobs. GAF Master Elite® contractor · NYC DCWP Home Improvement Contractor #{business.license.number}.</p>
+        <p>Marke runs {business.name}, a family-owned roofing contractor based on Staten Island with {business.yearsInRoofing}+ years in roofing, and is part of every job the company does across Brooklyn, Staten Island, Queens, Manhattan and the Bronx, including hundreds of Brooklyn brownstone, row house and townhouse roofs. Prices start from the company's average Brooklyn price; totals by size and building type are calculated from it. GAF Master Elite® contractor · NYC DCWP Home Improvement Contractor #{business.license.number}.</p>
       </div>
     </div>
     {related.length > 0 && (
@@ -234,6 +239,8 @@ const facts = [
 
 <FinalCta title="Get a real number for your Brooklyn roof." text="Free inspection with photos of the roof, parapets and drains, and a written, itemized price, usually within 24 hours. If a repair will do, we'll tell you." service="Roof replacement" />
 
+<JumpSpy />
+
 <style>
   .gh-by { display: flex; align-items: center; gap: 0.6rem; margin: 1.25rem 0 0; font-size: 0.86rem; color: #c8d3e8; }
   .gh-by a { color: #fff; }
@@ -245,7 +252,8 @@ const facts = [
   .gh-jump ul { display: flex; gap: 0.4rem; list-style: none; margin: 0; padding: 0; }
   .gh-jump a { display: block; white-space: nowrap; padding: 0.4rem 0.85rem; border-radius: 999px; background: var(--bone); color: var(--ink); font-weight: 700; font-size: 0.86rem; text-decoration: none; }
   .gh-jump a:hover, .gh-jump a.on { background: var(--navy); color: #fff; }
-  #costs, #by-building, #boroughs, #price-factors, #repair-or-replace, #faq, :global(.csec) { scroll-margin-top: calc(var(--head) + 3rem); }
+  :global(html) { scroll-padding-top: calc(var(--head) + 4.75rem); }
+  .sec[id] { scroll-margin-top: -2.5rem; }
   .gh-author { margin: 0; }
   .gh-related { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
   .gh-related h2 { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); margin: 0 0 1.25rem; }
@@ -271,6 +279,7 @@ const facts = [
   .bc-type .bc-size { color: var(--ink); font-weight: 700; }
   .bc-where { display: flex; gap: 0.4rem; align-items: flex-start; font-size: 0.9rem; }
   .bc-where .icon { width: 16px; height: 16px; color: var(--gold); flex: none; margin-top: 3px; }
+  .bc-split .btn { white-space: normal; max-width: 100%; }
   .bc-type .link-arrow { margin-top: auto; padding-top: 0.4rem; }
   .bc-split { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
   .bc-split-r { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }

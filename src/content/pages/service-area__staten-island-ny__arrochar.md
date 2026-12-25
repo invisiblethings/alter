@@ -42,7 +42,7 @@ faq:
   - q: "Do you work in Arrochar?"
     a: "Yes. Our office at 61 Appleby Ave is in the same ZIP code as Arrochar, 10305, so it's one of the closest neighborhoods we serve. We repair and replace roofs on houses, two-families and attached homes, and we answer emergency leak calls 24/7."
   - q: "How much does a new roof cost in Arrochar?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed and flat roofs $5–$16 per sq ft, the same as the rest of Staten Island. Most full shingle replacements land between $10,000 and $30,000. You get an exact written price after a free inspection."
+    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed and flat roofs $5–$16 per sq ft, the same as the rest of Staten Island. Most full shingle replacements land between $5,500 and $30,000, depending mostly on size. You get an exact written price after a free inspection."
   - q: "Can you fix a leak where my roof meets my neighbor's?"
     a: "Yes. On semi-attached and attached homes, the joint where the two roofs meet is the most common leak spot. We rebuild the flashing or membrane at the shared edge so water can't get between the buildings."
   - q: "Do you repair flat roofs in Arrochar?"
@@ -78,7 +78,7 @@ Homes closer to the water and the Narrows catch more wind, which lifts shingles 
 
 ## What a roof costs in Arrochar
 
-Arrochar uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, asphalt shingle roofs cost **$3–$10 per sq ft** installed and flat roofs **$5–$16 per sq ft**, so most full replacements on Staten Island land between **$10,000 and $30,000**. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
+Arrochar uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, asphalt shingle roofs cost **$3–$10 per sq ft** installed and flat roofs **$5–$16 per sq ft**, so most full replacements on Staten Island land between **$5,500 and $30,000**, depending mostly on size. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
 
 ## Why Arrochar homeowners call Alter Phase Roofing Contracting
 

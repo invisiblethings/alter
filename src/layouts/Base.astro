@@ -66,7 +66,7 @@ const robots = noindex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max
     <meta name="format-detection" content="telephone=no" />
     {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
 
-    {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+    {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
 
     <script is:inline>document.documentElement.classList.replace('no-js', 'js');</script>
     <!-- Lead source for the estimate forms (src/lib/leadContext.ts): keeps the latest
@@ -112,6 +112,8 @@ const robots = noindex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max
         document.addEventListener('click', function (e) {
           var a = e.target.closest && e.target.closest('a[href^="tel:"]');
           if (a) window.dataLayer.push({ event: 'phone_click', phone_number: a.getAttribute('href').slice(4), link_text: (a.textContent || '').trim().slice(0, 60), page_path: location.pathname });
+          var t = e.target.closest && e.target.closest('a[href^="sms:"]');
+          if (t) window.dataLayer.push({ event: 'sms_click', phone_number: t.getAttribute('href').slice(4), page_path: location.pathname });
         }, true);
       })();
     </script>

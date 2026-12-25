@@ -38,7 +38,7 @@ faq:
   - q: "Is water sitting on my flat roof a problem?"
     a: "Yes, if it's still there about two days after rain. Standing water wears out the membrane faster and adds weight. It usually means a clogged drain or a low spot. We fix it with drain repairs or tapered insulation that pitches water off the roof."
   - q: "Do I need a permit to replace a flat roof on Staten Island?"
-    a: "A like-for-like replacement of the roof covering on a home often doesn't need one. Changing the roof system, replacing the deck or larger buildings usually do, and full replacements can trigger NYC cool-roof rules. We check what applies to your house and file when it's required."
+    a: "Often not. NYC doesn't require a DOB permit to replace roofing and insulation above the roof deck, unless the energy code calls for added insulation. Replacing any of the deck or sheathing does need one. Most flat roof replacements also need a reflective surface under NYC's cool-roof rule. We check what applies to your house and file when it's required."
 modified: "2026-11-11"
 ---
 ## Why Staten Island flat roofs leak
@@ -101,7 +101,7 @@ Our own crew, not subcontractors. Owner Marke is part of every job.
 
 ## Why Staten Island homeowners choose us
 
-Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing. We're a GAF Master Elite® contractor, BBB Accredited, and rated 5.0 stars across 163 reviews, 118 of them on Google. New flat roofs come with up to 50-year manufacturer and up to 25-year workmanship warranties, in writing.
+Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island. Owner Marke has 19+ years in roofing. We're a GAF Master Elite® contractor, BBB Accredited, and rated 5.0 stars across 163 reviews, 118 of them on Google. New flat roofs come with the membrane manufacturer's warranty, whose length depends on the system and thickness, plus up to 25 years on our workmanship. You get both in writing before you sign.
 
 We work on flat roofs in every neighborhood, from [St. George](/service-area/staten-island-ny/st-george/) and Rosebank to New Dorp, [Eltingville](/service-area/staten-island-ny/eltingville/) and [Tottenville](/service-area/staten-island-ny/tottenville/). For stores and larger buildings, see [commercial roofing](/commercial-roofing/).
 

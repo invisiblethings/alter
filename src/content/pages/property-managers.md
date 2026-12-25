@@ -75,11 +75,11 @@ Our own crew, not subcontractors. Owner Marke is part of every job and is the pe
 
 ### What about permits and city rules?
 
-Roof work can involve DOB permits, and full replacements can trigger NYC cool-roof rules and the sustainable roofing rules of Local Laws 92 and 94. We tell you what applies before you approve anything and include permit costs in the estimate. Our [NYC roof replacement guide](/roof-replacement-guide-nyc/) has the details.
+Work above the roof deck often needs [no DOB permit](https://www.nyc.gov/assets/buildings/rules/1_RCNY_101-14.pdf); replacing deck, or adding insulation the energy code requires, does. Most new roofs must also meet [NYC's reflectance rule](https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter15_RoofsRooftopsWBwm.pdf), and replacing a whole roof deck or assembly can trigger [Local Laws 92 and 94](https://www.nyc.gov/assets/buildings/bldgs_bulletins/bb_2019-010.pdf). We tell you what applies before you approve anything and include permit costs in the estimate. Our [NYC roof replacement guide](/roof-replacement-guide-nyc/) has the details.
 
 ### What if something goes wrong later?
 
-New roofs carry up to 50-year manufacturer and up to 25-year workmanship warranties, in writing, so the board has a document to point to.
+Shingle roofs carry GAF system warranties of up to 50 years. Flat roof warranties depend on the membrane and its thickness. Our workmanship is covered for up to 25 years, all in writing.
 
 ## Roof systems we install and repair
 
@@ -95,7 +95,7 @@ Flat roofs fail early when nobody looks at them, and Staten Island's nor'easters
 
 ## Who you'll be working with
 
-Alter Phase Roofing Contracting is family-owned, based on Staten Island, with 19+ years in roofing. We're a GAF Master Elite® contractor, BBB Accredited and rated 5.0 stars across 163 reviews, 118 of them on Google.
+Alter Phase Roofing Contracting is family-owned, based on Staten Island. Owner Marke has 19+ years in roofing. We're a GAF Master Elite® contractor, BBB Accredited and rated 5.0 stars across 163 reviews, 118 of them on Google.
 
 **Next step:** call (929) 370-1552 or send us your building addresses. You'll usually have a written scope for each within 24 hours of the inspection.
 

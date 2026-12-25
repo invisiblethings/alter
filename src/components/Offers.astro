@@ -1,0 +1,52 @@
+---
+// Current offers with their real end date (src/data/offers.ts). Renders nothing
+// when there are none, and hides itself in the browser once they have ended.
+import Icon from './Icon.astro';
+import { liveOffers } from '../data/offers';
+interface Props { href?: string; bg?: string }
+const { href = '/free-estimate/', bg = '' } = Astro.props;
+const live = liveOffers();
+const nice = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+{live.length > 0 && (
+  <section class:list={['sec offers', bg]} id="offers" aria-labelledby="offers-h" data-offers>
+    <div class="wrap">
+      <div class="head-split">
+        <div><span class="kicker">Current offers</span><h2 id="offers-h">Save on your roof this month</h2></div>
+        <p class="lead">Mention the code when you book your free inspection. One offer per project; they can't be combined.</p>
+      </div>
+      <div class="offers-grid">
+        {live.map((o) => (
+          <article class="offer" data-ends={o.ends}>
+            <h3><strong>{o.big}</strong> {o.title}</h3>
+            <p>{o.text}</p>
+            <p class="offer-meta"><span class="offer-code">Code {o.code}</span><span>Ends <time datetime={o.ends}>{nice(o.ends)}</time></span></p>
+            <details><summary>Terms</summary><p>{o.terms}</p></details>
+          </article>
+        ))}
+      </div>
+      <div class="cta-row" style="margin-top:1.5rem"><a class="btn btn-gold btn-lg" href={href}>Claim an offer <Icon name="arrow" /></a></div>
+    </div>
+  </section>
+  <script is:inline>
+    (function () {
+      var box = document.querySelector('[data-offers]'); if (!box) return;
+      var now = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+      var left = [].filter.call(box.querySelectorAll('[data-ends]'), function (o) { return o.dataset.ends >= now || (o.remove(), false); });
+      if (!left.length) box.remove();
+    })();
+  </script>
+)}
+
+<style>
+  .offers-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .offer { display: grid; align-content: start; gap: 0.6rem; padding: 1.4rem 1.5rem; border-radius: var(--r); background: #fff8ea; border: 2px dashed var(--gold-2); color: var(--ink); }
+  .offer h3 { margin: 0; font-size: 1.1rem; }
+  .offer h3 strong { display: block; font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); font-weight: 900; font-stretch: 112%; color: var(--navy); line-height: 1.1; }
+  .offer p { margin: 0; color: var(--muted); }
+  .offer-meta { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; align-items: center; font-weight: 700; font-size: 0.9rem; }
+  .offer-code { padding: 0.25rem 0.7rem; border-radius: 8px; background: var(--navy); color: #fff; }
+  .offer details { font-size: 0.85rem; }
+  .offer summary { cursor: pointer; font-weight: 700; padding: 0.25rem 0; }
+  @media (max-width: 860px) { .offers-grid { grid-template-columns: minmax(0, 1fr); } }
+</style>

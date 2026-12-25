@@ -16,6 +16,8 @@ area: "Staten Island"
 wizard: "Roof leak / repair"
 prices: ["repairs", "tiers"]
 image: "/wp-content/uploads/2024/04/AlterPhase-Roof-Repair-Service.jpg"
+heroImage: "/wp-content/uploads/2024/04/Storm-Damage-Roofing.webp"
+heroAlt: "Tree branches fallen on an asphalt shingle roof"
 imageAlt: "Alter Phase Roofing Contracting repairing a shingle roof on a Staten Island house"
 answer: "Most roof repairs on Staten Island cost <strong>$300–$1,200</strong>. A small leak patch is $300–$650, flashing replacement $450–$900, and storm-damaged sections $1,500–$3,500. If your roof is under about 15 years old and the damage is in one area, a repair is usually the right call. A free inspection with photos confirms it."
 related:
@@ -116,7 +118,7 @@ Repair is usually right when the roof is **under about 15 years old**, the damag
 
 ## Why Staten Island homeowners call us
 
-Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing. Owner Marke is part of every job, so the person who quotes your repair is accountable for it, and our own crew does the work. We're rated 5.0 stars across 163 reviews, 118 of them on Google.
+Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island. Owner Marke has 19+ years in roofing and is part of every job, so the person who quotes your repair is accountable for it, and our own crew does the work. We're rated 5.0 stars across 163 reviews, 118 of them on Google.
 
 We repair roofs in every Staten Island neighborhood, from [St. George](/service-area/staten-island-ny/st-george/) and [Stapleton](/service-area/staten-island-ny/stapleton/) to [New Springville](/service-area/staten-island-ny/new-springville/), [Eltingville](/service-area/staten-island-ny/eltingville/), Great Kills and [Tottenville](/service-area/staten-island-ny/tottenville/).
 

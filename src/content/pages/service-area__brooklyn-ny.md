@@ -40,7 +40,7 @@ faq:
   - q: "How much does a new roof cost in Brooklyn?"
     a: "A typical 1,000 sq ft flat roof replacement in Brooklyn runs $6,500–$17,000. Costs are higher than Staten Island or Queens because of row-home access, attached buildings, brownstone details and, for co-ops and condos, board requirements. See our Brooklyn roof cost guide for the full breakdown."
   - q: "Do you work on landmarked brownstones?"
-    a: "Yes. Buildings in historic districts such as Park Slope, Brooklyn Heights or Fort Greene may need Landmarks Preservation Commission approval for visible exterior work. We help you understand what applies before work starts."
+    a: "Yes. Buildings in historic districts such as Park Slope, Brooklyn Heights or Fort Greene can need Landmarks Preservation Commission approval for visible exterior work, though replacing a flat roof usually doesn't. We help you understand what applies before work starts."
   - q: "Which Brooklyn neighborhoods do you serve?"
     a: "All of Brooklyn, including Bay Ridge, Dyker Heights, Bensonhurst, Sunset Park, Park Slope, Windsor Terrace, Carroll Gardens, Cobble Hill, Brooklyn Heights, DUMBO, Fort Greene, Clinton Hill, Bed-Stuy, Crown Heights, Flatbush, Midwood, Sheepshead Bay, Marine Park, Canarsie, Bushwick, Williamsburg and Greenpoint."
   - q: "Do you offer emergency roof repair in Brooklyn?"

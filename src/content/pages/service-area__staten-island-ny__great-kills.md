@@ -48,7 +48,7 @@ faq:
   - q: "Do you work in Great Kills?"
     a: "Yes. We repair and replace roofs all over Great Kills (ZIP 10308), from the blocks near the harbor to the streets off Hylan Boulevard and Amboy Road, and we answer emergency leak calls 24/7."
   - q: "How much does a new roof cost in Great Kills?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island, and most full replacements land between $10,000 and $30,000. You get an exact written price after a free inspection."
+    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island, and most full replacements land between $5,500 and $30,000, depending mostly on size. You get an exact written price after a free inspection."
   - q: "My two-family house has two roof sections. Can you replace both?"
     a: "Yes. Many Great Kills two-family homes have a main pitched roof plus porch, dormer or flat sections. We price and replace them together in one job, so every section is tied in and covered by the same warranty."
   - q: "Do trees cause roof problems?"
@@ -84,7 +84,7 @@ Blocks closer to the water take more wind and salt air, which loosens shingles a
 
 ## What a roof costs in Great Kills
 
-Great Kills uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$10,000 and $30,000**. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
+Great Kills uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$5,500 and $30,000**, depending mostly on size. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
 
 ## Why Great Kills homeowners call Alter Phase Roofing Contracting
 

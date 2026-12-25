@@ -10,7 +10,8 @@
     "migrate": "node scripts/migrate/run.mjs",
     "check:seo": "node scripts/qa/seo.mjs",
     "check:links": "node scripts/qa/links.mjs",
-    "thumbs": "node scripts/images/thumbs.mjs"
+    "thumbs": "node scripts/images/thumbs.mjs",
+    "images": "node scripts/images/thumbs.mjs && node scripts/images/responsive.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",

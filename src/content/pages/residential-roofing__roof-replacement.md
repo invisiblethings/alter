@@ -17,7 +17,7 @@ prices: ["pitched", "flat"]
 estimator: true
 image: "/wp-content/uploads/2025/05/New-Roof-10314-Staten-Island-NY.jpg"
 imageAlt: "New architectural shingle roof installed by Alter Phase Roofing Contracting on a home in Staten Island 10314"
-answer: "A roof replacement on a Staten Island home typically costs <strong>$10,000–$30,000</strong>. Asphalt shingles run $3–$10 per sq ft installed, and a 1,000 sq ft flat roof $5,000–$13,000. Most homes are finished in a single day. Replace when the roof is 20+ years old, leaks in several places, or the deck is soft."
+answer: "A roof replacement on a Staten Island home typically costs <strong>$5,500–$30,000</strong>. Asphalt shingles run $3–$10 per sq ft installed, and a 1,000 sq ft flat roof $5,000–$13,000. Most homes are finished in a single day. Replace when the roof is 20+ years old, leaks in several places, or the deck is soft."
 related:
   - "/roof-replacement-guide-nyc/"
   - "/top-roofing-materials-for-homes-in-new-york/"
@@ -26,11 +26,11 @@ related:
   - "/residential-roofing/"
 faq:
   - q: "How much does a new roof cost on Staten Island?"
-    a: "Most replacements cost $10,000 to $30,000. A 1,200 sq ft asphalt shingle roof is roughly $3,600 to $12,000, and a 1,000 sq ft flat roof is typically $5,000 to $13,000. Layers to remove, deck repairs, roof steepness and access change the final number."
+    a: "Most replacements cost $5,500 to $30,000. A 1,200 sq ft asphalt shingle roof is roughly $5,500 to $12,000, and a 1,000 sq ft flat roof is typically $5,000 to $13,000. Layers to remove, deck repairs, roof steepness and access change the final number."
   - q: "How long does a roof replacement take?"
     a: "Most homes are done in a single day: tear-off, new roof and cleanup. Larger or more complex roofs, or roofs that need major deck repairs, can take longer. Weather can shift the start date."
   - q: "Do I need a permit to replace my roof?"
-    a: "Replacing the roof covering like-for-like on a one- or two-family home often doesn't need a DOB permit. Changing the roof type, replacing the structural deck and some full replacements do. We check this for every job and file when it's required."
+    a: "Usually not for new shingles. NYC doesn't require a DOB permit to replace roofing and insulation above the roof deck, unless the energy code calls for added insulation. Replacing any of the deck or sheathing does need one. We check this for every job and file when it's required."
   - q: "Can you install a new roof over my old one?"
     a: "Sometimes, but we usually don't recommend it. A full tear-off lets us inspect and fix the deck, install proper underlayment and flashing, and keeps manufacturer warranties fully valid."
   - q: "What warranty comes with a new roof?"
@@ -110,7 +110,7 @@ Architectural asphalt shingles are the best value for most Staten Island homes, 
 
 ## Who you're hiring
 
-Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island, with 19+ years in roofing. We're BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars across 163 reviews, 118 of them on Google. We replace roofs across the Island, from Westerleigh and Castleton Corners to Rossville, [Annadale](/service-area/staten-island-ny/annadale/) and Prince's Bay.
+Alter Phase Roofing Contracting is a family-owned roofer based on Staten Island. Owner Marke has 19+ years in roofing. We're BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars across 163 reviews, 118 of them on Google. We replace roofs across the Island, from Westerleigh and Castleton Corners to Rossville, [Annadale](/service-area/staten-island-ny/annadale/) and Prince's Bay.
 
 **Next step:** call or text (929) 370-1552 for a free inspection with photos. Want the full picture first? Read our [roof replacement guide](/roof-replacement-guide-nyc/) on permits, costs and choosing a contractor.
 

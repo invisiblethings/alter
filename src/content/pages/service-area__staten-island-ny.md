@@ -42,9 +42,9 @@ faq:
   - q: "Which Staten Island neighborhoods do you serve?"
     a: "All of them: the North Shore (St. George, Stapleton, Port Richmond, West Brighton), Mid-Island (Dongan Hills, New Dorp, Todt Hill, New Springville), the East Shore (South Beach, Arrochar, Midland Beach) and the South Shore (Great Kills, Eltingville, Annadale, Huguenot, Prince's Bay, Tottenville) and everything in between."
   - q: "How much does a new roof cost on Staten Island?"
-    a: "Most Staten Island roof replacements cost $10,000–$30,000+. Architectural shingles run $3–$10 per sq ft installed. A 1,000 sq ft flat roof is typically $5,000–$13,000, which is the most affordable of the boroughs because homes are easier to access."
+    a: "Most Staten Island roof replacements cost $5,500–$30,000+. Architectural shingles run $3–$10 per sq ft installed. A 1,000 sq ft flat roof is typically $5,000–$13,000, which is the most affordable of the boroughs because homes are easier to access."
   - q: "Do Staten Island roofs need permits?"
-    a: "A like-for-like reroof on a one- or two-family home usually doesn't need a DOB permit. Replacing the deck, changing the roof type or commercial work generally does. We check for every job and file when needed."
+    a: "Usually not for a straightforward new roof. NYC doesn't require a DOB permit to replace roofing and insulation above the roof deck, unless the energy code calls for added insulation. Replacing any of the deck or sheathing does need one. We check for every job and file when needed."
 modified: "2026-10-26"
 ---
 ## Roofing for every kind of Staten Island home

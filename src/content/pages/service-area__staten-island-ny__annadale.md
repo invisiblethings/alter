@@ -103,7 +103,7 @@ Annadale uses the same Staten Island prices as the rest of the island: asphalt s
 
 ## Why Annadale homeowners choose Alter Phase Roofing Contracting
 
-- **Experience with complex roofs.** 19+ years in roofing, on everything from simple capes to large custom homes.
+- **Experience with complex roofs.** Our owner has 19+ years in roofing, on everything from simple capes to large custom homes.
 - **The owner on every job.** Marke, the owner, is part of every job, and our own crew does the work.
 - **GAF Master Elite®.** The certification that lets us offer GAF's strongest system warranties.
 - **Photos of everything.** You see every roof section, valley and flashing detail we find before you decide.

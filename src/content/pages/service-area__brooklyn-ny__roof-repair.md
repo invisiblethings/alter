@@ -16,7 +16,7 @@ wizard: "Roof leak / repair"
 prices: ["repairs", "tiers"]
 image: "/wp-content/uploads/2024/10/Punctured-flat-roof-in-Brooklyn-AlterPhaseRoofing-com.webp"
 imageAlt: "Punctured flat roof membrane on a Brooklyn building"
-answer: "Most roof repairs in Brooklyn cost <strong>$400–$1,500</strong>: flat roof leak repairs $400–$1,200, flashing replacement $450–$900, and storm or parapet damage $1,500–$3,500. The most common Brooklyn leak sources are open seams, parapet flashing, clogged drains and failed skylight seals."
+answer: "Most roof repairs in Brooklyn cost <strong>$300–$1,200</strong>: flat roof leak repairs $400–$1,200, flashing replacement $450–$900, and storm or parapet damage $1,500–$3,500. The most common Brooklyn leak sources are open seams, parapet flashing, clogged drains and failed skylight seals."
 related:
   - "/service-area/brooklyn-ny/"
   - "/service-area/brooklyn-ny/flat-roofing/"

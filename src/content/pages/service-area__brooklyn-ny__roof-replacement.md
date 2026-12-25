@@ -2,14 +2,14 @@
 path: "/service-area/brooklyn-ny/roof-replacement/"
 template: location
 seoTitle: "Roof Replacement Brooklyn, NY | Free Estimates | Alter Phase"
-description: "Roof replacement in Brooklyn for brownstones, row homes and houses. Flat and shingle roofs, permits handled, up to 50-year warranties."
+description: "Roof replacement in Brooklyn for brownstones, row homes and houses. Flat and shingle roofs, permits handled, warranties in writing."
 kicker: "Roof replacement · Brooklyn"
 h1: "Roof replacement in Brooklyn, done properly from the deck up"
 intro: "Many Brooklyn roofs have three or four layers of patches and old roofing on them. We strip it back, fix the deck and drainage, and install a new roof with warranties that last decades."
 highlights:
   - "Flat roofs for row homes, shingles for houses"
   - "Permits, board paperwork and insurance certificates handled"
-  - "Up to 50-year material, 25-year workmanship warranties"
+  - "Up to 50-year GAF shingle, 25-year workmanship warranties"
 service: "Roof replacement"
 area: "Brooklyn"
 wizard: "Roof replacement"
@@ -63,7 +63,7 @@ DOB permits, Local Law 92/94 review and co-op/condo board documentation when nee
 
 - **Attached buildings:** your new roof has to tie cleanly into the roofs next door. See [townhouse roof replacement in Brooklyn](/service-area/brooklyn-ny/townhouse-roof-replacement/) for how we do it on brownstones and row houses, and what it costs by roof size.
 - **Access:** no driveways, so we plan material hoisting and debris removal around street parking and neighbors.
-- **Landmarks:** homes in historic districts like Park Slope, Brooklyn Heights or Fort Greene may need Landmarks Preservation Commission approval for visible changes.
-- **Cool roofs:** most low-slope roofs need a reflective surface under NYC code.
+- **Landmarks:** replacing a flat roof usually needs [no Landmarks permit](https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter1_Restoration.pdf), but visible work on parapets, cornices or pitched roofs in districts like Park Slope or Fort Greene can.
+- **Cool roofs:** NYC code sets [minimum reflectance](https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter15_RoofsRooftopsWBwm.pdf) for replacement roofs, so black membranes usually need a white or coated surface.
 
 Want the numbers first? Read our full [Brooklyn roof replacement cost guide](/roof-replacement-cost-in-brooklyn-ny/), or the citywide [NYC roof replacement guide](/roof-replacement-guide-nyc/) covering permits and contractor checks.

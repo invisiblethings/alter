@@ -4,9 +4,11 @@
 // to the ad's search term, the offer stacked above the fold, proof at every
 // scroll depth, objections answered, and the same CTA repeated.
 import { thumb } from '../lib/thumb';
+import { srcset } from '../lib/responsive';
 import { Image } from 'astro:assets';
 import logo from '../assets/logo.png';
 import Icon from './Icon.astro';
+import Offers from './Offers.astro';
 import QuoteWizard from './QuoteWizard.astro';
 import LeadCalculator from './LeadCalculator.astro';
 import Faq from './Faq.astro';
@@ -55,7 +57,7 @@ const steps = [
 </header>
 
 <section class="lp-hero">
-  <div class="lp-hero-bg"><img src={d.image || '/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-15.jpg'} alt={d.imageAlt || ''} width="1200" height="800" loading="eager" fetchpriority="high" decoding="async" /></div>
+  <div class="lp-hero-bg"><img src={d.image || '/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-15.jpg'} {...srcset(d.image || '/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-15.jpg')} alt={d.imageAlt || ''} width="1200" height="800" loading="eager" fetchpriority="high" decoding="async" /></div>
   <div class="wrap">
     <div class="lp-copy">
       <span class="lp-badge"><Icon name="pin" /> {L.badge}</span>
@@ -104,6 +106,8 @@ const steps = [
     </div>
   </div>
 </section>
+
+{d.path !== '/vinyl-siding-estimate/' && <Offers href="#lp-wizard" />}
 
 <section class="lp-sec lp-dark" aria-labelledby="cmp-h">
   <div class="wrap">
@@ -237,9 +241,15 @@ const steps = [
 </script>
 {d.trackingPhone && (
   <script is:inline define:vars={{ shown: d.trackingPhone, digits: d.trackingPhone.replace(/\D/g, '') }}>
-    // Ads landing page: show the campaign's tracking number everywhere.
-    document.querySelectorAll('a[href^="tel:"]').forEach(function (a) { a.href = 'tel:+1' + digits; });
-    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-    while (w.nextNode()) { if (w.currentNode.nodeValue.indexOf('(929) 370-1552') > -1) w.currentNode.nodeValue = w.currentNode.nodeValue.split('(929) 370-1552').join(shown); }
+    // Ads landing page: show the campaign's tracking number everywhere. Runs once
+    // now, and again when the page is complete, because the sticky call bar and
+    // the popup form come after this script.
+    function swap() {
+      document.querySelectorAll('a[href="tel:+19293701552"]').forEach(function (a) { a.href = 'tel:+1' + digits; });
+      var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      while (w.nextNode()) { if (w.currentNode.nodeValue.indexOf('(929) 370-1552') > -1) w.currentNode.nodeValue = w.currentNode.nodeValue.split('(929) 370-1552').join(shown); }
+    }
+    swap();
+    document.addEventListener('DOMContentLoaded', swap);
   </script>
 )}

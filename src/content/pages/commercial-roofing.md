@@ -34,7 +34,7 @@ faq:
   - q: "How often should a commercial flat roof be inspected?"
     a: "Twice a year, in spring and fall, and after major storms. Regular inspections with photo reports let you budget for repairs instead of reacting to leaks."
   - q: "Do commercial roof replacements need a DOB permit?"
-    a: "Almost always. Commercial replacements typically need a DOB permit, and many also trigger NYC cool-roof and sustainable roofing rules. We handle the filing and include permit costs in the estimate."
+    a: "It depends on the scope, not on the building being commercial. NYC doesn't require a DOB permit to replace roofing and insulation above the roof deck, unless the energy code calls for added insulation. Replacing any of the deck or sheathing does need one. Full tear-offs often involve new insulation, so we check the energy code, cool-roof and Local Law 92/94 rules first and file when a permit is required."
 modified: "2026-11-11"
 ---
 ## Commercial roofing services
@@ -90,7 +90,7 @@ Manufacturer system warranties plus our own workmanship warranty, in writing.
 
 ## Why Staten Island businesses call us
 
-Alter Phase Roofing Contracting is family-owned, with 19+ years in roofing. Owner Marke is part of every job, and the work is done by our own crew, not subcontractors. We're a GAF Master Elite® contractor, BBB Accredited, and rated 5.0 stars across 163 reviews, 118 of them on Google.
+Alter Phase Roofing Contracting is family-owned. Owner Marke has 19+ years in roofing and is part of every job, and the work is done by our own crew, not subcontractors. We're a GAF Master Elite® contractor, BBB Accredited, and rated 5.0 stars across 163 reviews, 118 of them on Google.
 
 We work in [St. George](/service-area/staten-island-ny/st-george/), Port Richmond, [New Springville](/service-area/staten-island-ny/new-springville/), Travis, Dongan Hills, New Dorp, [Great Kills](/service-area/staten-island-ny/great-kills/) and everywhere in between.
 

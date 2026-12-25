@@ -18,10 +18,14 @@ import Estimator from './Estimator.astro';
 import { business, telHref } from '../data/business';
 import { allLinks } from '../data/nav';
 import { allEntries, type PageEntry } from '../lib/content';
+import { srcset, FIG } from '../lib/responsive';
+import Offers from './Offers.astro';
 
 interface Props { entry: PageEntry; html: string; crumbs: { name: string; url: string }[] }
 const { entry, html, crumbs } = Astro.props;
 const d = entry.data;
+const heroSrc = d.heroImage || d.image || '/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-15.jpg';
+const showOffers = ['/residential-roofing/roof-replacement/', '/roof-repair/', '/residential-roofing/', '/service-area/staten-island-ny/', '/free-estimate/'].includes(d.path);
 
 const entries = await allEntries();
 const related = d.related.map((u) => {
@@ -51,14 +55,14 @@ const facts = [
   isRepair
     ? { i: 'bolt', t: 'Emergency calls 24/7', s: 'We stop the water first' }
     : { i: 'calendar', t: 'Most roofs done in 1 day', s: 'Tear-off to cleanup' },
-  { i: 'shield', t: `Up to ${business.warranty.manufacturerYears}-yr warranty`, s: `Plus ${business.warranty.workmanshipYears} yrs on workmanship` },
+  { i: 'shield', t: `Up to ${business.warranty.manufacturerYears}-yr shingle warranty`, s: `Up to ${business.warranty.workmanshipYears} yrs on our workmanship` },
 ];
 const service = d.service || d.h1.split(':')[0];
 // Neighborhood pages name the neighborhood in their section headings, so each page's H2s are its own.
 const hood = 'neighborhood' in d ? d.neighborhood : undefined;
 ---
 <section class="hero">
-  <div class="hero-bg"><img src={d.image || '/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-15.jpg'} alt={d.imageAlt || ''} width="1200" height="800" loading="eager" fetchpriority="high" decoding="async" /></div>
+  <div class="hero-bg"><img src={heroSrc} {...srcset(heroSrc)} alt={(d.heroImage ? d.heroAlt : d.imageAlt) || ''} width="1200" height="800" loading="eager" fetchpriority="high" decoding="async" /></div>
   <div class="wrap">
     <div>
       <Breadcrumbs crumbs={crumbs} />
@@ -93,6 +97,8 @@ const hood = 'neighborhood' in d ? d.neighborhood : undefined;
   </div>
 </section>
 
+{showOffers && <Offers href="#pg-wizard" />}
+
 <ContentSections html={html} />
 
 {(d.prices.length > 0 || d.estimator) && (
@@ -100,7 +106,7 @@ const hood = 'neighborhood' in d ? d.neighborhood : undefined;
     <div class="wrap">
       <div class="head-split" data-reveal>
         <div><span class="kicker">Real prices, not "call for a quote"</span><h2 id="prices-h">{hood ? `${hood} roof prices: repairs and new roofs` : <>What {service.toLowerCase()} costs{d.area && d.area !== 'New York City' ? ` ${d.area === 'Staten Island' ? 'on' : 'in'} ${d.area}` : ''}</>}</h2></div>
-        <p class="lead">Averages from our own jobs. Your exact price comes in writing after a free inspection.</p>
+        <p class="lead">Our average prices. Your exact price comes in writing after a free inspection.</p>
       </div>
       {d.prices.length > 0 && <div data-reveal><PriceTables kinds={d.prices} area={d.area} /></div>}
       {d.estimator && <div id="Roof_Replacement_Cost_Calculator" style="margin-top:2.5rem" data-reveal><Estimator heading="h3" home={d.prices.includes('flat') && !d.prices.includes('pitched') ? 'flat' : 'detached'} /></div>}
@@ -113,7 +119,7 @@ const hood = 'neighborhood' in d ? d.neighborhood : undefined;
     <div class="wrap sv-figs">
       {d.figures.map((f, i) => (
         <figure class="sv-fig" data-reveal data-reveal-d={String(i)}>
-          <img src={f.src} alt={f.alt} width={f.w} height={f.h} loading="lazy" decoding="async" />
+          <img src={f.src} {...srcset(f.src, FIG)} alt={f.alt} width={f.w} height={f.h} loading="lazy" decoding="async" />
           <figcaption>{f.caption}</figcaption>
         </figure>
       ))}

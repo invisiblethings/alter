@@ -18,7 +18,7 @@ export interface Material {
 export const materials: Material[] = [
   { id: 'asphalt', name: 'Asphalt shingles', type: 'pitched', low: 3, high: 10, life: '20–30 yrs', bestFor: 'Most Staten Island homes', note: 'Best value for pitched roofs. Choose wind-rated architectural shingles for NYC coastal weather.' },
   { id: 'epdm', name: 'EPDM (rubber)', type: 'flat', low: 5, high: 12, life: '20–30 yrs', bestFor: 'Row homes & brownstones', note: 'The most cost-effective flat roof; stays flexible through NYC freeze-thaw cycles.' },
-  { id: 'tpo', name: 'TPO membrane', type: 'flat', low: 9, high: 14, life: '20–30 yrs', bestFor: 'Commercial & larger flat roofs', note: 'White, reflective surface keeps top floors cooler and helps meet NYC cool-roof rules.' },
+  { id: 'tpo', name: 'TPO membrane', type: 'flat', low: 9, high: 14, life: '20–30 yrs', bestFor: 'Commercial & larger flat roofs', note: 'White surface keeps top floors cooler and meets NYC\'s cool-roof rule without a coating.' },
   { id: 'modbit', name: 'Modified bitumen', type: 'flat', low: 9, high: 13, life: '20–30 yrs', bestFor: 'Roofs with foot traffic', note: 'Multi-ply and tough; good where equipment or people use the roof.' },
   { id: 'pvc', name: 'PVC membrane', type: 'flat', low: 10, high: 16, life: '25–35 yrs', bestFor: 'Restaurants & industrial roofs', note: 'Fire-resistant and resists grease and chemicals.' },
 ];
@@ -53,9 +53,17 @@ export const boroughs = [
   { name: 'Manhattan', low: 8000, high: 22000, drivers: 'Sidewalk protection, cranes or lifts, building height, permit complexity' },
 ];
 
-export const typicalReplacement = { low: 10000, high: 30000 };
+// Smallest full shingle roof replacement we quote ("new roof from $5,500").
+export const MIN_SHINGLE_ROOF = 5500;
+// Full range for a home's new roof, small and simple to large and complex.
+export const typicalReplacement = { low: 5500, high: 30000 };
 export const permitAddOn = { low: 300, high: 1000 };
 
+// A shingle roof at base price per sq ft, never below the minimum.
+export const shingleRange = (sqft: number) => {
+  const m = materials.find((x) => x.id === 'asphalt')!;
+  return { low: Math.max(m.low * sqft, MIN_SHINGLE_ROOF), high: Math.max(m.high * sqft, MIN_SHINGLE_ROOF) };
+};
 export const money = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
 export const range = (lo: number, hi: number, unit = '') => `${money(lo)}–${money(hi)}${unit}`;
 export const byId = (id: string) => materials.find((m) => m.id === id)!;

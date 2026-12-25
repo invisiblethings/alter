@@ -10,8 +10,8 @@ intro: "Planning a roof replacement in New York City? See 2026 costs for Manhatt
 image: "/wp-content/uploads/2024/10/Flat-Roof-in-NYC-by-AlterPhaseRoofingContracting.webp"
 imageAlt: "Flat roof replacement in New York City by Alter Phase Roofing Contracting"
 published: "2025-05-12"
-modified: "2026-11-23"
-answer: "A roof replacement in NYC typically costs <strong>$10,000–$30,000+</strong>, based on our average prices from hundreds of jobs across the five boroughs: about $3–$10 per sq ft for a shingle roof and $5–$14 for a flat roof, installed with tear-off. A 2,000 sq ft roof costs about $6,000–$20,000 with asphalt shingles or $10,000–$28,000 as a flat roof. A 1,000 sq ft flat roof runs about $8,000–$22,000+ in Manhattan, $6,500–$17,000 in Brooklyn, $5,500–$15,000 in Queens, $6,000–$16,000 in the Bronx and $5,000–$13,000 on Staten Island. Like-for-like reroofing on a one- or two-family home usually doesn't need a DOB permit."
+modified: "2026-12-25"
+answer: "A new roof in NYC costs about <strong>$5,500–$30,000+</strong>, depending mostly on size. Alter Phase Roofing Contracting's average prices are $3–$10 per sq ft for asphalt shingles and $5–$14 for a flat EPDM or TPO roof, installed with tear-off. A typical 1,000 sq ft flat roof runs $8,000–$22,000+ in Manhattan, $6,500–$17,000 in Brooklyn, $5,500–$15,000 in Queens, about $6,000–$16,000 in the Bronx and $5,000–$13,000 on Staten Island. Roofing work above the deck usually doesn't need a DOB permit."
 related:
   - "/roof-replacement-cost-in-brooklyn-ny/"
   - "/top-roofing-materials-for-homes-in-new-york/"
@@ -19,11 +19,11 @@ related:
   - "/cost-to-repair-roof-leak/"
 faq:
   - q: "How much does a roof replacement cost in NYC?"
-    a: "Most NYC roof replacements cost $10,000–$30,000+. These are Alter Phase Roofing Contracting's average prices from hundreds of jobs across the five boroughs. A shingle roof costs about $3–$10 per sq ft installed and a flat roof about $5–$14, including tear-off. The borough, the roof size, the number of old layers and the condition of the deck set the final price."
+    a: "About $5,500 for a small, simple shingle roof up to $30,000 or more for a large or complex one. Our average prices are $3–$10 per sq ft for shingles and $5–$14 per sq ft for a flat EPDM or TPO roof, including tear-off. The size, borough, number of old layers and condition of the deck set the final price."
   - q: "How much does a new roof cost per square foot in New York?"
     a: "Installed, with tear-off: asphalt shingles $3–$10, EPDM $5–$12, modified bitumen $9–$13, TPO $9–$14, PVC $10–$16, metal $12–$18, tile $15–$25 and slate $20–$40 per square foot."
   - q: "How much does it cost to replace a 2,000 sq ft roof in NYC?"
-    a: "About $6,000–$20,000 for asphalt shingles and $10,000–$28,000 for a flat EPDM or TPO roof. Manhattan and Brooklyn jobs land toward the top of the range because of access, attached walls and permits."
+    a: "About $6,000–$20,000 for asphalt shingles and $10,000–$28,000 for a flat EPDM or TPO roof, calculated from our average price per sq ft. Flat roofs in Manhattan and Brooklyn cost more because of access and attached walls."
   - q: "How much does a roof replacement cost per square?"
     a: "Roofers price by the square, which is 100 sq ft of roof. In NYC an asphalt shingle roof costs about $300–$1,000 per square installed, and a flat EPDM or TPO roof about $500–$1,400 per square."
   - q: "What is the biggest factor in roof replacement cost?"
@@ -49,19 +49,19 @@ faq:
   - q: "How much does a roof replacement cost in Brooklyn?"
     a: "Most Brooklyn row houses and brownstones have flat roofs; a 1,000 sq ft flat roof replacement typically costs $6,500–$17,000. Attached walls, parapet flashing, street-only access and landmark rules in some neighborhoods are what push Brooklyn above Queens and Staten Island."
   - q: "How much does a roof replacement cost in Queens?"
-    a: "A new flat roof on a typical Queens attached home (about 1,000 sq ft) costs roughly $5,500–$15,000, and a shingle roof on a detached or semi-attached house usually costs about $5,100–$17,100 (1,500 sq ft), depending on size, layers to remove and the deck. Wider streets and driveways keep Queens below Manhattan and Brooklyn, closer to Staten Island prices."
+    a: "A new flat roof on a typical Queens attached home (about 1,000 sq ft) costs roughly $5,500–$15,000, and a shingle roof on a detached or semi-attached house usually costs about $5,500–$15,000 (1,500 sq ft), depending on size, layers to remove and the deck. Wider streets and driveways keep Queens below Manhattan and Brooklyn, closer to Staten Island prices."
   - q: "How much does a roof replacement cost in the Bronx?"
-    a: "A 1,000 sq ft flat roof on a Bronx row house or two-family home typically costs about $6,000–$16,000. Detached homes with asphalt shingles usually run about $5,500–$18,300 for a 1,500 sq ft roof. Shared walls and street staging are the main price drivers."
+    a: "A 1,000 sq ft flat roof on a Bronx row house or two-family home typically costs about $6,000–$16,000. Detached homes with asphalt shingles usually run about $5,500–$15,000 for a 1,500 sq ft roof. Shared walls and street staging are the main price drivers."
   - q: "How much does a roof replacement cost on Staten Island?"
-    a: "Staten Island is the least expensive borough: a new asphalt shingle roof on a typical 1,500 sq ft house costs about $4,500–$15,000, and a 1,000 sq ft flat roof $5,000–$13,000. Most Staten Island roofs are finished in a single day."
+    a: "Staten Island is the least expensive borough: a new asphalt shingle roof on a typical 1,500 sq ft house costs about $5,500–$15,000, and a 1,000 sq ft flat roof $5,000–$13,000. Most Staten Island roofs are finished in a single day."
   - q: "Do you need a permit to replace a roof in NY?"
-    a: "Not always. Replacing the roof covering like-for-like, above the deck, with no structural changes, generally doesn't need a DOB permit on a one- or two-family home. You do need one to replace or alter the structural deck, change the roof type, work on most commercial buildings, or when the job triggers Local Laws 92/94. Landmarked buildings may also need Landmarks Preservation Commission approval."
+    a: "In New York City, it depends on the scope. NYC doesn't require a DOB permit to replace roofing and insulation above the roof deck, unless the energy code calls for added insulation. Replacing any of the deck or sheathing does need one. That applies to all buildings, not just houses. In landmark districts, visible work on pitched roofs or parapets can also need Landmarks approval."
   - q: "Who pulls the roofing permit in NYC?"
     a: "The licensed contractor files it through DOB NOW, not the property owner. That's one reason to hire a properly licensed roofer."
   - q: "How long does a roof replacement take in NYC?"
     a: "Most house and row-home roofs are finished in a single day; larger or more complex roofs take two or three. Add time for permits (same day for simple filings, a few weeks for complex ones) and for co-op or condo board approval (often 2–8 weeks)."
   - q: "What are Local Laws 92 and 94?"
-    a: "NYC laws passed in 2019 that require a sustainable roofing zone, meaning solar panels, a green roof or both, on new buildings and on certain roof replacements where the entire roof deck is replaced. Whether they apply depends on the building and the scope, so ask your contractor to check before you sign."
+    a: "NYC laws from 2019 that can require solar panels, a green roof or both on new buildings and when an existing building replaces its entire roof deck or roof assembly. A new membrane or new shingles over the existing deck is a different scope. Ask your contractor to check before you sign."
   - q: "What happens if I replace my roof without a required permit?"
     a: "You risk DOB violations and fines, and the unpermitted work can cause problems when you sell or refinance. A licensed contractor will tell you whether a permit is needed and file it."
   - q: "What should a NYC roof replacement estimate include?"
@@ -75,12 +75,12 @@ faq:
 ---
 ## Roof replacement cost by roof size
 
-Size sets the base price of a new roof. These ranges are installed prices from our own NYC jobs at $3–$10 per sq ft for asphalt shingles and $5–$14 per sq ft for a flat EPDM or TPO roof, including tear-off of one layer, new underlayment, flashing and cleanup:
+Size sets the base price of a new roof. These totals are estimates, worked out from our average installed prices: $3–$10 per sq ft for asphalt shingles, with a $5,500 minimum for a full roof, and $5–$14 per sq ft for a flat EPDM or TPO roof. They include tear-off of one layer, new underlayment, flashing and cleanup:
 
 | Roof size | Shingle roof | Flat roof |
 | --- | --- | --- |
-| 1,000 sq ft | $3,000–$10,000 | $5,000–$14,000 |
-| 1,500 sq ft | $4,500–$15,000 | $7,500–$21,000 |
+| 1,000 sq ft | $5,500–$10,000 | $5,000–$14,000 |
+| 1,500 sq ft | $5,500–$15,000 | $7,500–$21,000 |
 | 2,000 sq ft | $6,000–$20,000 | $10,000–$28,000 |
 | 3,000 sq ft | $9,000–$30,000 | $15,000–$42,000 |
 
@@ -88,11 +88,11 @@ Roof size isn't your home's floor area: a pitched roof is larger than the footpr
 
 ## Roof replacement cost by material
 
-Installed prices per square foot, with tear-off, from our own jobs across the five boroughs:
+Installed price per square foot with tear-off. The 1,500 sq ft totals are calculated from it. Metal, tile and slate are typical ranges for comparison, not prices from our own list:
 
 | Material | Per sq ft | 1,500 sq ft roof | Lifespan | Best for |
 | --- | --- | --- | --- | --- |
-| Asphalt shingles | $3–$10 | $4,500–$15,000 | 20–30 yrs | Most pitched roofs on houses |
+| Asphalt shingles | $3–$10 | $5,500–$15,000 | 20–30 yrs | Most pitched roofs on houses |
 | EPDM (rubber) | $5–$12 | $7,500–$18,000 | 20–30 yrs | Row houses and brownstones |
 | Modified bitumen | $9–$13 | $13,500–$19,500 | 20–30 yrs | Flat roofs with foot traffic |
 | TPO | $9–$14 | $13,500–$21,000 | 20–30 yrs | Flat roofs that need a cool roof |
@@ -114,10 +114,10 @@ On a flat roof, the details drive the price as much as the membrane: parapet wal
 Commercial, mixed-use and multi-family buildings use the same flat roof systems, so the base price per square foot is similar: TPO $9–$14, modified bitumen $9–$13 and PVC $10–$16. A 5,000 sq ft TPO roof, for example, starts around $45,000–$70,000 for materials and labor. On top of that come the things that make commercial jobs different:
 
 - **Insulation upgrades** to meet the NYC Energy Conservation Code.
-- **DOB permits**, required for virtually all commercial roof replacements.
+- **DOB permits**, needed when the deck is replaced or the energy code calls for added insulation.
 - **Access**: cranes or hoists, sidewalk sheds and work-hour limits.
 - **Rooftop equipment**: HVAC curbs, vents and solar mounts that need new flashing.
-- **Local Laws 92 and 94**, when the job replaces the entire roof deck.
+- **Local Laws 92 and 94**, when the job replaces the entire roof deck or roof assembly.
 
 We price every commercial roof in writing after a free inspection. See [commercial roof replacement](/commercial-roofing/roof-replacement/) and our page for [property managers and boards](/property-managers/).
 
@@ -144,7 +144,7 @@ Only one or two of these signs, on a roof under about 15 years old, usually mean
 
 ## What a NYC roof replacement estimate should include
 
-Never accept a verbal-only quote: NYC consumer protection rules require a written contract for home improvement work. Every estimate should itemize:
+Never accept a verbal-only quote: NYC [requires a written contract](https://www.nyc.gov/site/dca/consumers/shopping-services-home-improvement.page) for home improvement work over $200. Every estimate should itemize:
 
 - **Materials and labor.** The exact shingle or membrane system, underlayment, insulation and flashing.
 - **Tear-off and disposal.** How many layers come off, and where the debris goes (dumpster, container or truck).
@@ -160,17 +160,25 @@ Never accept a verbal-only quote: NYC consumer protection rules require a writte
 - **Choose the right material, not the most expensive.** Shingles are excellent value on pitched roofs; EPDM or TPO on flat ones.
 - **Bundle the work.** Replace aging [gutters](/siding-gutter/gutter-installation-repair/) and [skylights](/residential-roofing/skylight-installation-repair/) with the roof to avoid paying for access twice.
 - **Compare itemized estimates.** A low total that leaves out disposal, deck repair or permits isn't a low price.
-- **Ask about offers.** We offer discounts for seniors and veterans; ask when you book your free inspection.
+- **Use a current offer.** When we have one running, it's shown on this page with its end date.
 
 ## NYC rules that affect your new roof
 
+### DOB permits
+
+NYC's rule on work without a permit is about the scope, not the type of building. Repairing or replacing the roof covering and insulation **above the deck** needs no permit in any building, as long as the energy code doesn't require added insulation. Replacing any of the **deck or sheathing** does need one. See [DOB rule 1 RCNY 101-14, Table 2](https://www.nyc.gov/assets/buildings/rules/1_RCNY_101-14.pdf).
+
 ### Local Laws 92 and 94 (2019)
 
-These laws require a sustainable roofing zone, meaning solar panels, a green roof or a combination, on new buildings and on roof replacements where the entire existing roof deck is replaced. Your contractor should determine whether they apply before work begins.
+When a project replaces an entire existing **roof deck or roof assembly**, these laws can require a sustainable roofing zone: solar panels, a green roof or both. A new membrane or shingles over the existing deck is a different scope. The details and exceptions are in [DOB Buildings Bulletin 2019-010](https://www.nyc.gov/assets/buildings/bldgs_bulletins/bb_2019-010.pdf). We check before you sign.
 
 ### Cool roofs
 
-NYC's energy code requires most new and replacement low-slope roofs to have a reflective, light-colored surface. White TPO meets it naturally; dark membranes usually need a reflective coating. Read more in our [TPO roofing guide](/tpo-roofing-guide/).
+NYC sets a minimum reflectance for new **and replacement** roofs, flat and pitched. Roofs with a slope of 2:12 or less need an initial solar reflectance of at least 0.7 (or an SRI of 82); steeper roofs need 0.25 (or an SRI of 39). Small jobs, under both half the roof and 500 sq ft, are exempt. White TPO meets the flat-roof number; ordinary black rubber doesn't, so it needs a reflective version or coating. Source: [2022 NYC Building Code, sections 1504.9 and 1511.1](https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter15_RoofsRooftopsWBwm.pdf). Read more in our [TPO roofing guide](/tpo-roofing-guide/).
+
+### Landmarked buildings
+
+The Landmarks Preservation Commission lists **replacing a flat roofing system** among work that doesn't need its permit. Changing visible pitched roofing, cornices or parapets can. See the [LPC Permit Guidebook](https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter1_Restoration.pdf).
 
 ### Co-ops and condos
 

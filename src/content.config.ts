@@ -12,6 +12,8 @@ const base = {
   intro: z.string().optional(),
   image: z.string().optional(),
   imageAlt: z.string().optional(),
+  heroImage: z.string().optional(), // larger photo for the hero when `image` is too small to fill it
+  heroAlt: z.string().optional(),
   answer: z.string().optional(), // 40-60 word direct answer shown first (AEO)
   faq,
   related: z.array(z.string()).default([]),

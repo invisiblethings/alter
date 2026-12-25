@@ -8,7 +8,7 @@ h1: "What to expect when you hire us, step by step"
 intro: "Hiring a roofer shouldn't feel like a gamble. Here's exactly how a job goes with Alter Phase Roofing Contracting, from your first call to the warranty in your hand."
 image: "/wp-content/uploads/2024/04/AlterPhase-Roof-Inspection.jpg"
 imageAlt: "Alter Phase Roofing Contracting roofer inspecting a roof"
-answer: "Every Alter Phase Roofing Contracting job follows four steps: a free on-site inspection with photos; a written, itemized estimate, usually within 24 hours; the work done by our own crew with the owner involved; and a final walkthrough with written warranties of up to 50 years on materials and 25 years on workmanship."
+answer: "Every Alter Phase Roofing Contracting job follows four steps: a free on-site inspection with photos; a written, itemized estimate, usually within 24 hours; the work done by our own crew with the owner involved; and a final walkthrough with written warranties of up to 50 years on GAF shingle systems and 25 years on workmanship."
 faq:
   - q: "How much does the inspection cost?"
     a: "Nothing. Inspections and estimates are free and come with no obligation."
@@ -34,7 +34,7 @@ We schedule a start date and keep you updated if weather moves it. On the day, w
 
 ## Step 4: Walkthrough and warranty
 
-When we're done, we walk the job with you, show you photos, and answer every question. You get your warranties in writing: up to 50 years from the manufacturer on materials and up to 25 years from us on workmanship. Then we're one phone call away for as long as you own the house.
+When we're done, we walk the job with you, show you photos, and answer every question. You get your warranties in writing: up to 50 years from GAF on shingle roof systems and up to 25 years from us on workmanship. Then we're one phone call away for as long as you own the house.
 
 ## Our commitment: 100% satisfaction
 

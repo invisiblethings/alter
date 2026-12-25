@@ -15,7 +15,7 @@ area: "Staten Island"
 prices: ["repairs"]
 image: "/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-11.jpg"
 imageAlt: "Flat roofing project by Alter Phase Roofing Contracting on Staten Island"
-answer: "Alter Phase Roofing Contracting provides roof repair, roof replacement, flat roofing, roof inspections, skylights, gutters, siding and commercial roofing on Staten Island. Most repairs cost <strong>$300–$1,200</strong> and most home replacements <strong>$10,000–$30,000</strong>. Every job starts with a free inspection with photos."
+answer: "Alter Phase Roofing Contracting provides roof repair, roof replacement, flat roofing, roof inspections, skylights, gutters, siding and commercial roofing on Staten Island. Most repairs cost <strong>$300–$1,200</strong> and most home replacements <strong>$5,500–$30,000</strong>. Every job starts with a free inspection with photos."
 related:
   - "/roof-repair/"
   - "/residential-roofing/roof-replacement/"
@@ -46,7 +46,7 @@ Leaks, shingles, flashing and storm damage, fixed at the cause. Most repairs cos
 
 ### [Roof replacement](/residential-roofing/roof-replacement/)
 
-Full tear-off and new roof with up to 50-year manufacturer and 25-year workmanship warranties.
+Full tear-off and new roof with up to 50-year GAF shingle and 25-year workmanship warranties.
 
 ### [Flat roofing](/flat-roofing/)
 
@@ -98,11 +98,11 @@ Prices depend on your roof, but you shouldn't have to guess. Most repairs on Sta
 
 ## Why Staten Island homeowners pick us
 
-- **Family-owned, with 19+ years in roofing.** Based right here on Staten Island.
+- **Family-owned, on Staten Island.** Owner Marke has 19+ years in roofing.
 - **The owner shows up.** Marke is part of every job, and our own crew does the work.
 - **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, fully insured.
 - **Reviews you can read.** Rated 5.0 stars across 163 reviews, 118 of them on Google.
-- **Warranties in writing.** Up to 50 years from the manufacturer and up to 25 years on our workmanship.
+- **Warranties in writing.** Up to 50 years from GAF on shingle roof systems and up to 25 years on our workmanship.
 
 ## Not sure what you need?
 

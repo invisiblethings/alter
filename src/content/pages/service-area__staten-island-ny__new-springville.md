@@ -42,7 +42,7 @@ faq:
   - q: "Do you work in New Springville?"
     a: "Yes. New Springville is in the middle of Staten Island, a short drive from our base at 61 Appleby Ave. We repair and replace roofs on houses, townhouses and high-ranches all over ZIP 10314, and we answer emergency leak calls 24/7."
   - q: "How much does a new roof cost in New Springville?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island, and most full replacements land between $10,000 and $30,000. A townhouse roof is usually at the lower end and a large detached house at the higher end. You get an exact written price after a free inspection."
+    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island, and most full replacements land between $5,500 and $30,000, depending mostly on size. A townhouse roof is usually at the lower end and a large detached house at the higher end. You get an exact written price after a free inspection."
   - q: "Can you replace one townhouse roof in a row?"
     a: "Yes. We replace a single unit's roof and tie the new shingles and flashing into the neighboring roofs on both sides, so water can't get in at the seams. Ask your HOA first if your development has rules about shingle color."
   - q: "Why does my high-ranch leak where the flat roof meets the shingles?"
@@ -79,7 +79,7 @@ Colonials, capes and split-levels with asphalt shingle roofs. After 20 years, cu
 
 ## What a roof costs in New Springville
 
-New Springville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$10,000 and $30,000**. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
+New Springville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$5,500 and $30,000**, depending mostly on size. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
 
 ## Why New Springville homeowners call Alter Phase Roofing Contracting
 

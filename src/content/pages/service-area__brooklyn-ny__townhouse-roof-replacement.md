@@ -15,7 +15,7 @@ area: "Brooklyn"
 wizard: "Roof replacement"
 image: "/wp-content/uploads/2025/04/flat-roof-on-a-typical-Brooklyn-building.webp"
 imageAlt: "Flat roof on a Brooklyn townhouse, replaced by Alter Phase Roofing Contracting"
-answer: "Townhouse roof replacement in Brooklyn typically costs <strong>$6,500–$17,000</strong> for a 1,000 sq ft flat roof, or about $6.50–$17 per sq ft, based on Alter Phase Roofing Contracting's average prices from hundreds of Brooklyn townhouse, row house and brownstone roofs. Smaller row house roofs (600–800 sq ft) cost about $3,900–$13,600. Most townhouse roof repairs cost $400–$1,200."
+answer: "Townhouse roof replacement in Brooklyn typically costs <strong>$6,500–$17,000</strong> for a 1,000 sq ft flat roof, or about $6.50–$17 per sq ft, based on Alter Phase Roofing Contracting's average Brooklyn price. Calculated by size, smaller row house roofs (600–800 sq ft) cost about $3,900–$13,600. Most townhouse roof repairs cost $400–$1,200."
 figures:
   - src: "/images/guides/brooklyn-townhouse-roof/townhouse-roof-replacement-cost-brooklyn.jpg"
     w: 1200
@@ -35,7 +35,7 @@ related:
   - "/roof-replacement-guide-nyc/"
 faq:
   - q: "How much does it cost to replace a townhouse roof?"
-    a: "In Brooklyn, replacing a townhouse roof typically costs $6,500–$17,000 for a 1,000 sq ft flat roof, about $6.50–$17 per sq ft installed with tear-off. These are Alter Phase Roofing Contracting's average prices from hundreds of Brooklyn townhouse, row house and brownstone roofs. The number of old layers, deck repairs, parapet work and access set the final price."
+    a: "In Brooklyn, replacing a townhouse roof typically costs $6,500–$17,000 for a 1,000 sq ft flat roof, about $6.50–$17 per sq ft installed with tear-off. That is Alter Phase Roofing Contracting's average for Brooklyn. The number of old layers, deck repairs, parapet work and access set the final price."
   - q: "How much is a new roof on a townhouse?"
     a: "It depends mostly on the roof size. In Brooklyn, a 600 sq ft row house roof costs about $3,900–$10,200, an 800 sq ft roof $5,200–$13,600, a 1,000 sq ft brownstone roof $6,500–$17,000 and a 1,200 sq ft roof $7,800–$20,400."
   - q: "What is the average cost to replace a townhouse roof?"
@@ -49,11 +49,11 @@ faq:
   - q: "How much does townhouse roof repair cost?"
     a: "Most townhouse roof repairs in Brooklyn cost $400–$1,200: flat roof leaks, open seams and blisters $400–$1,200, flashing replacement $450–$900 and skylight or hatch leaks $500–$1,200. Storm damage or rotted decking can run $1,500–$3,500. You get a written price after a free inspection."
   - q: "Do I need a permit to replace a townhouse roof in Brooklyn?"
-    a: "Replacing the roof covering like-for-like on a one- or two-family house usually doesn't need a DOB permit. You do need one to replace or change the structural deck or the roof type. Brownstones in historic districts such as Park Slope, Brooklyn Heights and Fort Greene may also need Landmarks Preservation Commission approval for work visible from the street. We check what your building needs before work starts."
+    a: "Often not. NYC doesn't require a DOB permit to replace roofing and insulation above the roof deck, unless the energy code calls for added insulation. Replacing any of the deck or sheathing does need one. For brownstones in historic districts such as Park Slope or Fort Greene, the Landmarks Preservation Commission lists replacing a flat roofing system as work that doesn't need its permit; visible work on parapets, cornices or pitched roofs can. We check your building before work starts."
   - q: "How long does a townhouse roof replacement take?"
     a: "Many Brooklyn townhouse roofs are replaced in a single day. Roofs with several old layers, rotted deck or parapet repairs can take two to three days, and weather can add time. We keep the roof watertight at the end of every day."
   - q: "What is the best roof for a Brooklyn townhouse?"
-    a: "For flat townhouse roofs, EPDM rubber, white TPO and modified bitumen are the proven choices. EPDM is the most cost-effective, TPO reflects summer heat and meets NYC cool-roof rules, and modified bitumen stands up best to foot traffic and rooftop equipment."
+    a: "For flat townhouse roofs, EPDM rubber, white TPO and modified bitumen are the proven choices. EPDM is the most cost-effective, TPO reflects summer heat and meets NYC's cool-roof rule without a coating, and modified bitumen stands up best to foot traffic and rooftop equipment."
   - q: "How long does a townhouse roof last?"
     a: "A properly installed flat roof on a townhouse lasts about 20–30 years. Clear drains, sound parapet coping and a quick fix for small leaks are what get it to the long end of that range."
   - q: "How do I know if my townhouse roof needs to be replaced?"
@@ -66,7 +66,7 @@ Most Brooklyn townhouses, row houses and brownstones are owned outright, so the 
 
 1. **Free inspection.** We check the whole roof, the parapets, the drains and the top-floor ceiling, scan for hidden moisture with an infrared (thermal imaging) camera and photograph everything.
 2. **Written, itemized price.** Usually within 24 hours, with a per-sheet price for any rotted deck, so there are no surprises.
-3. **Approvals.** DOB permits when the job needs one, co-op or condo board paperwork, and Landmarks Preservation Commission approval for brownstones in historic districts when it applies.
+3. **Approvals.** DOB permits when the job needs one, co-op or condo board paperwork, and Landmarks approval in historic districts when visible work needs it.
 4. **Protection.** Neighbors' roofs, the roof hatch, the stairwell and the sidewalk are protected before tear-off starts.
 5. **Tear-off to the deck.** Many Brooklyn roofs have three or four old layers. They all come off, so the new roof sits flat and drains properly.
 6. **Deck repair.** Rotted planks and plywood are replaced.
@@ -77,7 +77,7 @@ Most Brooklyn townhouses, row houses and brownstones are owned outright, so the 
 
 ## Townhouse roof replacement cost in Brooklyn
 
-These are average prices from the hundreds of townhouse, row house and brownstone roofs we've replaced across Brooklyn, for a full flat roof replacement with tear-off:
+Estimates for a full flat roof replacement with tear-off, calculated by roof size from our average Brooklyn price of $6,500–$17,000 per 1,000 sq ft:
 
 | Roof size | Typical building | Cost in Brooklyn |
 | --- | --- | --- |
@@ -119,6 +119,6 @@ We replace and repair roofs on brownstones, limestone and brick row houses, two-
 
 ## Why Brooklyn townhouse owners hire us
 
-We've replaced hundreds of townhouse, row house and brownstone roofs in Brooklyn, so we know how these buildings are put together: shared walls, parapets, plank decks and roofs that have been patched for decades. Alter Phase Roofing Contracting is family-owned, with 19+ years in roofing. Owner Marke is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars from 163 reviews. New roofs come with GAF system warranties of up to 50 years and up to 25 years on our workmanship, in writing.
+We've replaced hundreds of townhouse, row house and brownstone roofs in Brooklyn, so we know how these buildings are put together: shared walls, parapets, plank decks and roofs that have been patched for decades. Alter Phase Roofing Contracting is family-owned. Owner Marke has 19+ years in roofing and is part of every job, and our own crew does the work. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP), fully insured, and rated 5.0 stars from 163 reviews. New roofs come with GAF system warranties of up to 50 years and up to 25 years on our workmanship, in writing.
 
 **Next step:** call or text (929) 370-1552 for a free townhouse roof inspection anywhere in Brooklyn, or [request your free estimate online](/free-estimate/). Leaking right now? We answer 24/7.

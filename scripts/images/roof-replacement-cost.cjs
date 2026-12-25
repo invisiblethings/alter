@@ -57,11 +57,11 @@ const sizeCard = `
 </style>
 <div class="head"><span class="kick">NYC roof replacement · 2026</span>
 <h1>Roof replacement cost by roof size</h1>
-<p class="sub">Installed prices from our own NYC jobs, including tear-off, materials and labor.</p></div>
+<p class="sub">Estimates from our average installed price per sq ft, with tear-off, materials and labor.</p></div>
 <div class="grid">${sizes.map((s) => `<div class="sz"><h2>${s.toLocaleString('en-US')} sq ft roof</h2>
-<div class="l"><span>Asphalt shingles</span><b>${$(s * 3)}–${$(s * 10)}</b></div>
+<div class="l"><span>Asphalt shingles</span><b>${$(Math.max(s * 3, 5500))}–${$(s * 10)}</b></div>
 <div class="l f"><span>Flat roof (EPDM, TPO)</span><b>${$(s * 5)}–${$(s * 14)}</b></div></div>`).join('')}</div>
-<div class="note"><span><small>Most NYC homes</small><strong>$10,000–$30,000+</strong></span><em>Free inspection<br>Written price in 24 hrs</em></div>`;
+<div class="note"><span><small>New roof, small to large home</small><strong>$5,500–$30,000+</strong></span><em>Free inspection<br>Written price in 24 hrs</em></div>`;
 
 // 2. Cost per sq ft by material.
 const mats = [
@@ -77,7 +77,7 @@ const mats = [
 const matCard = `
 <div class="head"><span class="kick">NYC roof replacement · 2026</span>
 <h1>Roof replacement cost per square foot, by material</h1>
-<p class="sub">Installed, with tear-off. Average prices from our own jobs across all five boroughs.</p></div>
+<p class="sub">Installed, with tear-off, NYC 2026. Metal, tile and slate are typical market ranges.</p></div>
 <div class="rows">${mats.map((m) => `<div class="row${m.lo >= 15 ? ' hot' : ''}"><div class="t"><span style="color:#0a1322;font-weight:800">${m.n}<small>${m.life}</small></span><span>${$(m.lo)}–${$(m.hi)}</span></div>${bar(m.lo, m.hi, 40)}</div>`).join('')}</div>
 <div class="note"><span><small>Best value</small><strong>Shingles &amp; EPDM</strong></span><em>Per sq ft, installed<br>Lifespan in grey</em></div>`;
 
@@ -92,7 +92,7 @@ const bor = [
 const borCard = `
 <div class="head"><span class="kick">NYC roof replacement · 2026</span>
 <h1>New flat roof cost in each NYC borough</h1>
-<p class="sub">Full replacement of a typical 1,000 sq ft flat roof. Access, attached walls and building rules change the price.</p></div>
+<p class="sub">Full replacement of a typical 1,000 sq ft flat roof. Access and attached walls change the price. The Bronx range is our estimate.</p></div>
 <div class="rows" style="gap:30px">${bor.map((b) => `<div class="row"><div class="t">${b.n}<span>${$(b.lo)}–${$(b.hi)}${b.n === 'Manhattan' ? '+' : ''}</span></div>${bar(b.lo, b.hi, 24000)}</div>`).join('')}</div>
 <div class="note"><span><small>Same roof, Manhattan vs. Staten Island</small><strong>60%+ more</strong></span><em>Free inspection<br>in all 5 boroughs</em></div>`;
 
