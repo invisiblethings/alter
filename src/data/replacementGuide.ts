@@ -78,7 +78,7 @@ export const boroughGuides = guides.map((g) => {
   return {
     ...g,
     flat: { low: b.low, high: b.high },
-    // A typical 1,500 sq ft roof. Shingles use one price per sq ft in every borough, with the job minimum.
+    // A typical 1,500 sq ft roof. Shingles use one price per sq ft in every borough.
     shingle: shingleRange(1500),
     drivers: b.drivers,
   };

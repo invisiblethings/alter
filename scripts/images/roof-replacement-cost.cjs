@@ -59,9 +59,9 @@ const sizeCard = `
 <h1>Roof replacement cost by roof size</h1>
 <p class="sub">Estimates from our average installed price per sq ft, with tear-off, materials and labor.</p></div>
 <div class="grid">${sizes.map((s) => `<div class="sz"><h2>${s.toLocaleString('en-US')} sq ft roof</h2>
-<div class="l"><span>Asphalt shingles</span><b>${$(Math.max(s * 3, 5500))}–${$(s * 10)}</b></div>
+<div class="l"><span>Asphalt shingles</span><b>${$(s * 3)}–${$(s * 10)}</b></div>
 <div class="l f"><span>Flat roof (EPDM, TPO)</span><b>${$(s * 5)}–${$(s * 14)}</b></div></div>`).join('')}</div>
-<div class="note"><span><small>New roof, small to large home</small><strong>$5,500–$30,000+</strong></span><em>Free inspection<br>Written price in 24 hrs</em></div>`;
+<div class="note"><span><small>New roof, small to large home</small><strong>$3,000–$30,000+</strong></span><em>Free inspection<br>Written price in 24 hrs</em></div>`;
 
 // 2. Cost per sq ft by material.
 const mats = [

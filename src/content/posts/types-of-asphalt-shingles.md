@@ -29,7 +29,7 @@ faq:
   - q: "Are 3-tab shingles still made?"
     a: "They're still available but far less common; most manufacturers and roofers now steer homeowners toward architectural shingles for their better performance and warranties."
   - q: "How much does a new asphalt shingle roof cost in NYC?"
-    a: "About $3–$10 per square foot installed, so roughly $5,500–$12,000 for a 1,200 sq ft roof, depending on the shingle line, tear-off, deck repairs and access."
+    a: "About $3–$10 per square foot installed, so roughly $3,600–$12,000 for a 1,200 sq ft roof, depending on the shingle line, tear-off, deck repairs and access."
 ---
 ![Different shingle colors and styles](/wp-content/uploads/2024/06/Different-Shingle-Colors-and-Styles-GAF-Alterphaseroofing.webp)
 

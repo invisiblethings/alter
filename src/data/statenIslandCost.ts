@@ -1,6 +1,6 @@
 // Content for /roof-replacement-cost-staten-island/ (layout: borough-cost,
 // BoroughCostView). Prices come from src/data/costs.ts: shingles $3–$10 per
-// sq ft with a $5,500 minimum, and the Staten Island range for a typical
+// sq ft, and the Staten Island range for a typical
 // 1,000 sq ft flat roof. Totals by size are calculated from those. Images are
 // rendered by scripts/images/cost-guides.cjs, metadata by add-metadata.py.
 const DIR = '/images/guides/staten-island-roof-cost';
@@ -13,7 +13,7 @@ export const siImages = {
 };
 
 const quick = [
-  { k: 'Shingle roof, 1,500 sq ft', v: '$5,500–$15,000' },
+  { k: 'Shingle roof, 1,500 sq ft', v: '$4,500–$15,000' },
   { k: 'Shingle roof, 2,000 sq ft', v: '$6,000–$20,000' },
   { k: 'Shingles, per sq ft installed', v: '$3–$10' },
   { k: 'Typical 1,000 sq ft flat roof', v: '$5,000–$13,000' },
@@ -22,9 +22,9 @@ const quick = [
 ];
 
 const types = [
-  { t: 'Townhouse', size: 'Shingle roof, about 900 sq ft', p: '$5,500–$9,000', where: 'New Springville, Arden Heights, Rossville, Bulls Head', note: 'One unit in an attached row. The new roof is tied into the neighbors on both sides, and the HOA may set the shingle color.', link: { u: '/service-area/staten-island-ny/new-springville/', t: 'Roofing in New Springville' } },
-  { t: 'Semi-attached house', size: 'Shingle roof, about 1,200 sq ft', p: '$5,500–$12,000', where: 'Great Kills, Eltingville, South Beach, Mariners Harbor', note: 'One shared line with the house next door, which needs its own flashing or a woven joint.', link: { u: '/service-area/staten-island-ny/great-kills/', t: 'Roofing in Great Kills' } },
-  { t: 'Detached house', size: 'Shingle roof, about 1,800 sq ft', p: '$5,500–$18,000', where: 'Westerleigh, Huguenot, Annadale, New Dorp', note: 'Usually has a driveway for the truck and dumpster, which keeps labor down. Dormers and porches add flashing.', link: { u: '/residential-roofing/roof-replacement/', t: 'Roof replacement on Staten Island' } },
+  { t: 'Townhouse', size: 'Shingle roof, about 900 sq ft', p: '$2,700–$9,000', where: 'New Springville, Arden Heights, Rossville, Bulls Head', note: 'One unit in an attached row. The new roof is tied into the neighbors on both sides, and the HOA may set the shingle color.', link: { u: '/service-area/staten-island-ny/new-springville/', t: 'Roofing in New Springville' } },
+  { t: 'Semi-attached house', size: 'Shingle roof, about 1,200 sq ft', p: '$3,600–$12,000', where: 'Great Kills, Eltingville, South Beach, Mariners Harbor', note: 'One shared line with the house next door, which needs its own flashing or a woven joint.', link: { u: '/service-area/staten-island-ny/great-kills/', t: 'Roofing in Great Kills' } },
+  { t: 'Detached house', size: 'Shingle roof, about 1,800 sq ft', p: '$5,400–$18,000', where: 'Westerleigh, Huguenot, Annadale, New Dorp', note: 'Usually has a driveway for the truck and dumpster, which keeps labor down. Dormers and porches add flashing.', link: { u: '/residential-roofing/roof-replacement/', t: 'Roof replacement on Staten Island' } },
   { t: 'Large or complex roof', size: 'Shingle roof, about 3,000 sq ft', p: '$9,000–$30,000', where: 'Todt Hill, Emerson Hill, Lighthouse Hill, Tottenville', note: 'Steep slopes, many valleys and several chimneys. Plan on more than one day.', link: { u: '/service-area/staten-island-ny/todt-hill/', t: 'Roofing in Todt Hill' } },
   { t: 'Flat roof', size: 'About 1,000 sq ft', p: '$5,000–$13,000', where: 'St. George, Tompkinsville, Stapleton, Arrochar', note: 'Two- and three-family houses, mixed-use buildings and rear extensions. EPDM costs least; TPO and PVC cost more.', link: { u: '/flat-roofing/', t: 'Flat roofing on Staten Island' } },
 ];
@@ -46,7 +46,7 @@ export const siPage = {
   calcStart: 'shingle' as 'flat' | 'shingle',
   permitFact: ['Permits checked for you', 'Filed only when your job needs one'],
   ticks: [
-    'New shingle roofs from <strong>$5,500</strong>, priced in writing first',
+    'Shingle roofs at <strong>$3–$10 per sq ft</strong>, priced in writing first',
     'Townhouses, semi-attached, detached and flat roofs',
     'Most homes finished in <strong>one day</strong> by our own crew',
   ],
@@ -54,7 +54,7 @@ export const siPage = {
   wizardTitle: 'Get your free Staten Island roof estimate',
   costs: {
     kicker: '2026 Staten Island prices', h2: 'How much does a new roof cost on Staten Island?',
-    lead: 'Asphalt shingle roofs cost <strong>$3–$10 per sq ft</strong> installed, with a <strong>$5,500</strong> minimum for a full roof. That makes a 1,500 sq ft roof about <strong>$5,500–$15,000</strong>. A typical 1,000 sq ft flat roof costs <strong>$5,000–$13,000</strong>.',
+    lead: 'Asphalt shingle roofs cost <strong>$3–$10 per sq ft</strong> installed, or <strong>$300–$1,000 per square</strong>. That makes a 1,500 sq ft roof about <strong>$4,500–$15,000</strong>. A typical 1,000 sq ft flat roof costs <strong>$5,000–$13,000</strong>.',
     glance: 'Staten Island roof prices at a glance', depends: 'layers, pitch, the deck and flashing', calc: 'Pick your home and see the price',
   },
   building: { kicker: 'Townhouses to Todt Hill', h2: 'Staten Island roof replacement cost by type of home', lead: 'Find the home closest to yours. Totals are estimates, calculated from our price per sq ft and a typical roof size.' },
@@ -70,6 +70,6 @@ export const siPage = {
     after: 'Attached homes on the North Shore with no driveway can price closer to a Brooklyn row house. See our <a href="/roof-replacement-cost-in-brooklyn-ny/">Brooklyn roof cost guide</a> or the <a href="/roof-replacement-guide-nyc/">citywide guide</a>.',
   },
   factors: { h2: '7 things that set the price of a Staten Island roof', lead: 'Two houses on the same block can get very different quotes. These seven items explain most of the gap.', cta: 'Get an itemized quote' },
-  repair: { kicker: 'Before you spend $5,500+', h2: 'Do you need a new roof, or just a repair?' },
+  repair: { kicker: 'Before you buy a new roof', h2: 'Do you need a new roof, or just a repair?' },
   author: "is part of every job the company does on Staten Island and across the city. Per sq ft prices are the company's averages; totals by size are calculated from them.",
 };

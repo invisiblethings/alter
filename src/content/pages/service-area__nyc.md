@@ -15,7 +15,7 @@ area: "New York City"
 prices: ["boroughs", "flat", "pitched"]
 image: "/wp-content/uploads/2024/04/NYC-Roofs-From-Above.jpg"
 imageAlt: "Aerial view of New York City rooftops"
-answer: "Alter Phase Roofing Contracting is a family-owned NYC roofing contractor based on Staten Island and serving Staten Island, Brooklyn, Manhattan, Queens and the Bronx. Most NYC roof repairs cost $300–$1,200 and full replacements $5,500–$30,000+, depending on the size, borough, roof type and access."
+answer: "Alter Phase Roofing Contracting is a family-owned NYC roofing contractor based on Staten Island and serving Staten Island, Brooklyn, Manhattan, Queens and the Bronx. Most NYC roof repairs cost $300–$1,200 and full replacements $3,000–$30,000+, depending on the size, borough, roof type and access."
 related:
   - "/service-area/staten-island-ny/"
   - "/service-area/brooklyn-ny/"
@@ -28,7 +28,7 @@ faq:
   - q: "Which parts of NYC do you serve?"
     a: "We're based on Staten Island and work across Staten Island, Brooklyn, Manhattan, Queens and the Bronx."
   - q: "How much does a new roof cost in NYC?"
-    a: "Most NYC roof replacements cost $5,500–$30,000+. A 1,000 sq ft flat roof ranges from about $5,000–$13,000 on Staten Island to $8,000–$22,000+ in Manhattan. Our NYC cost guide breaks it down by material and borough."
+    a: "Most NYC roof replacements cost $3,000–$30,000+. A 1,000 sq ft flat roof ranges from about $5,000–$13,000 on Staten Island to $8,000–$22,000+ in Manhattan. Our NYC cost guide breaks it down by material and borough."
   - q: "Are you licensed to work in New York City?"
     a: "Yes. We hold an active NYC Department of Consumer and Worker Protection Home Improvement Contractor license (#2129904-DCWP) and are fully insured."
   - q: "Do you handle NYC roofing permits?"

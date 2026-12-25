@@ -23,7 +23,7 @@ wizard: "Roof replacement"
 prices: ["pitched", "repairs"]
 image: "/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-9.jpg"
 imageAlt: "Shingle roof replacement in progress by Alter Phase Roofing Contracting on Staten Island"
-answer: "Alter Phase Roofing Contracting repairs and replaces roofs in Great Kills, Staten Island (ZIP 10308). Most roof repairs cost <strong>$300–$1,200</strong> and a new shingle roof on a 1,500 sq ft roof costs about <strong>$5,500–$15,000</strong>. About 4 in 10 homes here date from 1965 to 1979, so many roofs are due for a check. Inspections are free and come with photos."
+answer: "Alter Phase Roofing Contracting repairs and replaces roofs in Great Kills, Staten Island (ZIP 10308). Most roof repairs cost <strong>$300–$1,200</strong> and a new shingle roof on a 1,500 sq ft roof costs about <strong>$4,500–$15,000</strong>. About 4 in 10 homes here date from 1965 to 1979, so many roofs are due for a check. Inspections are free and come with photos."
 projects:
   - title: "Full shingle roof replacement"
     location: "Staten Island, NY 10314"
@@ -88,11 +88,11 @@ One leak around a pipe, chimney or dormer on a roof with years left is a [repair
 
 | Roof | Price |
 | --- | --- |
-| 1,200 sq ft shingle roof | $5,500–$12,000 |
-| 1,500 sq ft shingle roof | $5,500–$15,000 |
+| 1,200 sq ft shingle roof | $3,600–$12,000 |
+| 1,500 sq ft shingle roof | $4,500–$15,000 |
 | 2,000 sq ft shingle roof | $6,000–$20,000 |
 
-These are estimates from our price of $3–$10 per sq ft installed, with a $5,500 minimum for a full roof. See the [Staten Island roof cost guide](/roof-replacement-cost-staten-island/) for flat roofs, add-ons and a calculator.
+These are estimates from our price of $3–$10 per sq ft installed. See the [Staten Island roof cost guide](/roof-replacement-cost-staten-island/) for flat roofs, add-ons and a calculator.
 
 ## Who does the work
 

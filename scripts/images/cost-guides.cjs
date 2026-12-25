@@ -24,10 +24,10 @@ const note = (small, strong, em) => `<div class="note"><span><small>${small}</sm
 const cards = (rows) => `<div class="grid">${rows.map(([t, d, p]) => `<div class="bt"><div><h2>${t}</h2><p>${d}</p></div><b>${p}</b></div>`).join('')}</div>`;
 const list = (rows) => `<div class="dl">${rows.map(([t, s], i) => `<div><i>${i + 1}</i><p><b>${t}</b><span>${s}</span></p></div>`).join('')}</div>`;
 
-const siTypes = grid + head('Staten Island roofs · 2026', 'What a new roof costs on Staten Island', 'Installed, with tear-off. Estimates by roof size at $3–$10 per sq ft for shingles, $5,500 minimum.') + cards([
-  ['Townhouse', 'Shingles, about 900 sq ft', '$5,500–$9,000'],
-  ['Semi-attached', 'Shingles, about 1,200 sq ft', '$5,500–$12,000'],
-  ['Detached house', 'Shingles, about 1,800 sq ft', '$5,500–$18,000'],
+const siTypes = grid + head('Staten Island roofs · 2026', 'What a new roof costs on Staten Island', 'Installed, with tear-off. Estimates by roof size at $3–$10 per sq ft for shingles.') + cards([
+  ['Townhouse', 'Shingles, about 900 sq ft', '$2,700–$9,000'],
+  ['Semi-attached', 'Shingles, about 1,200 sq ft', '$3,600–$12,000'],
+  ['Detached house', 'Shingles, about 1,800 sq ft', '$5,400–$18,000'],
   ['Large or complex', 'Shingles, about 3,000 sq ft', '$9,000–$30,000'],
   ['Flat roof', 'Typical job, about 1,000 sq ft', '$5,000–$13,000'],
 ]) + note('Most roof repairs', '$300–$1,200', 'Free inspection<br>Written price in 24 hrs');

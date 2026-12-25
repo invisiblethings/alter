@@ -15,7 +15,7 @@ area: "Staten Island"
 prices: ["repairs"]
 image: "/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-11.jpg"
 imageAlt: "Flat roofing project by Alter Phase Roofing Contracting on Staten Island"
-answer: "Alter Phase Roofing Contracting provides roof repair, roof replacement, flat roofing, roof inspections, skylights, gutters, siding and commercial roofing on Staten Island. Most repairs cost <strong>$300–$1,200</strong> and most home replacements <strong>$5,500–$30,000</strong>. Every job starts with a free inspection with photos."
+answer: "Alter Phase Roofing Contracting provides roof repair, roof replacement, flat roofing, roof inspections, skylights, gutters, siding and commercial roofing on Staten Island. Most repairs cost <strong>$300–$1,200</strong> and most home replacements <strong>$3,000–$30,000</strong>. Every job starts with a free inspection with photos."
 related:
   - "/roof-repair/"
   - "/residential-roofing/roof-replacement/"

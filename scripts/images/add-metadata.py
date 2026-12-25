@@ -45,7 +45,7 @@ LEAK = {
 REPLACE = {
     'roof-replacement-cost-nyc-by-roof-size.jpg': (
         'Roof replacement cost in NYC by roof size (2026)',
-        'Roof replacement cost in NYC by roof size, 2026: 1,000 sq ft asphalt shingle roof $5,500-$10,000 and flat roof $5,000-$14,000; 1,500 sq ft $5,500-$15,000 and $7,500-$21,000; 2,000 sq ft $6,000-$20,000 and $10,000-$28,000; 3,000 sq ft $9,000-$30,000 and $15,000-$42,000. Estimates calculated from Alter Phase Roofing Contracting average price per square foot.',
+        'Roof replacement cost in NYC by roof size, 2026: 1,000 sq ft asphalt shingle roof $3,000-$10,000 and flat roof $5,000-$14,000; 1,500 sq ft $4,500-$15,000 and $7,500-$21,000; 2,000 sq ft $6,000-$20,000 and $10,000-$28,000; 3,000 sq ft $9,000-$30,000 and $15,000-$42,000. Estimates calculated from Alter Phase Roofing Contracting average price per square foot.',
         ['roof replacement cost by size', '2,000 sq ft roof cost', 'new roof cost', 'infographic'],
     ),
     'roof-replacement-cost-per-square-foot-by-material.jpg': (
@@ -76,7 +76,7 @@ TOWNHOUSE = {
 BROOKLYN = {
     'brooklyn-roof-replacement-cost-by-building-type.jpg': (
         'Roof replacement cost in Brooklyn by building type (2026)',
-        'What a new roof costs in Brooklyn in 2026, with tear-off: row house flat roof (600-800 sq ft) $3,900-$13,600, brownstone (1,000 sq ft) $6,500-$17,000, two- or three-family (1,200 sq ft) $7,800-$20,400, detached house shingle roof (1,500 sq ft) $5,500-$15,000. Most roof repairs $300-$1,200. Estimates calculated from Alter Phase Roofing Contracting average Brooklyn price.',
+        'What a new roof costs in Brooklyn in 2026, with tear-off: row house flat roof (600-800 sq ft) $3,900-$13,600, brownstone (1,000 sq ft) $6,500-$17,000, two- or three-family (1,200 sq ft) $7,800-$20,400, detached house shingle roof (1,500 sq ft) $4,500-$15,000. Most roof repairs $300-$1,200. Estimates calculated from Alter Phase Roofing Contracting average Brooklyn price.',
         ['brownstone roof replacement cost', 'row house roof cost', 'flat roof replacement cost Brooklyn', 'infographic'],
     ),
     'brooklyn-roof-cost-vs-other-nyc-boroughs.jpg': (
@@ -94,7 +94,7 @@ BROOKLYN = {
 STATEN = {
     'staten-island-roof-replacement-cost-by-home-type.jpg': (
         'Roof replacement cost on Staten Island by type of home',
-        'Staten Island roof replacement cost in 2026: townhouse $5,500-$9,000; semi-attached house $5,500-$12,000; detached house $5,500-$18,000; large or complex roof $9,000-$30,000; typical 1,000 sq ft flat roof $5,000-$13,000. Installed with tear-off.',
+        'Staten Island roof replacement cost in 2026: townhouse $2,700-$9,000; semi-attached house $3,600-$12,000; detached house $5,400-$18,000; large or complex roof $9,000-$30,000; typical 1,000 sq ft flat roof $5,000-$13,000. Installed with tear-off.',
         ['townhouse roof', 'detached house roof', 'price chart'],
     ),
     'staten-island-roof-cost-vs-other-nyc-boroughs.jpg': (

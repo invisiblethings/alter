@@ -23,7 +23,7 @@ wizard: "Roof replacement"
 prices: ["pitched", "repairs"]
 image: "/wp-content/uploads/2025/04/Replaced-Roof-10305-Staten-Island-10304.jpg"
 imageAlt: "Architectural shingle roof with dormers replaced by Alter Phase Roofing Contracting on Staten Island"
-answer: "Alter Phase Roofing Contracting repairs and replaces roofs in Eltingville, Staten Island (ZIP 10312). Most roof repairs cost <strong>$300–$1,200</strong>, and asphalt shingle roofs cost <strong>$3–$10 per sq ft</strong> installed with a full tear-off, so a 1,500 sq ft roof costs about $5,500–$15,000. Most new roofs are finished in one day, and every job starts with a free inspection with photos and an infrared moisture scan."
+answer: "Alter Phase Roofing Contracting repairs and replaces roofs in Eltingville, Staten Island (ZIP 10312). Most roof repairs cost <strong>$300–$1,200</strong>, and asphalt shingle roofs cost <strong>$3–$10 per sq ft</strong> installed with a full tear-off, so a 1,500 sq ft roof costs about $4,500–$15,000. Most new roofs are finished in one day, and every job starts with a free inspection with photos and an infrared moisture scan."
 projects:
   - title: "Tear-off down to the deck"
     location: "Staten Island, NY"
@@ -48,7 +48,7 @@ faq:
   - q: "Do you work in Eltingville?"
     a: "Yes. We repair and replace roofs all over Eltingville (ZIP 10312), from the blocks around the Eltingville Staten Island Railway station to the streets off Richmond Avenue, Amboy Road and Hylan Boulevard. We answer emergency leak calls 24/7."
   - q: "How much does a new roof cost in Eltingville?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed with a full tear-off, the same as the rest of Staten Island. A 1,500 sq ft roof costs about $5,500–$15,000 and a 2,000 sq ft roof about $6,000–$20,000. Extra old layers, deck repairs and low-slope sections are what move the price. You get it in writing after a free inspection."
+    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed with a full tear-off, the same as the rest of Staten Island. A 1,500 sq ft roof costs about $4,500–$15,000 and a 2,000 sq ft roof about $6,000–$20,000. Extra old layers, deck repairs and low-slope sections are what move the price. You get it in writing after a free inspection."
   - q: "Can you put a new roof over my old one?"
     a: "Building codes don't allow a new layer over a roof that already has two or more layers, and many older Eltingville roofs already do. Even with one layer, we recommend a full tear-off: it lets us find and replace rotted decking, and it's the only way to get the full manufacturer warranty on the new roof."
   - q: "Why do I get ice dams along my gutters in winter?"
@@ -98,7 +98,7 @@ Balanced ventilation helps the new shingles reach their full lifespan and is par
 
 ## What a roof costs in Eltingville
 
-Eltingville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**. Asphalt shingle roofs cost **$3–$10 per sq ft** installed with tear-off, so a **1,500 sq ft roof costs about $5,500–$15,000** and a **2,000 sq ft roof about $6,000–$20,000**. The biggest variables on Eltingville homes are how many old layers come off, how much decking is rotted and whether low-slope sections need a membrane. You get an itemized price in writing, usually within 24 hours of a free inspection. See the full [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
+Eltingville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**. Asphalt shingle roofs cost **$3–$10 per sq ft** installed with tear-off, so a **1,500 sq ft roof costs about $4,500–$15,000** and a **2,000 sq ft roof about $6,000–$20,000**. The biggest variables on Eltingville homes are how many old layers come off, how much decking is rotted and whether low-slope sections need a membrane. You get an itemized price in writing, usually within 24 hours of a free inspection. See the full [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
 ## Why Eltingville homeowners call Alter Phase Roofing Contracting
 

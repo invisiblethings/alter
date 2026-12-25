@@ -11,7 +11,7 @@ image: "/wp-content/uploads/2024/10/Flat-Roof-in-NYC-by-AlterPhaseRoofingContrac
 imageAlt: "Flat roof replacement in New York City by Alter Phase Roofing Contracting"
 published: "2025-05-12"
 modified: "2026-12-25"
-answer: "A new roof in NYC costs about <strong>$5,500–$30,000+</strong>, depending mostly on size. Alter Phase Roofing Contracting's average prices are $3–$10 per sq ft for asphalt shingles and $5–$14 for a flat EPDM or TPO roof, installed with tear-off. A typical 1,000 sq ft flat roof runs $8,000–$22,000+ in Manhattan, $6,500–$17,000 in Brooklyn, $5,500–$15,000 in Queens, about $6,000–$16,000 in the Bronx and $5,000–$13,000 on Staten Island. Roofing work above the deck usually doesn't need a DOB permit."
+answer: "A new roof in NYC costs about <strong>$3,000–$30,000+</strong>, depending mostly on size. Alter Phase Roofing Contracting's average prices are $3–$10 per sq ft for asphalt shingles and $5–$14 for a flat EPDM or TPO roof, installed with tear-off. A typical 1,000 sq ft flat roof runs $8,000–$22,000+ in Manhattan, $6,500–$17,000 in Brooklyn, $5,500–$15,000 in Queens, about $6,000–$16,000 in the Bronx and $5,000–$13,000 on Staten Island. Roofing work above the deck usually doesn't need a DOB permit."
 related:
   - "/roof-replacement-cost-in-brooklyn-ny/"
   - "/roof-replacement-cost-staten-island/"
@@ -20,7 +20,7 @@ related:
   - "/cost-to-repair-roof-leak/"
 faq:
   - q: "How much does a roof replacement cost in NYC?"
-    a: "About $5,500 for a small, simple shingle roof up to $30,000 or more for a large or complex one. Our average prices are $3–$10 per sq ft for shingles and $5–$14 per sq ft for a flat EPDM or TPO roof, including tear-off. The size, borough, number of old layers and condition of the deck set the final price."
+    a: "About $3,000–$10,000 for a 1,000 sq ft shingle roof and $9,000–$30,000 for a 3,000 sq ft one. Our average prices are $3–$10 per sq ft for shingles and $5–$14 per sq ft for a flat EPDM or TPO roof, including tear-off. The size, borough, number of old layers and condition of the deck set the final price."
   - q: "How much does a new roof cost per square foot in New York?"
     a: "Installed, with tear-off: asphalt shingles $3–$10, EPDM $5–$12, modified bitumen $9–$13, TPO $9–$14, PVC $10–$16, metal $12–$18, tile $15–$25 and slate $20–$40 per square foot."
   - q: "How much does it cost to replace a 2,000 sq ft roof in NYC?"
@@ -50,11 +50,11 @@ faq:
   - q: "How much does a roof replacement cost in Brooklyn?"
     a: "Most Brooklyn row houses and brownstones have flat roofs; a 1,000 sq ft flat roof replacement typically costs $6,500–$17,000. Attached walls, parapet flashing, street-only access and landmark rules in some neighborhoods are what push Brooklyn above Queens and Staten Island."
   - q: "How much does a roof replacement cost in Queens?"
-    a: "A new flat roof on a typical Queens attached home (about 1,000 sq ft) costs roughly $5,500–$15,000, and a shingle roof on a detached or semi-attached house usually costs about $5,500–$15,000 (1,500 sq ft), depending on size, layers to remove and the deck. Wider streets and driveways keep Queens below Manhattan and Brooklyn, closer to Staten Island prices."
+    a: "A new flat roof on a typical Queens attached home (about 1,000 sq ft) costs roughly $5,500–$15,000, and a shingle roof on a detached or semi-attached house usually costs about $4,500–$15,000 (1,500 sq ft), depending on size, layers to remove and the deck. Wider streets and driveways keep Queens below Manhattan and Brooklyn, closer to Staten Island prices."
   - q: "How much does a roof replacement cost in the Bronx?"
-    a: "A 1,000 sq ft flat roof on a Bronx row house or two-family home typically costs about $6,000–$16,000. Detached homes with asphalt shingles usually run about $5,500–$15,000 for a 1,500 sq ft roof. Shared walls and street staging are the main price drivers."
+    a: "A 1,000 sq ft flat roof on a Bronx row house or two-family home typically costs about $6,000–$16,000. Detached homes with asphalt shingles usually run about $4,500–$15,000 for a 1,500 sq ft roof. Shared walls and street staging are the main price drivers."
   - q: "How much does a roof replacement cost on Staten Island?"
-    a: "Staten Island is the least expensive borough: a new asphalt shingle roof on a typical 1,500 sq ft house costs about $5,500–$15,000, and a 1,000 sq ft flat roof $5,000–$13,000. Most Staten Island roofs are finished in a single day."
+    a: "Staten Island is the least expensive borough: a new asphalt shingle roof on a typical 1,500 sq ft house costs about $4,500–$15,000, and a 1,000 sq ft flat roof $5,000–$13,000. Most Staten Island roofs are finished in a single day."
   - q: "Do you need a permit to replace a roof in NY?"
     a: "In New York City, it depends on the scope. NYC doesn't require a DOB permit to replace roofing and insulation above the roof deck, unless the energy code calls for added insulation. Replacing any of the deck or sheathing does need one. That applies to all buildings, not just houses. In landmark districts, visible work on pitched roofs or parapets can also need Landmarks approval."
   - q: "Who pulls the roofing permit in NYC?"
@@ -76,12 +76,12 @@ faq:
 ---
 ## Roof replacement cost by roof size
 
-Size sets the base price of a new roof. These totals are estimates, worked out from our average installed prices: $3–$10 per sq ft for asphalt shingles, with a $5,500 minimum for a full roof, and $5–$14 per sq ft for a flat EPDM or TPO roof. They include tear-off of one layer, new underlayment, flashing and cleanup:
+Size sets the base price of a new roof. These totals are estimates, worked out from our average installed prices: $3–$10 per sq ft for asphalt shingles, and $5–$14 per sq ft for a flat EPDM or TPO roof. They include tear-off of one layer, new underlayment, flashing and cleanup:
 
 | Roof size | Shingle roof | Flat roof |
 | --- | --- | --- |
-| 1,000 sq ft | $5,500–$10,000 | $5,000–$14,000 |
-| 1,500 sq ft | $5,500–$15,000 | $7,500–$21,000 |
+| 1,000 sq ft | $3,000–$10,000 | $5,000–$14,000 |
+| 1,500 sq ft | $4,500–$15,000 | $7,500–$21,000 |
 | 2,000 sq ft | $6,000–$20,000 | $10,000–$28,000 |
 | 3,000 sq ft | $9,000–$30,000 | $15,000–$42,000 |
 
@@ -95,7 +95,7 @@ Installed price per square foot with tear-off. The 1,500 sq ft totals are calcul
 
 | Material | Per sq ft | 1,500 sq ft roof | Lifespan | Best for |
 | --- | --- | --- | --- | --- |
-| Asphalt shingles | $3–$10 | $5,500–$15,000 | 20–30 yrs | Most pitched roofs on houses |
+| Asphalt shingles | $3–$10 | $4,500–$15,000 | 20–30 yrs | Most pitched roofs on houses |
 | EPDM (rubber) | $5–$12 | $7,500–$18,000 | 20–30 yrs | Row houses and brownstones |
 | Modified bitumen | $9–$13 | $13,500–$19,500 | 20–30 yrs | Flat roofs with foot traffic |
 | TPO | $9–$14 | $13,500–$21,000 | 20–30 yrs | Flat roofs that need a cool roof |

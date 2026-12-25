@@ -17,7 +17,7 @@ area: "Staten Island"
 prices: ["pitched", "repairs"]
 image: "/wp-content/uploads/2025/05/New-Roof-10314-Staten-Island-NY.jpg"
 imageAlt: "New roof on a Staten Island home"
-answer: "Most Staten Island roof repairs cost $300–$1,200, and most full replacements $5,500–$30,000. Book a free inspection and you'll have a written, itemized price within about 24 hours, with no pressure to decide."
+answer: "Most Staten Island roof repairs cost $300–$1,200, and most full replacements $3,000–$30,000. Book a free inspection and you'll have a written, itemized price within about 24 hours, with no pressure to decide."
 faq:
   - q: "How fast can you come out?"
     a: "We usually schedule inspections within a few days, and same-day for active leaks."

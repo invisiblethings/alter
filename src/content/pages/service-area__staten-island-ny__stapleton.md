@@ -46,7 +46,7 @@ faq:
   - q: "My chimney leaks every time it rains. Do I need a new roof?"
     a: "Usually not. On older Stapleton homes, chimney leaks almost always come from worn or tar-patched flashing. Replacing the step and counter flashing typically costs $450–$900. If the masonry is damaged too, a full chimney flashing rebuild runs $1,500–$3,500."
   - q: "How much does a new roof cost on an older Stapleton house?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island: about $5,500–$15,000 for a 1,500 sq ft roof. Older homes often have several layers and some rotted boards under them, which we price per sheet in writing so there are no surprises."
+    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island: about $4,500–$15,000 for a 1,500 sq ft roof. Older homes often have several layers and some rotted boards under them, which we price per sheet in writing so there are no surprises."
   - q: "My two-family house has a pitched front and a flat back roof. Can you do both?"
     a: "Yes, in one job. Many Stapleton two- and three-family houses have a shingled front section and a flat rear roof. We replace or repair both and tie them together so water can't get in where they meet."
 published: "2026-12-01"
@@ -90,7 +90,7 @@ A leak on an old house doesn't always mean a new roof. When the shingles still h
 
 ## What a roof costs in Stapleton
 
-Stapleton uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, chimney flashing replacement **$450–$900**, and asphalt shingle roofs **$3–$10 per sq ft** installed, about **$5,500–$15,000 for a 1,500 sq ft roof**. On older houses, the number of old layers, soft boards and flashing work set the final price. You get it itemized in writing, usually within 24 hours of a free inspection. See the full [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
+Stapleton uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, chimney flashing replacement **$450–$900**, and asphalt shingle roofs **$3–$10 per sq ft** installed, about **$4,500–$15,000 for a 1,500 sq ft roof**. On older houses, the number of old layers, soft boards and flashing work set the final price. You get it itemized in writing, usually within 24 hours of a free inspection. See the full [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
 ## Why Stapleton homeowners trust Alter Phase Roofing Contracting
 

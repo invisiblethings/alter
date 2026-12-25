@@ -17,7 +17,7 @@ prices: ["pitched", "flat"]
 estimator: true
 image: "/wp-content/uploads/2025/05/New-Roof-10314-Staten-Island-NY.jpg"
 imageAlt: "New architectural shingle roof installed by Alter Phase Roofing Contracting on a home in Staten Island 10314"
-answer: "A roof replacement on a Staten Island home typically costs <strong>$5,500–$30,000</strong>. Asphalt shingles run $3–$10 per sq ft installed, and a 1,000 sq ft flat roof $5,000–$13,000. Most homes are finished in a single day. Replace when the roof is 20+ years old, leaks in several places, or the deck is soft."
+answer: "A roof replacement on a Staten Island home typically costs <strong>$3,000–$30,000</strong>. Asphalt shingles run $3–$10 per sq ft installed, and a 1,000 sq ft flat roof $5,000–$13,000. Most homes are finished in a single day. Replace when the roof is 20+ years old, leaks in several places, or the deck is soft."
 related:
   - "/roof-replacement-cost-staten-island/"
   - "/roof-replacement-guide-nyc/"
@@ -27,7 +27,7 @@ related:
   - "/residential-roofing/"
 faq:
   - q: "How much does a new roof cost on Staten Island?"
-    a: "Most replacements cost $5,500 to $30,000. A 1,200 sq ft asphalt shingle roof is roughly $5,500 to $12,000, and a 1,000 sq ft flat roof is typically $5,000 to $13,000. Layers to remove, deck repairs, roof steepness and access change the final number."
+    a: "Most replacements cost $3,000 to $30,000. A 1,200 sq ft asphalt shingle roof is roughly $3,600 to $12,000, and a 1,000 sq ft flat roof is typically $5,000 to $13,000. Layers to remove, deck repairs, roof steepness and access change the final number."
   - q: "How long does a roof replacement take?"
     a: "Most homes are done in a single day: tear-off, new roof and cleanup. Larger or more complex roofs, or roofs that need major deck repairs, can take longer. Weather can shift the start date."
   - q: "Do I need a permit to replace my roof?"

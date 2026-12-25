@@ -24,7 +24,7 @@ related:
   - "/roof-replacement-guide-nyc/"
 faq:
   - q: "How much does a new roof cost in Queens?"
-    a: "A 1,000 sq ft flat roof typically runs $5,500–$15,000 in Queens. Shingle roofs on detached homes cost about $3–$10 per sq ft installed, so a 1,500 sq ft roof is roughly $5,500–$15,000. Wider streets make Queens a little less expensive than Brooklyn or Manhattan."
+    a: "A 1,000 sq ft flat roof typically runs $5,500–$15,000 in Queens. Shingle roofs on detached homes cost about $3–$10 per sq ft installed, so a 1,500 sq ft roof is roughly $4,500–$15,000. Wider streets make Queens a little less expensive than Brooklyn or Manhattan."
   - q: "Do you work on attached homes in Queens?"
     a: "Yes. Attached rows in Ridgewood, Middle Village, Astoria, Woodside and Jackson Heights are mostly flat roofs with shared walls, the same kind of roof we work on all over Brooklyn."
   - q: "Do you offer emergency roof repair in Queens?"

@@ -17,7 +17,7 @@ wizard: "Roof replacement"
 prices: ["pitched", "flat", "repairs"]
 image: "/wp-content/uploads/2025/04/Replaced-Roof-10305-Staten-Island-10304.jpg"
 imageAlt: "New architectural shingle roof installed by Alter Phase Roofing Contracting in Staten Island, NY 10305"
-answer: "Alter Phase Roofing Contracting is a roofer in the same ZIP code as Arrochar, Staten Island (10305). Most roof repairs cost <strong>$300–$1,200</strong>. A 1,000 sq ft shingle roof costs about <strong>$5,500–$10,000</strong> to replace, and a typical 1,000 sq ft flat roof <strong>$5,000–$13,000</strong>. Inspections are free, and we answer leak calls 24/7."
+answer: "Alter Phase Roofing Contracting is a roofer in the same ZIP code as Arrochar, Staten Island (10305). Most roof repairs cost <strong>$300–$1,200</strong>. A 1,000 sq ft shingle roof costs about <strong>$3,000–$10,000</strong> to replace, and a typical 1,000 sq ft flat roof <strong>$5,000–$13,000</strong>. Inspections are free, and we answer leak calls 24/7."
 projects:
   - title: "New architectural shingle roof"
     location: "Staten Island, NY 10305"
@@ -46,7 +46,7 @@ faq:
   - q: "Water sits on my flat roof after it rains. Is that a problem?"
     a: "If it's gone within about two days, usually not. If it stays longer, it wears the membrane and finds any weak seam. We clear or move the drain, or build up the low area with tapered insulation when the roof is replaced."
   - q: "Is a small house cheaper to re-roof?"
-    a: "Yes, up to a point. Shingles cost $3–$10 per sq ft installed, but a full roof has a $5,500 minimum because setup, disposal and a crew day cost about the same on any house."
+    a: "Yes. Shingles cost $3–$10 per sq ft installed whatever the size, so less roof means a lower price: about $3,000–$10,000 for 1,000 sq ft. Extra layers, a steep pitch or soft decking still move it within that range."
   - q: "Do you work on both flat and shingle roofs?"
     a: "Yes, and on houses that have both. We install EPDM, TPO and modified bitumen on flat sections and GAF architectural shingles on pitched ones, and we flash the joint between them."
 published: "2026-11-11"
@@ -90,7 +90,7 @@ Open water and the bridge approach leave some blocks exposed to strong wind. Aft
 | --- | --- |
 | Minor repair | $150–$400 |
 | Most repairs | $300–$1,200 |
-| Shingle roof, 1,000 sq ft | $5,500–$10,000 |
+| Shingle roof, 1,000 sq ft | $3,000–$10,000 |
 | Flat roof, typical 1,000 sq ft | $5,000–$13,000 |
 
 The full breakdown is in our [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).

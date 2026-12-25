@@ -11,7 +11,7 @@ image: "/wp-content/uploads/2024/04/Brooklyn-AlterPhaseRoofing.webp"
 imageAlt: "Brooklyn row houses and flat rooftops"
 published: "2025-10-11"
 modified: "2026-12-25"
-answer: "A roof replacement in Brooklyn costs <strong>$6,500–$17,000</strong> for a typical 1,000 sq ft flat roof, about $6.50–$17 per sq ft including tear-off, based on Alter Phase Roofing Contracting's average Brooklyn price. Worked out by roof size, row houses run about $3,900–$13,600, two- and three-family homes $7,800–$20,400, and detached houses with shingle roofs $5,500–$15,000."
+answer: "A roof replacement in Brooklyn costs <strong>$6,500–$17,000</strong> for a typical 1,000 sq ft flat roof, about $6.50–$17 per sq ft including tear-off, based on Alter Phase Roofing Contracting's average Brooklyn price. Worked out by roof size, row houses run about $3,900–$13,600, two- and three-family homes $7,800–$20,400, and detached houses with shingle roofs $4,500–$15,000."
 related:
   - "/service-area/brooklyn-ny/roof-replacement/"
   - "/service-area/brooklyn-ny/townhouse-roof-replacement/"
@@ -21,7 +21,7 @@ related:
   - "/cost-to-repair-roof-leak/"
 faq:
   - q: "How much does a roof replacement cost in Brooklyn?"
-    a: "A typical 1,000 sq ft flat roof in Brooklyn costs $6,500–$17,000 to replace, about $6.50–$17 per sq ft including tear-off. That is Alter Phase Roofing Contracting's average for Brooklyn. Worked out from it by roof size, row houses run about $3,900–$13,600, two- and three-family homes $7,800–$20,400, and detached houses with shingle roofs $5,500–$15,000."
+    a: "A typical 1,000 sq ft flat roof in Brooklyn costs $6,500–$17,000 to replace, about $6.50–$17 per sq ft including tear-off. That is Alter Phase Roofing Contracting's average for Brooklyn. Worked out from it by roof size, row houses run about $3,900–$13,600, two- and three-family homes $7,800–$20,400, and detached houses with shingle roofs $4,500–$15,000."
   - q: "How much does a new flat roof cost in Brooklyn?"
     a: "About $6,500–$17,000 for a typical 1,000 sq ft flat roof. By system, a 1,000 sq ft Brooklyn roof costs about $6,500–$15,700 with EPDM, $11,800–$17,000 with modified bitumen, $11,800–$18,300 with TPO and $13,100–$20,900 with PVC, including tear-off."
   - q: "How much does it cost to replace a brownstone roof in Brooklyn?"
@@ -59,7 +59,7 @@ What a full replacement costs on a typical 1,000 sq ft Brooklyn roof, by roofing
 | Modified bitumen | $11,800–$17,000 | 20–30 yrs | Roofs with foot traffic or rooftop equipment |
 | TPO | $11,800–$18,300 | 20–30 yrs | Larger roofs and cool-roof requirements |
 | PVC | $13,100–$20,900 | 25–35 yrs | Restaurants and mixed-use buildings |
-| Asphalt shingles | $3–$10 per sq ft, from $5,500 | 20–30 yrs | Detached houses in southern Brooklyn |
+| Asphalt shingles | $3,000–$10,000 | 20–30 yrs | Detached houses in southern Brooklyn |
 
 EPDM handles freeze-thaw winters well and costs the least. One thing to check: NYC sets a [minimum reflectance for replacement roofs](https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter15_RoofsRooftopsWBwm.pdf), and ordinary black rubber doesn't meet it, so an EPDM roof usually needs a white membrane or a reflective coating. White TPO meets it as it comes and keeps top floors cooler. Compare the systems in our guides to [flat roofing in Brooklyn](/service-area/brooklyn-ny/flat-roofing/) and [TPO roofing](/tpo-roofing-guide/).
 

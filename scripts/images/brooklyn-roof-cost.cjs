@@ -45,12 +45,12 @@ const page = (body) => `<!doctype html><html><head><meta charset="utf-8"><style>
 const bar = (lo, hi, max) => `<div class="track"><div class="bar" style="left:${(lo / max) * 100}%;width:${((hi - lo) / max) * 100}%"></div></div>`;
 
 
-// 1. Cost by building type (Brooklyn flat roofs $6.50–$17 per sq ft; detached shingle homes at $3–$10, $5,500 minimum).
+// 1. Cost by building type (Brooklyn flat roofs $6.50–$17 per sq ft; detached shingle homes at $3–$10).
 const types = [
   { t: 'Row house', d: 'Flat roof, about 600–800 sq ft', p: '$3,900–$13,600' },
   { t: 'Brownstone', d: 'Flat roof, about 1,000 sq ft', p: '$6,500–$17,000' },
   { t: 'Two- or three-family', d: 'Flat roof, about 1,200 sq ft', p: '$7,800–$20,400' },
-  { t: 'Detached house', d: 'Shingle roof, about 1,500 sq ft', p: '$5,500–$15,000' },
+  { t: 'Detached house', d: 'Shingle roof, about 1,500 sq ft', p: '$4,500–$15,000' },
 ];
 const typeCard = `
 <style>

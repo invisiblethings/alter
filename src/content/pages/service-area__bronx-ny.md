@@ -24,7 +24,7 @@ related:
   - "/roof-replacement-guide-nyc/"
 faq:
   - q: "How much does a new roof cost in the Bronx?"
-    a: "A 1,000 sq ft flat roof replacement typically costs $6,000–$16,000 in the Bronx. Shingle roofs on detached houses cost about $3–$10 per sq ft installed, so a 1,500 sq ft roof is roughly $5,500–$15,000. Shared walls, parapets and street staging are the main things that move the price."
+    a: "A 1,000 sq ft flat roof replacement typically costs $6,000–$16,000 in the Bronx. Shingle roofs on detached houses cost about $3–$10 per sq ft installed, so a 1,500 sq ft roof is roughly $4,500–$15,000. Shared walls, parapets and street staging are the main things that move the price."
   - q: "How much does roof repair cost in the Bronx?"
     a: "Most roof repairs cost $300–$1,200: a pipe boot or small leak patch at the low end, flashing replacement $450–$900 and a flat roof leak $400–$1,200. Storm damage or rotted decking can run $1,500–$3,500. You get a written price before any work starts."
   - q: "Do you work on attached row houses in the Bronx?"

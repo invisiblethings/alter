@@ -17,7 +17,7 @@ wizard: "Roof replacement"
 prices: ["pitched", "repairs"]
 image: "/wp-content/uploads/2025/05/New-Roof-10314-Staten-Island-NY.jpg"
 imageAlt: "New architectural shingle roof installed by Alter Phase Roofing Contracting in Staten Island, NY 10314"
-answer: "Alter Phase Roofing Contracting repairs and replaces roofs in New Springville, Staten Island (ZIP 10314), including single units in attached rows. Most repairs cost <strong>$300–$1,200</strong>. A 900 to 1,200 sq ft townhouse roof costs about <strong>$5,500–$12,000</strong> in asphalt shingles, with tear-off. Every job starts with a free inspection with photos."
+answer: "Alter Phase Roofing Contracting repairs and replaces roofs in New Springville, Staten Island (ZIP 10314), including single units in attached rows. Most repairs cost <strong>$300–$1,200</strong>. A 900 to 1,200 sq ft townhouse roof costs about <strong>$3,600–$12,000</strong> in asphalt shingles, with tear-off. Every job starts with a free inspection with photos."
 projects:
   - title: "New architectural shingle roof"
     location: "Staten Island, NY 10314"
@@ -77,12 +77,12 @@ About 4 in 10 homes in this area are two-families, and many houses mix a pitched
 
 ## What it costs
 
-- **Townhouse, 900 sq ft of roof:** about $5,500–$9,000
-- **Semi-attached, 1,200 sq ft:** about $5,500–$12,000
-- **Detached, 1,800 sq ft:** about $5,500–$18,000
+- **Townhouse, 900 sq ft of roof:** about $2,700–$9,000
+- **Semi-attached, 1,200 sq ft:** about $3,600–$12,000
+- **Detached, 1,800 sq ft:** about $5,400–$18,000
 - **Leak or flashing repair:** most cost $300–$1,200
 
-These are shingle roof estimates at $3–$10 per sq ft installed, with a $5,500 minimum for a full roof. See more sizes in our [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
+These are shingle roof estimates at $3–$10 per sq ft installed. See more sizes in our [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
 ## Your roofer in 10314
 

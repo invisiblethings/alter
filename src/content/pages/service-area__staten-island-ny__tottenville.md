@@ -83,10 +83,10 @@ From the ground, look for shingles in the yard, dark patches where a shingle use
 - **Lifted or missing shingles:** $350–$800
 - **Flashing replacement:** $450–$900
 - **Storm-damaged section with new decking:** $1,500–$3,500
-- **New 1,500 sq ft shingle roof:** $5,500–$15,000
+- **New 1,500 sq ft shingle roof:** $4,500–$15,000
 - **New 2,000 sq ft shingle roof:** $6,000–$20,000
 
-Roof totals are estimates at $3–$10 per sq ft installed, with a $5,500 minimum. Use the calculator in our [Staten Island roof cost guide](/roof-replacement-cost-staten-island/) for your size.
+Roof totals are estimates at $3–$10 per sq ft installed. Use the calculator in our [Staten Island roof cost guide](/roof-replacement-cost-staten-island/) for your size.
 
 ## Local, licensed and on the job
 

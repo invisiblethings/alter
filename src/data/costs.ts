@@ -53,16 +53,14 @@ export const boroughs = [
   { name: 'Manhattan', low: 8000, high: 22000, drivers: 'Sidewalk protection, cranes or lifts, building height, permit complexity' },
 ];
 
-// Smallest full shingle roof replacement we quote ("new roof from $5,500").
-export const MIN_SHINGLE_ROOF = 5500;
-// Full range for a home's new roof, small and simple to large and complex.
-export const typicalReplacement = { low: 5500, high: 30000 };
+// Full range for a new roof: shingles at base price, 1,000 to 3,000 sq ft.
+export const typicalReplacement = { low: 3000, high: 30000 };
 export const permitAddOn = { low: 300, high: 1000 };
 
-// A shingle roof at base price per sq ft, never below the minimum.
+// A shingle roof: price per sq ft times the roof size, no minimum.
 export const shingleRange = (sqft: number) => {
   const m = materials.find((x) => x.id === 'asphalt')!;
-  return { low: Math.max(m.low * sqft, MIN_SHINGLE_ROOF), high: Math.max(m.high * sqft, MIN_SHINGLE_ROOF) };
+  return { low: m.low * sqft, high: m.high * sqft };
 };
 export const money = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
 export const range = (lo: number, hi: number, unit = '') => `${money(lo)}–${money(hi)}${unit}`;

@@ -1,7 +1,7 @@
 ---
 path: "/roof-replacement-cost-staten-island/"
 seoTitle: "Roof Replacement Cost Staten Island (2026): Prices by Size"
-description: "A new shingle roof on Staten Island costs $5,500–$15,000 for 1,500 sq ft. 2026 prices by home type and size, a calculator and a local roofer's tips."
+description: "A new shingle roof on Staten Island costs $4,500–$15,000 for 1,500 sq ft. 2026 prices by home type and size, a calculator and a local roofer's tips."
 kicker: "Staten Island roof replacement · 2026 prices"
 h1: "Roof replacement cost on Staten Island (2026): prices by home and size"
 cardTitle: "Roof Replacement Cost on Staten Island (2026)"
@@ -11,7 +11,7 @@ image: "/wp-content/uploads/2025/04/New-roof-replacement-in-Staten-Island.jpg"
 imageAlt: "New asphalt shingle roof on a Staten Island house"
 published: "2026-12-25"
 modified: "2026-12-25"
-answer: "A new asphalt shingle roof on Staten Island costs about <strong>$5,500–$15,000</strong> for 1,500 sq ft and <strong>$6,000–$20,000</strong> for 2,000 sq ft, or $3–$10 per sq ft installed with tear-off. A typical 1,000 sq ft flat roof costs <strong>$5,000–$13,000</strong>. Large, steep roofs can reach $30,000 or more. These are Alter Phase Roofing Contracting's 2026 prices."
+answer: "A new asphalt shingle roof on Staten Island costs about <strong>$4,500–$15,000</strong> for 1,500 sq ft and <strong>$6,000–$20,000</strong> for 2,000 sq ft, or $3–$10 per sq ft installed with tear-off. A typical 1,000 sq ft flat roof costs <strong>$5,000–$13,000</strong>. Large, steep roofs can reach $30,000 or more. These are Alter Phase Roofing Contracting's 2026 prices."
 related:
   - "/residential-roofing/roof-replacement/"
   - "/service-area/staten-island-ny/"
@@ -21,13 +21,13 @@ related:
   - "/cost-to-repair-roof-leak/"
 faq:
   - q: "How much does it cost to replace a roof on Staten Island?"
-    a: "Asphalt shingles cost $3–$10 per sq ft installed, with a $5,500 minimum for a full roof. That's about $5,500–$12,000 for 1,200 sq ft, $5,500–$15,000 for 1,500 sq ft and $6,000–$20,000 for 2,000 sq ft. A typical 1,000 sq ft flat roof costs $5,000–$13,000."
+    a: "Asphalt shingles cost $3–$10 per sq ft installed. That's about $3,600–$12,000 for 1,200 sq ft, $4,500–$15,000 for 1,500 sq ft and $6,000–$20,000 for 2,000 sq ft. A typical 1,000 sq ft flat roof costs $5,000–$13,000."
   - q: "How much does it cost to replace a roof on a 2,000 square foot house?"
-    a: "It depends on the roof, not the floor space. A 2,000 sq ft two-story colonial may have only 1,200–1,500 sq ft of roof, about $5,500–$15,000 in shingles. A 2,000 sq ft ranch can have 2,300 sq ft or more, about $6,900–$23,000."
+    a: "It depends on the roof, not the floor space. A 2,000 sq ft two-story colonial may have only 1,200–1,500 sq ft of roof, about $4,500–$15,000 in shingles. A 2,000 sq ft ranch can have 2,300 sq ft or more, about $6,900–$23,000."
   - q: "Is $14,500 a fair price for a new roof on Staten Island?"
     a: "It can be. On an 1,800 sq ft shingle roof, $14,500 works out to about $8 per sq ft, which is inside the normal $3–$10 range. On a 1,000 sq ft roof it would be $14.50 per sq ft, which is high unless the job includes deck, chimney or gutter work. Divide the quote by the roof size and compare."
-  - q: "What is the cheapest a full roof replacement can be?"
-    a: "About $5,500 for a small, simple shingle roof. Setup, disposal and a crew day cost about the same on any house, so the price stops falling below that. Be careful with quotes far under it: something is usually missing, like tear-off, flashing or insurance."
+  - q: "How much does a new roof cost per square?"
+    a: "A square is 100 sq ft of roof. Asphalt shingles cost about $300–$1,000 per square installed, with tear-off, so a 15-square roof is about $4,500–$15,000. A simple, walkable roof with one old layer sits at the low end. Steep slopes, extra layers and designer shingles push it up."
   - q: "How much does a flat roof cost on Staten Island?"
     a: "A typical 1,000 sq ft flat roof costs $5,000–$13,000. By system, EPDM rubber runs $5–$12 per sq ft, modified bitumen $9–$13, TPO $9–$14 and PVC $10–$16, installed."
   - q: "Do I need a permit to replace my roof on Staten Island?"
@@ -45,14 +45,14 @@ faq:
 ---
 ## Staten Island roof cost by size
 
-Shingle totals use our $3–$10 per sq ft installed price and the $5,500 minimum. Flat totals use the $5–$14 per sq ft range for EPDM and TPO.
+Shingle totals use our $3–$10 per sq ft installed price, which is $300–$1,000 per square (100 sq ft). Flat totals use the $5–$14 per sq ft range for EPDM and TPO.
 
 | Roof size | Asphalt shingles | Flat roof (EPDM or TPO) |
 | --- | --- | --- |
-| 1,000 sq ft | $5,500–$10,000 | $5,000–$14,000 |
-| 1,200 sq ft | $5,500–$12,000 | $6,000–$16,800 |
-| 1,500 sq ft | $5,500–$15,000 | $7,500–$21,000 |
-| 1,800 sq ft | $5,500–$18,000 | $9,000–$25,200 |
+| 1,000 sq ft | $3,000–$10,000 | $5,000–$14,000 |
+| 1,200 sq ft | $3,600–$12,000 | $6,000–$16,800 |
+| 1,500 sq ft | $4,500–$15,000 | $7,500–$21,000 |
+| 1,800 sq ft | $5,400–$18,000 | $9,000–$25,200 |
 | 2,000 sq ft | $6,000–$20,000 | $10,000–$28,000 |
 | 2,500 sq ft | $7,500–$25,000 | $12,500–$35,000 |
 | 3,000 sq ft | $9,000–$30,000 | $15,000–$42,000 |

@@ -6,7 +6,7 @@
 // the job already described. Prices come from src/data/costs.ts.
 import Icon from './Icon.astro';
 import LeadContextFields from './LeadContextFields.astro';
-import { materials, repairs, boroughs, money, MIN_SHINGLE_ROOF, shingleRange } from '../data/costs';
+import { materials, repairs, boroughs, money, shingleRange } from '../data/costs';
 import { business, telHref } from '../data/business';
 
 // pickArea adds a borough picker to the result (city-wide pages); otherwise
@@ -32,14 +32,14 @@ const sizes = {
   ],
 };
 const factors = Object.fromEntries(boroughs.map((x) => [x.name, (x.low + x.high) / (si.low + si.high)]));
-const data = { factor, factors, flat: flat.map(({ id, name, low, high, life }) => ({ id, name, low, high, life })), shingle: { name: shingle.name, low: shingle.low, high: shingle.high, life: shingle.life, min: MIN_SHINGLE_ROOF }, repairs };
+const data = { factor, factors, flat: flat.map(({ id, name, low, high, life }) => ({ id, name, low, high, life })), shingle: { name: shingle.name, low: shingle.low, high: shingle.high, life: shingle.life }, repairs };
 const round = (n: number) => Math.round((n * factor) / 100) * 100;
 const shingleStart = shingleRange(sizes.shingle[0].size);
 const startSize = start === 'flat' ? sizes.flat[0].size : sizes.shingle[0].size;
 const startMat = flat.find((m) => m.id === material) || flat[0];
 const startRange = start === 'repair' ? `${money(repairs[0].low)} – ${money(repairs[0].high)}`
   : start === 'flat' ? `${money(round(startMat.low * startSize))} – ${money(round(startMat.high * startSize))}`
-  : shingleStart.high > shingleStart.low ? `${money(shingleStart.low)} – ${money(shingleStart.high)}` : `About ${money(shingleStart.low)}`;
+  : `${money(shingleStart.low)} – ${money(shingleStart.high)}`;
 ---
 <div class="calc" data-calc={JSON.stringify(data)} data-start={start} id={id}>
   <form class="calc-form" name="calculator" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field" data-calc-form>
@@ -150,10 +150,10 @@ const startRange = start === 'repair' ? `${money(repairs[0].low)} – ${money(re
       } else {
         const m = job === 'flat' ? d.flat.find((x: any) => x.id === checked('calc_material')!.value) : d.shingle;
         // The borough difference comes from flat roof jobs (attached buildings, no
-        // driveway); shingle roofs use one price per sq ft, with a minimum per job.
+        // driveway); shingle roofs use one price per sq ft in every borough.
         const k = job === 'flat' ? d.factor : 1;
-        const lo = Math.max(m.low * size * k, m.min || 0), hi = Math.max(m.high * size * k, m.min || 0);
-        range = hi > lo ? `${money(lo)} – ${money(hi)}` : `About ${money(lo)}`;
+        const lo = m.low * size * k, hi = m.high * size * k;
+        range = `${money(lo)} – ${money(hi)}`;
         const bldg = checked(job === 'flat' ? 'calc_size_flat' : 'calc_size_shingle')!.dataset.label;
         job_label = job === 'flat' ? 'New flat roof' : 'New shingle roof';
         details = `${m.name} · ${bldg} · ${size.toLocaleString('en-US')} sq ft`;

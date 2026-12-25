@@ -6,7 +6,7 @@
 // result so it says something useful before (or without) JavaScript.
 import Icon from './Icon.astro';
 import LeadContextFields from './LeadContextFields.astro';
-import { materials, boroughs, repairs, money, range, MIN_SHINGLE_ROOF } from '../data/costs';
+import { materials, boroughs, repairs, money, range } from '../data/costs';
 import { telHref, business } from '../data/business';
 
 interface Props { heading?: 'h2' | 'h3'; title?: string; home?: 'detached' | 'semi' | 'attached' | 'flat' }
@@ -14,7 +14,7 @@ const { heading = 'h2', title = 'What will a new roof on your home cost?', home:
 const H = heading;
 const si = boroughs[0];
 const factors = Object.fromEntries(boroughs.map((b) => [b.name, (b.low + b.high) / (si.low + si.high)]));
-const data = { materials: materials.map(({ id, name, type, low, high, life }) => ({ id, name, type, low, high, life })), factors, min: MIN_SHINGLE_ROOF };
+const data = { materials: materials.map(({ id, name, type, low, high, life }) => ({ id, name, type, low, high, life })), factors };
 const round = (n: number) => Math.round(n / 100) * 100;
 // Typical roof areas we see on Staten Island homes (sloped roof surface, sq ft).
 const homes = [
@@ -69,7 +69,7 @@ const defSize = startHome.size;
   </div>
   <div class="est-out">
     <span class="lbl">Your estimated price, installed</span>
-    <span class="val" data-val aria-live="polite">{money(round(Math.max(def.low * defSize, def.type === 'pitched' ? MIN_SHINGLE_ROOF : 0)))} – {money(round(def.high * defSize))}</span>
+    <span class="val" data-val aria-live="polite">{money(round(def.low * defSize))} – {money(round(def.high * defSize))}</span>
     <span class="meta" data-meta>{def.name} · {defSize.toLocaleString('en-US')} sq ft · Staten Island · lasts {def.life}</span>
     <ul class="est-incl">
       <li><Icon name="check" /> Tear-off, cleanup and disposal</li>
@@ -120,9 +120,8 @@ const defSize = startHome.size;
       const b = (f.querySelector('input[name=borough]:checked') as HTMLInputElement).value;
       const pitched = m.type === 'pitched';
       const k = pitched ? 1 : d.factors[b]; // borough difference applies to flat roofs only
-      const min = pitched ? d.min : 0;
       sizeOut.textContent = s.toLocaleString('en-US') + ' sq ft';
-      const lo = Math.max(m.low * s * k, min), hi = Math.max(m.high * s * k, min);
+      const lo = m.low * s * k, hi = m.high * s * k;
       val.textContent = hi > lo ? `${money(lo)} – ${money(hi)}` : `About ${money(lo)}`;
       meta.textContent = `${m.name} · ${s.toLocaleString('en-US')} sq ft · ${b} · lasts ${m.life}`;
       const homeLabel = home.closest('label')?.textContent?.trim() || '';

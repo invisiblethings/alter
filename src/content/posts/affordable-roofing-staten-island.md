@@ -22,7 +22,7 @@ related:
   - "/all-seasons-roofing-staten-island/"
 faq:
   - q: "How much does a new roof cost on Staten Island?"
-    a: "Most Staten Island roof replacements cost $5,500–$30,000+. Architectural shingles run about $3–$10 per sq ft installed, and a typical 1,000 sq ft flat roof is $5,000–$13,000."
+    a: "Most Staten Island roof replacements cost $3,000–$30,000+. Architectural shingles run about $3–$10 per sq ft installed, and a typical 1,000 sq ft flat roof is $5,000–$13,000."
   - q: "Why is roofing cheaper on Staten Island than in Manhattan?"
     a: "Access. Detached homes with driveways make it easier to stage materials and remove debris, and there's less street protection and hoisting involved."
   - q: "Is it cheaper to repair or replace my roof?"
@@ -39,7 +39,7 @@ faq:
 | Flat roof leak repair | $400–$1,200 |
 | New flat roof (~1,000 sq ft) | $5,000–$13,000 |
 | New shingle roof | $3–$10 per sq ft installed |
-| Full replacement, typical home | $5,500–$30,000+ |
+| Full replacement, typical home | $3,000–$30,000+ |
 
 ## 9 ways to save on your roof (the smart way)
 
