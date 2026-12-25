@@ -6,13 +6,13 @@ import { liveOffers } from '../data/offers';
 interface Props { href?: string; bg?: string }
 const { href = '/free-estimate/', bg = '' } = Astro.props;
 const live = liveOffers();
-const nice = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+const nice = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 ---
 {live.length > 0 && (
   <section class:list={['sec offers', bg]} id="offers" aria-labelledby="offers-h" data-offers>
     <div class="wrap">
       <div class="head-split">
-        <div><span class="kicker">Current offers</span><h2 id="offers-h">Save on your roof this month</h2></div>
+        <div><span class="kicker">Current offers</span><h2 id="offers-h">Save on your roof</h2></div>
         <p class="lead">Mention the code when you book your free inspection. One offer per project; they can't be combined.</p>
       </div>
       <div class="offers-grid">
