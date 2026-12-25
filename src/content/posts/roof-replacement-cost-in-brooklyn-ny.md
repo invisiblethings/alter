@@ -1,7 +1,7 @@
 ---
 path: "/roof-replacement-cost-in-brooklyn-ny/"
 seoTitle: "Roof Replacement Cost Brooklyn (2026): By Home & Material"
-description: "A new roof in Brooklyn costs $6,500–$17,000 for a typical 1,000 sq ft flat roof. 2026 prices by building type and material from a Brooklyn roofer. Free estimate."
+description: "A new roof in Brooklyn costs $6,500–$17,000 for a typical 1,000 sq ft flat roof. 2026 prices by building type and material. Free estimate."
 kicker: "Brooklyn roof replacement · 2026 prices"
 h1: "Roof replacement cost in Brooklyn, NY (2026): prices by building and material"
 cardTitle: "Roof Replacement Cost in Brooklyn (2026)"

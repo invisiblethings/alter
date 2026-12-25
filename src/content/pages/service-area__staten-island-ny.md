@@ -45,7 +45,7 @@ faq:
     a: "Most Staten Island roof replacements cost $5,500–$30,000+. Architectural shingles run $3–$10 per sq ft installed. A 1,000 sq ft flat roof is typically $5,000–$13,000, which is the most affordable of the boroughs because homes are easier to access."
   - q: "Do Staten Island roofs need permits?"
     a: "Usually not for a straightforward new roof. NYC doesn't require a DOB permit to replace roofing and insulation above the roof deck, unless the energy code calls for added insulation. Replacing any of the deck or sheathing does need one. We check for every job and file when needed."
-modified: "2026-10-26"
+modified: "2026-12-25"
 ---
 ## Roofing for every kind of Staten Island home
 
@@ -95,4 +95,4 @@ See our neighborhood pages for [St. George](/service-area/staten-island-ny/st-ge
 
 ## Popular services on Staten Island
 
-[Roof repair](/roof-repair/) for leaks and storm damage, [roof replacement](/residential-roofing/roof-replacement/), [skylight repair](/residential-roofing/skylight-installation-repair/), [flat roofing](/flat-roofing/), [gutters](/siding-gutter/gutter-installation-repair/) and [siding](/siding-gutter/siding-installation-repair/). Trying to keep costs down? Read [how to get affordable roofing on Staten Island without cutting corners](/affordable-roofing-staten-island/).
+[Roof repair](/roof-repair/) for leaks and storm damage, [roof replacement](/residential-roofing/roof-replacement/) (see [what a new roof costs on Staten Island](/roof-replacement-cost-staten-island/)), [skylight repair](/residential-roofing/skylight-installation-repair/), [flat roofing](/flat-roofing/), [gutters](/siding-gutter/gutter-installation-repair/) and [siding](/siding-gutter/siding-installation-repair/). Trying to keep costs down? Read [how to get affordable roofing on Staten Island without cutting corners](/affordable-roofing-staten-island/).

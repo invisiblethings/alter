@@ -2,14 +2,14 @@
 path: "/service-area/staten-island-ny/todt-hill/"
 template: location
 seoTitle: "Roofer in Todt Hill, Staten Island | Alter Phase Roofing"
-description: "Roof repair and roof replacement for Todt Hill homes on Staten Island. Complex, steep roofs done right, with GAF designer shingles. Free inspection."
+description: "Roof replacement and repair for large Todt Hill homes on Staten Island. Steep slopes, valleys, dormers and designer shingles, planned and photographed."
 kicker: "Todt Hill · Staten Island"
 h1: "Roof repair and replacement in Todt Hill, Staten Island"
-intro: "Todt Hill's large custom homes have steep, complex roofs with many valleys, dormers and chimneys. They need a careful crew, the right materials and photos of every detail. That's how we work."
+intro: "A large Todt Hill roof is a project, not a one-day job off a price list. We map every slope, valley and chimney first, then give you a plan, a schedule and an itemized price."
 highlights:
-  - "Steep, complex roofs with many valleys and dormers"
+  - "Large, steep roofs planned slope by slope"
   - "GAF architectural and designer shingles"
-  - "Free inspection with photos and an infrared leak scan"
+  - "Every valley, dormer and chimney photographed"
 service: "Roofing"
 area: "Staten Island"
 neighborhood: "Todt Hill"
@@ -17,7 +17,7 @@ wizard: "Roof replacement"
 prices: ["pitched", "repairs"]
 image: "/wp-content/uploads/2025/04/New-roof-replacement-in-Staten-Island.jpg"
 imageAlt: "New roof replacement by Alter Phase Roofing Contracting on Staten Island"
-answer: "Alter Phase Roofing Contracting repairs and replaces roofs in Todt Hill, Staten Island, including large homes with steep, complex roofs. Asphalt shingle roofs cost <strong>$3–$10 per sq ft</strong> installed; large or complex Todt Hill roofs usually sit at the upper end of that range. Most repairs cost <strong>$300–$1,200</strong>, and every job starts with a free inspection with photos."
+answer: "Alter Phase Roofing Contracting replaces and repairs large, complex roofs in Todt Hill, Staten Island. At <strong>$3–$10 per sq ft</strong> installed, a 3,000 sq ft shingle roof costs about <strong>$9,000–$30,000</strong> and a 4,000 sq ft roof about <strong>$12,000–$40,000</strong>. Steep pitch, many valleys and designer shingles push toward the top. Most repairs cost $300–$1,200."
 projects:
   - title: "New roof replacement"
     location: "Staten Island, NY"
@@ -39,55 +39,60 @@ related:
   - "/residential-roofing/skylight-installation-repair/"
   - "/siding-gutter/gutter-installation-repair/"
 faq:
-  - q: "Do you work in Todt Hill?"
-    a: "Yes. We repair and replace roofs on Todt Hill homes of every size, including large custom homes on private roads and cul-de-sacs, and we answer emergency leak calls 24/7."
-  - q: "How much does a new roof cost on a Todt Hill home?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed on Staten Island. Todt Hill homes are often larger, steeper and more complex, with more valleys, dormers and flashing, so they usually sit at the upper end of that range. You get an exact, itemized written price after a free inspection."
-  - q: "Can you install designer shingles?"
-    a: "Yes. As a GAF Master Elite® contractor we install GAF's architectural and designer shingle lines, which give the look of slate or wood shake with the warranty of a GAF roofing system."
-  - q: "Why do steep, complex roofs leak?"
-    a: "Every valley, dormer, chimney and wall joint is a place where water collects or changes direction. Leaks on complex roofs almost always start at one of those joints, so we flash each one with new metal and check the valleys on every visit."
-  - q: "Do the trees on Todt Hill affect my roof?"
-    a: "Yes. Much of Todt Hill is wooded, and leaves and needles collect in valleys and gutters, while shade keeps parts of the roof damp. We clear the valleys and gutters on every job, and gutter guards help on heavily wooded lots."
+  - q: "How long does it take to replace a large Todt Hill roof?"
+    a: "Plan on more than one day for a big, steep roof with several valleys and chimneys. We work one section at a time and only strip what we can cover the same day, so the house is never open overnight. Your schedule is in the written estimate."
+  - q: "How much does a 4,000 sq ft roof cost?"
+    a: "About $12,000–$40,000 in asphalt shingles at our $3–$10 per sq ft. Large Todt Hill roofs are often steep and complex, so they tend to sit in the upper half. Designer shingles, new gutters or skylights are priced as separate lines."
+  - q: "Can asphalt shingles look like slate?"
+    a: "Yes. GAF's designer lines are cut and shaded to look like slate or wood shake at a fraction of the weight and cost. We bring samples so you can see them against your brick, stone or siding."
+  - q: "Will you work around my landscaping and driveway?"
+    a: "Yes. Before the tear-off we agree where materials and the dumpster go, cover the beds and walkways along the house, and run a magnet over the grounds at the end of each day."
+  - q: "Do you repair one valley or chimney without replacing the roof?"
+    a: "Yes. If the shingles around it are sound, we rebuild that valley or chimney flashing and leave the rest alone. Most repairs cost $300–$1,200; a full chimney flashing rebuild runs $1,500–$3,500."
 published: "2026-11-11"
-modified: "2026-11-11"
+modified: "2026-12-25"
 ---
-## Roofing in Todt Hill: what we see on these homes
+## Bigger houses, bigger roofs
 
-Todt Hill is the highest natural point in New York City and one of Staten Island's most exclusive neighborhoods, known for large homes on quiet streets and private cul-de-sacs. Part of the hill is in the Staten Island Greenbelt, and Moravian Cemetery sits at its base on Richmond Road. The homes, and their roofs, are bigger and more complex than almost anywhere else on the island.
+Todt Hill is the highest natural point in the five boroughs, and its houses match. In the census tract that includes much of the hill, the median one-family house has about **2,800 sq ft** of building area, twice the Staten Island median of about 1,400 ([NYC PLUTO data](https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks)). More house usually means more roof, and also more places for one to leak: valleys, dormers, turrets, skylights and two or three chimneys.
 
-### Steep, complex roofs
+## Start with a roof map
 
-Large custom homes often have steep pitches, many valleys, dormers, turrets and several chimneys. Every one of those joints needs proper flashing. We plan the job around safe access on steep slopes and photograph every detail, before and after.
+Before we price a complex roof, we measure and photograph it section by section. Your estimate then lists:
 
-### Premium shingles
+- **Each slope,** with its size and pitch
+- **Every valley, wall and chimney,** and how it will be flashed
+- **Skylights and vents,** and which ones should be replaced while the roof is open
+- **Gutters and leaders,** checked against the amount of roof draining into them
+- **Attic ventilation,** since a large attic without airflow bakes shingles from below
 
-Many Todt Hill homeowners want a roof that matches the house. As a GAF Master Elite® contractor we install GAF architectural and designer shingles, which give the look of slate or wood shake with the coverage of a GAF roofing system warranty.
+That list is also how you compare quotes. If another roofer gives you one number and no list, ask what's in it.
 
-### Heavy tree cover
+## Choosing the shingle
 
-Wooded lots near the Greenbelt drop leaves and needles into valleys and gutters, and shade keeps parts of the roof damp. We clear the valleys and gutters on every job and recommend gutter guards where the trees are heaviest.
+| Option | Look | Good for |
+| --- | --- | --- |
+| Architectural | Layered, dimensional | Most homes; best value |
+| Designer | Shaped like slate or shake | Tudors, colonials and stone houses |
 
-## Roofing services in Todt Hill
+As a GAF Master Elite® contractor we can register GAF system warranties of up to 50 years on complete shingle systems. Read about [shingle types](/types-of-asphalt-shingles/) before you choose.
 
-- **Roof replacement.** Full tear-off, new underlayment and flashing, and GAF architectural or designer shingles. See [roof replacement](/residential-roofing/roof-replacement/) and [types of asphalt shingles](/types-of-asphalt-shingles/).
-- **Roof repair.** Leaks at valleys, chimneys and dormers, found with an infrared camera and fixed at the source. See [roof repair](/roof-repair/).
-- **Skylights.** Repair, reflashing and replacement. See [skylight repair](/residential-roofing/skylight-installation-repair/).
-- **Gutters and gutter guards.** Seamless gutters sized for large roofs. See [gutters](/siding-gutter/gutter-installation-repair/).
-- **Free inspections.** Photos of the whole roof and an infrared scan for hidden moisture.
+## The woods are part of the job
 
-## What a roof costs in Todt Hill
+Lots near the Greenbelt sit under old trees. Shade keeps north slopes damp, which feeds moss and algae, and leaves dam the valleys. We use algae-resistant shingles where it makes sense, keep valleys open and fit [gutter guards](/siding-gutter/gutter-installation-repair/) on the worst sides.
 
-Todt Hill uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$5,500 and $30,000**, depending mostly on size. Large, steep Todt Hill roofs usually sit at the upper end. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
+## What large roofs cost
 
-## Why Todt Hill homeowners call Alter Phase Roofing Contracting
+| Shingle roof size | Estimate |
+| --- | --- |
+| 2,000 sq ft | $6,000–$20,000 |
+| 3,000 sq ft | $9,000–$30,000 |
+| 4,000 sq ft | $12,000–$40,000 |
 
-- **Based on Staten Island.** We're a family-owned roofer at 61 Appleby Ave, so Todt Hill is a short drive, not a trip over the bridge.
-- **The owner is on every job.** Marke, the owner, is part of every job, and our own crew does the work.
-- **Leaks found, not guessed.** We trace leaks with an infrared (thermal imaging) camera and show you photos of the source.
-- **Most new roofs in one day.** Tear-off to cleanup, with up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
-- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews.
+These come from our $3–$10 per sq ft installed price. Pitch, height, valleys and shingle line decide where you land. More sizes are in the [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
-## More Staten Island neighborhoods near Todt Hill
+## Who you'll deal with
 
-We work all over Staten Island from our base at 61 Appleby Ave. See our pages for [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/), [Stapleton](/service-area/staten-island-ny/stapleton/), [New Springville](/service-area/staten-island-ny/new-springville/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Great Kills](/service-area/staten-island-ny/great-kills/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/), or [all of Staten Island](/service-area/staten-island-ny/).
+Marke, the owner, has 19+ years in roofing and is part of every job, from the first measurements to the final walkthrough. We're family-owned, at 61 Appleby Ave, licensed (#2129904-DCWP), insured, BBB Accredited and rated 5.0 stars across 163 reviews. You can also book a [roof inspection](/residential-roofing/roof-inspections/) on its own.
+
+Down the hill, we work in [New Springville](/service-area/staten-island-ny/new-springville/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Stapleton](/service-area/staten-island-ny/stapleton/) and [Great Kills](/service-area/staten-island-ny/great-kills/), and across the island in [Tompkinsville](/service-area/staten-island-ny/tompkinsville/), [St. George](/service-area/staten-island-ny/st-george/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/). See [every area we cover on Staten Island](/service-area/staten-island-ny/).

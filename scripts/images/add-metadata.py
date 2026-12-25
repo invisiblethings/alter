@@ -91,6 +91,36 @@ BROOKLYN = {
     ),
 }
 
+STATEN = {
+    'staten-island-roof-replacement-cost-by-home-type.jpg': (
+        'Roof replacement cost on Staten Island by type of home',
+        'Staten Island roof replacement cost in 2026: townhouse $5,500-$9,000; semi-attached house $5,500-$12,000; detached house $5,500-$18,000; large or complex roof $9,000-$30,000; typical 1,000 sq ft flat roof $5,000-$13,000. Installed with tear-off.',
+        ['townhouse roof', 'detached house roof', 'price chart'],
+    ),
+    'staten-island-roof-cost-vs-other-nyc-boroughs.jpg': (
+        'Staten Island roof cost vs. other NYC boroughs',
+        'Cost to replace a typical 1,000 sq ft flat roof in 2026: Staten Island $5,000-$13,000, Queens $5,500-$15,000, Bronx $6,000-$16,000, Brooklyn $6,500-$17,000, Manhattan $8,000-$22,000 or more.',
+        ['flat roof cost', 'NYC boroughs', 'price comparison'],
+    ),
+    'what-drives-roof-replacement-cost-staten-island.jpg': (
+        '7 things that set the price of a Staten Island roof',
+        'What drives roof replacement cost on Staten Island: roof size, layers to remove, pitch and height, valleys, dormers and chimneys, soft decking, the shingle or membrane, and extras such as vents, skylights and gutters.',
+        ['roof cost factors', 'infographic'],
+    ),
+}
+TPO = {
+    'tpo-roof-cost-by-size-nyc.jpg': (
+        'TPO roof cost by size in NYC',
+        'Installed TPO roof cost in 2026 at $9-$14 per sq ft with tear-off: 500 sq ft $4,500-$7,000; 1,000 sq ft $9,000-$14,000; 1,500 sq ft $13,500-$21,000; 2,000 sq ft $18,000-$28,000; 5,000 sq ft $45,000-$70,000.',
+        ['TPO roof cost', 'cost per square foot', 'price chart'],
+    ),
+    'tpo-vs-epdm-vs-pvc-roofing.jpg': (
+        'TPO vs. EPDM vs. PVC roofing',
+        'Comparison of flat roof systems: TPO $9-$14 per sq ft, 20-30 years, heat-welded; EPDM $5-$12 per sq ft, 20-30 years, glued or taped seams; PVC $10-$16 per sq ft, 25-35 years, heat-welded.',
+        ['TPO vs EPDM', 'TPO vs PVC', 'comparison'],
+    ),
+}
+
 GUIDES = [
     ('public/images/guides/roof-leak-repair-cost', '/cost-to-repair-roof-leak/',
      ['roof leak repair', 'roof leak repair cost', 'NYC roofing', 'Staten Island roofer', BRAND], LEAK),
@@ -100,6 +130,10 @@ GUIDES = [
      ['townhouse roof replacement', 'townhouse roof repair Brooklyn', 'Brooklyn roofer', BRAND], TOWNHOUSE),
     ('public/images/guides/brooklyn-roof-cost', '/roof-replacement-cost-in-brooklyn-ny/',
      ['roof replacement cost Brooklyn', 'new roof cost Brooklyn', 'Brooklyn roofer', BRAND], BROOKLYN),
+    ('public/images/guides/staten-island-roof-cost', '/roof-replacement-cost-staten-island/',
+     ['roof replacement cost Staten Island', 'new roof cost Staten Island', 'Staten Island roofer', BRAND], STATEN),
+    ('public/images/guides/tpo-roofing', '/tpo-roofing-guide/',
+     ['TPO roofing', 'TPO roof', 'flat roof NYC', BRAND], TPO),
 ]
 
 for folder, page, base_kw, images in GUIDES:

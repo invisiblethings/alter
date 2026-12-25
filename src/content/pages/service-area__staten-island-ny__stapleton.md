@@ -50,7 +50,7 @@ faq:
   - q: "My two-family house has a pitched front and a flat back roof. Can you do both?"
     a: "Yes, in one job. Many Stapleton two- and three-family houses have a shingled front section and a flat rear roof. We replace or repair both and tie them together so water can't get in where they meet."
 published: "2026-12-01"
-modified: "2026-12-02"
+modified: "2026-12-25"
 ---
 ## Stapleton homes and the roofs on them
 
@@ -90,7 +90,7 @@ A leak on an old house doesn't always mean a new roof. When the shingles still h
 
 ## What a roof costs in Stapleton
 
-Stapleton uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, chimney flashing replacement **$450–$900**, and asphalt shingle roofs **$3–$10 per sq ft** installed, about **$5,500–$15,000 for a 1,500 sq ft roof**. On older houses, the number of old layers, soft boards and flashing work set the final price. You get it itemized in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/).
+Stapleton uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, chimney flashing replacement **$450–$900**, and asphalt shingle roofs **$3–$10 per sq ft** installed, about **$5,500–$15,000 for a 1,500 sq ft roof**. On older houses, the number of old layers, soft boards and flashing work set the final price. You get it itemized in writing, usually within 24 hours of a free inspection. See the full [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
 ## Why Stapleton homeowners trust Alter Phase Roofing Contracting
 

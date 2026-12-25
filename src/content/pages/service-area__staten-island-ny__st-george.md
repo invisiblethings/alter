@@ -50,7 +50,7 @@ faq:
   - q: "Why do older St. George homes leak around chimneys and walls?"
     a: "On houses this old, the flashing where the roof meets chimneys, dormers and walls has usually been patched with tar many times instead of being replaced. We remove the old patches and install new step and counter flashing, which is what actually stops those leaks."
 published: "2026-11-27"
-modified: "2026-11-28"
+modified: "2026-12-25"
 ---
 ## Roofs in St. George, from the hills to the waterfront
 
@@ -91,7 +91,7 @@ For boards and building managers, we repair and replace flat roofs with EPDM, TP
 
 ## What a roof costs in St. George
 
-St. George uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**. Asphalt shingle roofs cost **$3–$10 per sq ft** installed, and a typical **1,000 sq ft flat roof replacement costs about $5,000–$13,000**. Steep roofs, several old layers, deck repairs and hard-to-reach hillside lots raise the price; you get it itemized in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/).
+St. George uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**. Asphalt shingle roofs cost **$3–$10 per sq ft** installed, and a typical **1,000 sq ft flat roof replacement costs about $5,000–$13,000**. Steep roofs, several old layers, deck repairs and hard-to-reach hillside lots raise the price; you get it itemized in writing, usually within 24 hours of a free inspection. See the full [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
 ## Why St. George owners and boards hire Alter Phase Roofing Contracting
 

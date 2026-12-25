@@ -6,7 +6,8 @@ import PostView from '../components/PostView.astro';
 import GuideHybridView from '../components/GuideHybridView.astro';
 import LeakCostView from '../components/LeakCostView.astro';
 import BoroughCostView from '../components/BoroughCostView.astro';
-import { bkImages } from '../data/brooklynCost';
+import { bkPage } from '../data/brooklynCost';
+import { siPage } from '../data/statenIslandCost';
 import { leakImages } from '../data/leakGuide';
 import { replaceImages } from '../data/replaceGuide';
 import SimpleView from '../components/SimpleView.astro';
@@ -54,7 +55,7 @@ const schema = pageGraph({
   neighborhood: 'neighborhood' in d ? d.neighborhood : undefined,
   hasMap: 'map' in d && d.map ? d.map.link : undefined,
   images: 'layout' in d && d.layout === 'leak' ? Object.values(leakImages).map((i) => i.src)
-    : 'layout' in d && d.layout === 'borough-cost' ? [bkImages.types.src, bkImages.boroughs.src, bkImages.drivers.src]
+    : 'layout' in d && d.layout === 'borough-cost' ? (({ types, boroughs, drivers }) => [types.src, boroughs.src, drivers.src])([bkPage, siPage].find((x) => x.path === d.path)!.images)
     : d.path === '/roof-replacement-guide-nyc/' ? [d.image, ...Object.values(replaceImages).map((i) => i.src)].filter(Boolean) as string[]
     : 'figures' in d && d.figures.length ? d.figures.map((f) => f.src) : undefined,
   serviceName: 'service' in d ? d.service : undefined,

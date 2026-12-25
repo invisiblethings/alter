@@ -33,7 +33,7 @@ faq:
     a: "Yes. We inspect your roof, take photos and give you a written estimate at no charge and with no obligation."
   - q: "How do I know if I need a repair or a new roof?"
     a: "A repair usually makes sense when the roof is under about 15 years old and the damage is in one area. If it's over 20 years old, leaks in several places or the deck feels soft, replacement is often the better buy. When it's close, we give you both prices."
-modified: "2026-11-11"
+modified: "2026-12-25"
 ---
 ## Home roofing services
 
@@ -87,7 +87,7 @@ That's why we inspect the whole roof, not just the stain on your ceiling, and wh
 
 ## What a home roof costs
 
-Most homeowners want a number before anything else, so the price table below shows our real ranges for shingle and sloped roofs. For a closer estimate, read the [roof replacement cost guide](/roof-replacement-guide-nyc/) or the [roof leak repair cost guide](/cost-to-repair-roof-leak/), or ask for a free inspection.
+Most homeowners want a number before anything else, so the price table below shows our real ranges for shingle and sloped roofs. For a closer estimate, read the [Staten Island roof cost guide](/roof-replacement-cost-staten-island/) or the [roof leak repair cost guide](/cost-to-repair-roof-leak/), or ask for a free inspection.
 
 **Next step:** call or text (929) 370-1552. We're open Mon–Fri 8–8 and Sat 8–5, and we answer emergencies 24/7. We work in every neighborhood, from [St. George](/service-area/staten-island-ny/st-george/) and West Brighton to [New Springville](/service-area/staten-island-ny/new-springville/), [Annadale](/service-area/staten-island-ny/annadale/) and [Tottenville](/service-area/staten-island-ny/tottenville/).
 

@@ -83,6 +83,7 @@ export const company: NavLink[] = [
 
 export const guides: NavLink[] = [
   { title: 'Roof Replacement Cost NYC', url: '/roof-replacement-guide-nyc/' },
+  { title: 'Roof Replacement Cost Staten Island', url: '/roof-replacement-cost-staten-island/' },
   { title: 'Roof Replacement Cost Brooklyn', url: '/roof-replacement-cost-in-brooklyn-ny/' },
   { title: 'Roof Leak Repair Cost', url: '/cost-to-repair-roof-leak/' },
   { title: 'TPO Roofing Guide', url: '/tpo-roofing-guide/' },

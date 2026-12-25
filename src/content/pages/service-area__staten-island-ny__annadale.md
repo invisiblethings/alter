@@ -58,7 +58,7 @@ faq:
   - q: "How long does a roof replacement take on a larger home?"
     a: "Most homes are finished in a single day. Large or very complex roofs, with many valleys and dormers, can take two days, and we keep the roof watertight overnight."
 published: "2026-11-21"
-modified: "2026-11-23"
+modified: "2026-12-25"
 ---
 ## Roofing in Annadale: what we see on these homes
 
@@ -99,7 +99,7 @@ As a GAF Master Elite® contractor, we can register a complete system for GAF's 
 
 ## What a roof costs in Annadale
 
-Annadale uses the same Staten Island prices as the rest of the island: asphalt shingle roofs cost **$3–$10 per sq ft** installed. Because homes here are larger, the totals run higher: about **$7,500–$25,000 for a 2,500 sq ft roof** and **$9,000–$30,000 for a 3,000 sq ft roof**. Pitch, the number of valleys and dormers, skylights and deck repairs set where your roof lands in that range. Most roof repairs cost **$300–$1,200**, and skylight replacements **$2,000–$5,300**. You get an itemized price in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/).
+Annadale uses the same Staten Island prices as the rest of the island: asphalt shingle roofs cost **$3–$10 per sq ft** installed. Because homes here are larger, the totals run higher: about **$7,500–$25,000 for a 2,500 sq ft roof** and **$9,000–$30,000 for a 3,000 sq ft roof**. Pitch, the number of valleys and dormers, skylights and deck repairs set where your roof lands in that range. Most roof repairs cost **$300–$1,200**, and skylight replacements **$2,000–$5,300**. You get an itemized price in writing, usually within 24 hours of a free inspection. See the full [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
 ## Why Annadale homeowners choose Alter Phase Roofing Contracting
 

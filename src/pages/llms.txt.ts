@@ -46,7 +46,7 @@ export const GET: APIRoute = async () => {
     .map((s) => { const e = byPath(s.url); return `- [${s.title}](${SITE}${s.url})${e ? `: ${e.data.description}` : s.blurb ? `: ${s.blurb}` : ''}`; }).join('\n');
 
   // A handful of the most useful answers, verbatim from the pages they live on.
-  const faqs = ['/residential-roofing/roof-replacement/', '/roof-repair/', '/flat-roofing/', '/roof-replacement-guide-nyc/', '/service-area/staten-island-ny/']
+  const faqs = ['/residential-roofing/roof-replacement/', '/roof-repair/', '/flat-roofing/', '/roof-replacement-guide-nyc/', '/roof-replacement-cost-staten-island/', '/service-area/staten-island-ny/']
     .flatMap((p) => (byPath(p)?.data.faq || []).slice(0, 3).map((f) => ({ ...f, p })))
     .map((f) => `### ${plain(f.q)}\n${plain(f.a)} (Source: ${SITE}${f.p})`).join('\n\n');
 
@@ -98,6 +98,7 @@ ${flat.map((m) => `- ${m.name} flat roof: $${m.low}–$${m.high} per sq ft insta
 ${repairs.map((r) => `- ${r.name}: ${range(r.low, r.high)}`).join('\n')}
 ${skylights.map((s) => `- ${s.name}: ${range(s.low, s.high)}`).join('\n')}
 - Roof cost guide: ${SITE}/roof-replacement-guide-nyc/
+- Staten Island roof cost guide: ${SITE}/roof-replacement-cost-staten-island/
 
 ## Frequently asked questions
 

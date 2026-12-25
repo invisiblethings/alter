@@ -3,7 +3,7 @@
 // (GuideHybridView): borough profiles, the repair-or-replace check and the
 // permit check. Prices come from src/data/costs.ts, so they never drift from
 // the price tables and calculators.
-import { boroughs, materials } from './costs';
+import { boroughs, materials, shingleRange } from './costs';
 
 const si = boroughs[0];
 const shingle = materials.find((m) => m.id === 'asphalt')!;
@@ -84,7 +84,8 @@ export const boroughGuides = guides.map((g) => {
     ...g,
     flat: { low: b.low, high: b.high },
     // A typical 1,500 sq ft shingle roof, adjusted like the calculator.
-    shingle: { low: round(shingle.low * 1500 * factor), high: round(shingle.high * 1500 * factor) },
+    // Shingles use one price per sq ft in every borough, with the job minimum.
+    shingle: shingleRange(1500),
     drivers: b.drivers,
   };
 });

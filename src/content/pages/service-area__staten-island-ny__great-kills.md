@@ -2,13 +2,13 @@
 path: "/service-area/staten-island-ny/great-kills/"
 template: location
 seoTitle: "Roofer in Great Kills, Staten Island | Alter Phase Roofing"
-description: "Roof repair and roof replacement in Great Kills, Staten Island (10308). Family-owned local roofer, most new roofs in one day. Free inspection."
+description: "Roof repair and replacement in Great Kills, Staten Island (10308). See what your home's age says about its roof. Family-owned, free inspection."
 kicker: "Great Kills · Staten Island 10308"
 h1: "Roof repair and replacement in Great Kills, Staten Island"
-intro: "Great Kills is mostly one- and two-family homes on tree-lined streets, close to Great Kills Park and the harbor. We repair and replace their roofs, and most new roofs are finished in one day."
+intro: "Most Great Kills houses are past their first roof, and many are past their second. We'll tell you where yours stands, with photos, and whether it needs a repair or a replacement."
 highlights:
-  - "One- and two-family homes across ZIP 10308"
-  - "Wind-rated shingles for homes near the harbor"
+  - "Capes, colonials and semi-attached homes across ZIP 10308"
+  - "Wind-rated shingles for blocks near the harbor"
   - "Free inspection with photos and an infrared leak scan"
 service: "Roofing"
 area: "Staten Island"
@@ -23,7 +23,7 @@ wizard: "Roof replacement"
 prices: ["pitched", "repairs"]
 image: "/wp-content/uploads/2024/04/AlterPhaseRoofingProjects-9.jpg"
 imageAlt: "Shingle roof replacement in progress by Alter Phase Roofing Contracting on Staten Island"
-answer: "Alter Phase Roofing Contracting repairs and replaces roofs in Great Kills, Staten Island (ZIP 10308). Most roof repairs cost <strong>$300–$1,200</strong>, asphalt shingle roofs cost <strong>$3–$10 per sq ft</strong> installed, and most new roofs are finished in one day. Every job starts with a free inspection with photos."
+answer: "Alter Phase Roofing Contracting repairs and replaces roofs in Great Kills, Staten Island (ZIP 10308). Most roof repairs cost <strong>$300–$1,200</strong> and a new shingle roof on a 1,500 sq ft roof costs about <strong>$5,500–$15,000</strong>. About 4 in 10 homes here date from 1965 to 1979, so many roofs are due for a check. Inspections are free and come with photos."
 projects:
   - title: "Full shingle roof replacement"
     location: "Staten Island, NY 10314"
@@ -45,55 +45,57 @@ related:
   - "/residential-roofing/roof-inspections/"
   - "/flat-roofing/"
 faq:
-  - q: "Do you work in Great Kills?"
-    a: "Yes. We repair and replace roofs all over Great Kills (ZIP 10308), from the blocks near the harbor to the streets off Hylan Boulevard and Amboy Road, and we answer emergency leak calls 24/7."
-  - q: "How much does a new roof cost in Great Kills?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island, and most full replacements land between $5,500 and $30,000, depending mostly on size. You get an exact written price after a free inspection."
-  - q: "My two-family house has two roof sections. Can you replace both?"
-    a: "Yes. Many Great Kills two-family homes have a main pitched roof plus porch, dormer or flat sections. We price and replace them together in one job, so every section is tied in and covered by the same warranty."
-  - q: "Do trees cause roof problems?"
-    a: "They can. Branches scrape shingles, leaves clog gutters and valleys, and shade keeps parts of the roof damp. We clear and check the valleys and gutters on every job, and gutter guards help on tree-lined streets."
-  - q: "How long does a roof replacement take in Great Kills?"
-    a: "Most homes are finished in a single day, including tear-off and cleanup. Larger roofs or roofs that need deck repairs can take a second day."
+  - q: "How do I know how old my Great Kills roof is?"
+    a: "Start with your closing papers, the previous owner's receipts or the inspection report from when you bought. If there's no paper trail, we can estimate it at a free inspection from the shingle type, the wear and how many layers are at the roof edge."
+  - q: "My roof is over 20 years old but doesn't leak. Should I replace it?"
+    a: "Not just because of its age. Asphalt shingles usually last 20–30 years. If the shingles are flat, the granules are still on and the flashing is tight, plan and save for a new roof instead of rushing. If shingles are curling or the gutters are full of granules, it's time."
+  - q: "Can I replace my half of a semi-attached roof?"
+    a: "Yes. We replace your side, tie the new shingles into your neighbor's roof at the shared line and seal the joint. If both owners go ahead at the same time, the joint is simpler and the roofs match."
+  - q: "Does being close to Great Kills Harbor affect my roof?"
+    a: "It can. Blocks near the water get more wind and salt air, which lifts shingle edges and corrodes metal flashing and nails. We use wind-rated architectural shingles and new flashing there."
+  - q: "What should I do about leaves in the valleys and gutters?"
+    a: "Clear them at least in late fall and spring. Packed leaves hold water against the shingles and push it under the edge. Gutter guards cut the work down on streets with big trees."
 published: "2026-11-11"
-modified: "2026-11-23"
+modified: "2026-12-25"
 ---
-## Roofing in Great Kills: what we see on these homes
+## What your home's age says about its roof
 
-Great Kills is a South Shore neighborhood of mostly one- and two-family homes, from older capes and bungalows to newer colonials. It's home to Great Kills Park and Great Kills Harbor, and its tree-lined streets and nearby water both shape the roofing work we do here.
+Great Kills was built in waves. City property records for ZIP 10308 show about **39% of homes dating from 1965 to 1979**, another 23% from the 1980s and 1990s, and 12% from before 1940 ([NYC PLUTO data](https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks); some years are estimates). Asphalt shingles last about 20 to 30 years, so the year your house was built is a useful clue:
 
-### Capes, colonials and bungalows
+| Your home | Where the roof probably stands | What to check |
+| --- | --- | --- |
+| Before 1940: bungalows and older frame houses | Several roofs in, sometimes with old layers still on | Soft boards, layers at the edge, chimney flashing |
+| 1940s to early 1960s: capes and ranches | Third roof or later | Dormer walls, attic vents, porch tie-ins |
+| 1965 to 1979: colonials and semi-attached | Second or third roof | Shingle age, the shared line with the neighbor |
+| 1980s and 1990s | First replacement done or due | Curling shingles, worn pipe boots, skylights |
 
-Most Great Kills houses have pitched asphalt shingle roofs. Dormers on capes and the joints between the main roof and porch roofs are the most common leak spots we find.
+## Semi-attached homes: the line you share
 
-### Two-family homes
+Close to 4 in 10 homes in the ZIP are one-family semi-attached or attached houses. Your roof and your neighbor's meet at a line that belongs to both of you. When only one side is replaced, that joint has to be woven or flashed properly, or water finds it. We photograph it before we start and after we finish, so both owners can see the work.
 
-Two-family houses often have more than one roof section: a main roof, a porch or dormer roof, sometimes a flat section in back. We replace them together so every section is properly tied in.
+## Harbor wind and South Shore trees
 
-### Homes near the harbor and the park
+Two things wear Great Kills roofs faster than age alone:
 
-Blocks closer to the water take more wind and salt air, which loosens shingles and corrodes flashing. Mature trees drop leaves into gutters and valleys. We use wind-rated shingles near the water and clear the valleys and gutters on every job.
+- **Wind and salt air** near Great Kills Harbor and Great Kills Park. They loosen shingle tabs and corrode flashing. After a storm, look for tabs in the yard or a shingle edge that sits up.
+- **Mature trees** on the inland streets. Leaves pack into valleys and gutters, and branches rub the granules off. [Seamless gutters and guards](/siding-gutter/gutter-installation-repair/) help.
 
-## Roofing services in Great Kills
+## Repair or replace? How we decide
 
-- **Roof repair.** Leaks, missing shingles, flashing and pipe boots. Most repairs cost $300–$1,200. See [roof repair](/roof-repair/).
-- **Roof replacement.** Full tear-off, new underlayment and flashing, and GAF architectural shingles, usually in one day. See [roof replacement](/residential-roofing/roof-replacement/).
-- **Gutters and gutter guards.** Seamless gutters and guards for tree-lined streets. See [gutters](/siding-gutter/gutter-installation-repair/).
-- **Flat roof sections.** EPDM and TPO over porches, extensions and garages. See [flat roofing](/flat-roofing/).
-- **Free inspections.** Photos of the whole roof and an infrared scan for hidden moisture. See [roof inspections](/residential-roofing/roof-inspections/).
+One leak around a pipe, chimney or dormer on a roof with years left is a [repair](/roof-repair/), usually **$300–$1,200**. Curling across whole slopes, leaks in several rooms or soft decking point to a [new roof](/residential-roofing/roof-replacement/). When it's close, we price both and you choose.
 
-## What a roof costs in Great Kills
+## Prices for typical Great Kills roofs
 
-Great Kills uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$5,500 and $30,000**, depending mostly on size. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
+| Roof | Price |
+| --- | --- |
+| 1,200 sq ft shingle roof | $5,500–$12,000 |
+| 1,500 sq ft shingle roof | $5,500–$15,000 |
+| 2,000 sq ft shingle roof | $6,000–$20,000 |
 
-## Why Great Kills homeowners call Alter Phase Roofing Contracting
+These are estimates from our price of $3–$10 per sq ft installed, with a $5,500 minimum for a full roof. See the [Staten Island roof cost guide](/roof-replacement-cost-staten-island/) for flat roofs, add-ons and a calculator.
 
-- **Based on Staten Island.** We're a family-owned roofer at 61 Appleby Ave, so Great Kills is a short drive, not a trip over the bridge.
-- **The owner is on every job.** Marke, the owner, is part of every job, and our own crew does the work.
-- **Leaks found, not guessed.** We trace leaks with an infrared (thermal imaging) camera and show you photos of the source.
-- **Most new roofs in one day.** Tear-off to cleanup, with up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
-- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews.
+## Who does the work
 
-## More Staten Island neighborhoods near Great Kills
+Alter Phase Roofing Contracting is a family-owned Staten Island company at 61 Appleby Ave. Marke, the owner, is part of every job, and our own crew does it. We're a GAF Master Elite® contractor, BBB Accredited, licensed by NYC DCWP (#2129904-DCWP) and rated 5.0 stars across 163 reviews.
 
-We work all over Staten Island from our base at 61 Appleby Ave. See our pages for [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/), [Stapleton](/service-area/staten-island-ny/stapleton/), [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/), or [all of Staten Island](/service-area/staten-island-ny/).
+We also work in [Eltingville](/service-area/staten-island-ny/eltingville/) next door, and in [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/), [Tottenville](/service-area/staten-island-ny/tottenville/), [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Stapleton](/service-area/staten-island-ny/stapleton/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/) and [St. George](/service-area/staten-island-ny/st-george/). See [all of Staten Island](/service-area/staten-island-ny/).

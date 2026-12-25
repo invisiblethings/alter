@@ -10,7 +10,7 @@ intro: "Water coming through the ceiling is stressful, and not knowing the price
 image: "/images/guides/roof-leak-repair-cost/roof-leak-repair-nyc-flashing-repair.jpg"
 imageAlt: "Alter Phase Roofing Contracting roofer sealing new flashing to stop a roof leak in New York City"
 published: "2024-10-14"
-modified: "2026-11-19"
+modified: "2026-12-25"
 answer: "Roof leak repair in NYC costs <strong>$300–$1,200</strong> for most homes, based on Alter Phase Roofing Contracting's average prices from hundreds of jobs across the five boroughs. A pipe boot or vent leak costs $150–$400, a small leak patch $300–$650, shingle repair $350–$800, flashing replacement $450–$900, a flat roof leak $400–$1,200 and a skylight leak $500–$1,200. Storm damage or rotted decking raises a repair to $1,500–$3,500."
 related:
   - "/roof-repair/"
@@ -57,7 +57,7 @@ Two leaks that look the same from inside can cost very different amounts to fix.
 
 ## Why waiting makes a roof leak more expensive
 
-A small leak is cheapest to fix the week you notice it. Every storm after that sends more water into the roof deck, the insulation and the drywall underneath. The U.S. Environmental Protection Agency advises drying water-damaged materials within 24 to 48 hours to prevent mold. Wet insulation stops insulating, and a deck that stays damp rots, which turns a few-hundred-dollar repair into a deck repair, new drywall and sometimes mold cleanup. If water is coming in right now, [call our emergency line](/roof-repair/emergency-service/) and we'll stop it the same day.
+A small leak is cheapest to fix the week you notice it. Every storm after that sends more water into the roof deck, the insulation and the drywall underneath. The U.S. Environmental Protection Agency [advises drying](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) water-damaged materials within 24 to 48 hours to prevent mold. Wet insulation stops insulating, and a deck that stays damp rots, which turns a few-hundred-dollar repair into a deck repair, new drywall and sometimes mold cleanup. If water is coming in right now, [call our emergency line](/roof-repair/emergency-service/) and we'll stop it the same day.
 
 ## How we find a roof leak before we fix it
 

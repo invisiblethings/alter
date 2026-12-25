@@ -9,7 +9,7 @@ intro: "Sheathing, also called roof decking, is the layer of wood your whole roo
 image: "/wp-content/uploads/2024/10/Plywood-Roof-Deck.webp"
 imageAlt: "Plywood roof deck sheathing exposed during a roof replacement"
 published: "2024-10-24"
-modified: "2026-10-22"
+modified: "2026-12-25"
 answer: "Roof sheathing (roof decking) is the layer of plywood or OSB boards fastened to the rafters that the roof is installed on. Plywood holds up a little better to moisture; OSB is cheaper and very consistent. Soft, sagging or water-stained sheathing should be replaced during a roof replacement, because installing over damaged decking can void manufacturer warranties."
 takeaways:
   - "Sheathing is the <strong>structural base</strong> every roof is nailed to."
@@ -55,7 +55,7 @@ Solid boards with gaps, found on many older NYC houses and row homes. Often need
 
 ## Sheathing thickness
 
-Roof sheathing is commonly 7/16" to 5/8" thick, depending on rafter spacing, roof load and local code. Thicker decking is stiffer and holds fasteners better. Your roofer should match or upgrade what's there and follow manufacturer requirements.
+Roof sheathing is commonly 7/16" to 5/8" thick, depending on rafter spacing, roof load and local code. Thicker decking is stiffer and holds fasteners better. Your roofer should match or upgrade what's there and follow manufacturer requirements. In NYC, replacing any of the deck or sheathing [needs a DOB permit](https://www.nyc.gov/assets/buildings/rules/1_RCNY_101-14.pdf).
 
 ## Signs your roof sheathing is damaged
 

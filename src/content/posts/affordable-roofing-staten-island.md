@@ -9,7 +9,7 @@ intro: "A cheap roof and an affordable roof aren't the same thing. The cheapest 
 image: "/wp-content/uploads/2024/11/Affordable-Roofing-Staten-Island-AlterPhaseRoofing.jpg"
 imageAlt: "Affordable roofing on Staten Island"
 published: "2024-11-02"
-modified: "2026-10-26"
+modified: "2026-12-25"
 answer: "Staten Island is the most affordable NYC borough for roofing: a 1,000 sq ft flat roof runs about <strong>$5,000–$13,000</strong> and shingles <strong>$3–$10 per sq ft</strong>. The best ways to save are repairing instead of replacing when the roof allows it, acting before damage spreads, choosing value materials like architectural shingles or EPDM, and comparing itemized estimates."
 takeaways:
   - "Staten Island is the <strong>least expensive borough</strong> for roofing because homes are easy to access."
@@ -81,7 +81,7 @@ Hire a manufacturer-certified, licensed installer so a long warranty actually pr
 
 ## Red flags in a "cheap" roofing quote
 
-- **No license number.** NYC home improvement contractors need an active DCWP license.
+- **No license number.** NYC home improvement contractors need [an active DCWP license](https://www.nyc.gov/site/dca/consumers/shopping-services-home-improvement.page).
 - **No proof of insurance.** If an uninsured worker is hurt on your property, you can be liable.
 - **A verbal quote.** NYC requires written contracts for home improvement work.
 - **Missing line items** like tear-off, disposal, deck repairs or flashing.
@@ -90,4 +90,4 @@ Hire a manufacturer-certified, licensed installer so a long warranty actually pr
 
 ## Affordable doesn't mean cutting corners
 
-We're a family-owned roofer based on Staten Island, and we keep prices fair by being local, running our own crew and not paying for a sales team. Every job gets a free inspection, a written itemized estimate and warranties in writing. See our [Staten Island roofing](/service-area/staten-island-ny/) page or the full [NYC roof cost guide](/roof-replacement-guide-nyc/).
+We're a family-owned roofer based on Staten Island, and we keep prices fair by being local, running our own crew and not paying for a sales team. Every job gets a free inspection, a written itemized estimate and warranties in writing. See our [Staten Island roofing](/service-area/staten-island-ny/) page or the [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).

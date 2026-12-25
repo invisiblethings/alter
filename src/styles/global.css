@@ -1196,3 +1196,6 @@ html:has(.qm[open]) { overflow: hidden; }
 .si-kids span { font-weight: 800; color: var(--muted); margin-right: 0.15rem; }
 .si-kids a { padding: 0.3rem 0.7rem; border-radius: 999px; background: var(--bone); color: var(--ink); font-weight: 700; text-decoration: none; }
 .si-kids a:hover { background: var(--navy); color: #fff; }
+
+/* Smallest phones: long buttons wrap instead of widening the page. */
+@media (max-width: 345px) { .btn { white-space: normal; max-width: 100%; } .btn-lg { padding-inline: 1.1rem; } }

@@ -14,6 +14,7 @@ modified: "2026-12-25"
 answer: "A new roof in NYC costs about <strong>$5,500–$30,000+</strong>, depending mostly on size. Alter Phase Roofing Contracting's average prices are $3–$10 per sq ft for asphalt shingles and $5–$14 for a flat EPDM or TPO roof, installed with tear-off. A typical 1,000 sq ft flat roof runs $8,000–$22,000+ in Manhattan, $6,500–$17,000 in Brooklyn, $5,500–$15,000 in Queens, about $6,000–$16,000 in the Bronx and $5,000–$13,000 on Staten Island. Roofing work above the deck usually doesn't need a DOB permit."
 related:
   - "/roof-replacement-cost-in-brooklyn-ny/"
+  - "/roof-replacement-cost-staten-island/"
   - "/top-roofing-materials-for-homes-in-new-york/"
   - "/flat-roof-repair-and-replacement-in-nyc/"
   - "/cost-to-repair-roof-leak/"
@@ -83,6 +84,8 @@ Size sets the base price of a new roof. These totals are estimates, worked out f
 | 1,500 sq ft | $5,500–$15,000 | $7,500–$21,000 |
 | 2,000 sq ft | $6,000–$20,000 | $10,000–$28,000 |
 | 3,000 sq ft | $9,000–$30,000 | $15,000–$42,000 |
+
+For one borough at a time, see our [Staten Island](/roof-replacement-cost-staten-island/) and [Brooklyn](/roof-replacement-cost-in-brooklyn-ny/) roof cost guides.
 
 Roof size isn't your home's floor area: a pitched roof is larger than the footprint because of its slope and overhangs. Roofers price by the **square**, which is 100 sq ft of roof, so a shingle roof at $3–$10 per sq ft is about **$300–$1,000 per square**. Jobs in Manhattan and Brooklyn usually land toward the top of each range because of access and attached walls.
 

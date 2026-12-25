@@ -9,7 +9,7 @@ intro: "Flat roofs cover most of New York City, from Brooklyn brownstones to Que
 image: "/wp-content/uploads/2024/10/Flat-Roofing-AlterPhaseRoofing.webp"
 imageAlt: "Flat roof in New York City"
 published: "2024-10-09"
-modified: "2026-10-26"
+modified: "2026-12-25"
 answer: "Repair a flat roof when it's under about 15 years old, the problem is in one area, and the membrane is still flexible. Most flat roof leak repairs in NYC cost <strong>$400–$1,200</strong>. Replace it when it's 20+ years old, the insulation is wet over large areas, or leaks keep returning. Replacement costs about <strong>$5–$14 per sq ft</strong>."
 takeaways:
   - "Flat roof repairs usually cost <strong>$400–$1,200</strong>; replacement about <strong>$5–$14 per sq ft</strong>."
@@ -67,7 +67,7 @@ Replacement typically costs about **$5–$14 per sq ft**: EPDM $5–$12, modifie
 ## Choosing a system for your new flat roof
 
 - **EPDM**: most affordable, flexible in the cold, common on row homes
-- **TPO**: white and reflective, heat-welded seams, meets cool-roof rules. Read our [TPO guide](/tpo-roofing-guide/).
+- **TPO**: white and reflective, heat-welded seams, and meets NYC's [cool-roof rule](https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter15_RoofsRooftopsWBwm.pdf) without a coating. Read our [TPO guide](/tpo-roofing-guide/).
 - **Modified bitumen**: toughest under foot traffic
 - **PVC**: best for restaurants and chemical exposure
 

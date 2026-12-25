@@ -1,10 +1,11 @@
 ---
 // Borough roof replacement cost guide that also works as a service page
-// (layout: borough-cost), built for /roof-replacement-cost-in-brooklyn-ny/:
+// (layout: borough-cost), used by the Brooklyn and Staten Island cost guides:
 // service hero with the quote form, the short answer, Brooklyn prices with a
-// chart and calculator, cost by building type, Brooklyn vs. the other boroughs,
+// chart and calculator, cost by building type, the borough vs. the others,
 // what drives the price, the repair-or-replace check, then the article,
-// reviews and FAQ. Data and images: src/data/brooklynCost.ts.
+// reviews and FAQ. All borough wording, prices and images come from
+// src/data/brooklynCost.ts and src/data/statenIslandCost.ts.
 import { thumb } from '../lib/thumb';
 import Icon from './Icon.astro';
 import JumpSpy from './JumpSpy.astro';
@@ -20,12 +21,15 @@ import Reviews from './Reviews.astro';
 import Faq from './Faq.astro';
 import FinalCta from './FinalCta.astro';
 import { business, telHref } from '../data/business';
-import { bkImages as img, bkQuick, bkTypes, bkDrivers } from '../data/brooklynCost';
+import { bkPage } from '../data/brooklynCost';
+import { siPage } from '../data/statenIslandCost';
 import { allEntries, readTime, fmtDate, type PostEntry } from '../lib/content';
 
 interface Props { entry: PostEntry; html: string; crumbs: { name: string; url: string }[]; headings: { depth: number; slug: string; text: string }[] }
 const { entry, html, crumbs, headings } = Astro.props;
 const d = entry.data;
+const c = [bkPage, siPage].find((x) => x.path === d.path)!;
+const img = c.images;
 const mins = readTime(entry);
 const form = '#pg-wizard';
 const short = (t: string) => /material/i.test(t) ? 'By material' : /permit|landmark/i.test(t) ? 'Permits & boards' : /save|cheapest/i.test(t) ? 'Saving money'
@@ -42,10 +46,10 @@ const jump = [
 const entries = await allEntries();
 const related = d.related.map((u) => entries.find((e) => e.data.path === u)).filter(Boolean) as typeof entries;
 const facts = [
-  { i: 'camera', t: 'Free inspection with photos', s: 'Roof, parapets and drains, plus an infrared scan' },
+  { i: 'camera', t: 'Free inspection with photos', s: 'The whole roof, plus an infrared scan' },
   { i: 'file', t: 'Written price in 24 hours', s: 'Itemized, with deck repair priced per sheet' },
-  { i: 'clipboard', t: 'Permits and board paperwork', s: 'DOB, co-op, condo and landmark filings handled' },
-  { i: 'shield', t: `Up to ${business.warranty.manufacturerYears}-yr warranty`, s: `Plus ${business.warranty.workmanshipYears} yrs on workmanship, in writing` },
+  { i: 'clipboard', t: c.permitFact[0], s: c.permitFact[1] },
+  { i: 'shield', t: `Up to ${business.warranty.manufacturerYears}-yr shingle warranty`, s: `Plus ${business.warranty.workmanshipYears} yrs on workmanship, in writing` },
 ];
 ---
 <section class="hero gh-hero">
@@ -57,12 +61,10 @@ const facts = [
       <h1>{d.h1}</h1>
       {d.intro && <p class="lead">{d.intro}</p>}
       <ul class="ticks" style="margin-top:1.25rem">
-        <li><Icon name="check" /> <span>Typical 1,000 sq ft flat roof: <strong>$6,500–$17,000</strong>, priced in writing first</span></li>
-        <li><Icon name="check" /> <span>Brownstones, row houses, two-families and detached homes</span></li>
-        <li><Icon name="check" /> <span>Party walls, parapets, permits and board paperwork <strong>handled for you</strong></span></li>
+        {c.ticks.map((t) => <li><Icon name="check" /> <span set:html={t} /></li>)}
       </ul>
       <div class="cta-row">
-        <CallButton label="Free Brooklyn estimate · Call or text" />
+        <CallButton label={c.callLabel} />
       </div>
       <ul class="hero-proof">
         <li><span class="stars" aria-hidden="true">{[1, 2, 3, 4, 5].map(() => <Icon name="star" />)}</span><span><strong>{business.rating.value}</strong> from {business.rating.count} reviews</span></li>
@@ -74,7 +76,7 @@ const facts = [
         <span>By <a href="/about/"><strong>Marke</strong></a>, owner · Updated <time datetime={d.modified || d.published}>{fmtDate(d.modified || d.published)}</time> · {mins} min read</span>
       </p>
     </div>
-    <QuoteWizard id="pg" service="Roof replacement" title="Get your free Brooklyn roof estimate" />
+    <QuoteWizard id="pg" service="Roof replacement" title={c.wizardTitle} />
   </div>
 </section>
 
@@ -99,8 +101,8 @@ const facts = [
 <section class="sec dark price-sec" id="costs" aria-labelledby="costs-h">
   <div class="wrap">
     <div class="head-split" data-reveal>
-      <div><span class="kicker">2026 Brooklyn prices</span><h2 id="costs-h">How much does a new roof cost in Brooklyn?</h2></div>
-      <p class="lead">A typical 1,000 sq ft flat roof in Brooklyn costs <strong>$6,500–$17,000</strong> to replace, including tear-off. That is {business.name}'s average for Brooklyn; the other sizes and building types here are estimates calculated from it.</p>
+      <div><span class="kicker">{c.costs.kicker}</span><h2 id="costs-h">{c.costs.h2}</h2></div>
+      <p class="lead" set:html={c.costs.lead} />
     </div>
     <div class="bc-cost">
       <figure class="bc-fig bc-fig-dark" data-reveal>
@@ -108,17 +110,17 @@ const facts = [
         <figcaption>{img.types.caption}</figcaption>
       </figure>
       <div data-reveal data-reveal-d="1">
-        <h3 class="bc-h3">Brooklyn roof prices at a glance</h3>
+        <h3 class="bc-h3">{c.costs.glance}</h3>
         <dl class="bc-quick">
-          {bkQuick.map((q) => <div><dt>{q.k}</dt><dd>{q.v}</dd></div>)}
+          {c.quick.map((q) => <div><dt>{q.k}</dt><dd>{q.v}</dd></div>)}
         </dl>
-        <p class="bc-note">Prices include tear-off, materials, labor and cleanup. Your exact price depends on layers, the deck, parapets and access, and comes in writing after a free inspection.</p>
+        <p class="bc-note">Prices include tear-off, materials, labor and cleanup. Your exact price depends on {c.costs.depends}, and comes in writing after a free inspection.</p>
         <div class="cta-row"><a class="btn btn-gold btn-lg" href={form}>Get my exact price <Icon name="arrow" /></a></div>
       </div>
     </div>
     <div style="margin-top:2.75rem" data-reveal>
-      <p class="bc-calc-h">Build your Brooklyn roof and see the price</p>
-      <LeadCalculator area="Brooklyn" start="flat" id="bcalc" />
+      <p class="bc-calc-h">{c.costs.calc}</p>
+      <LeadCalculator area={c.area} start={c.calcStart} id="bcalc" />
     </div>
   </div>
 </section>
@@ -126,11 +128,11 @@ const facts = [
 <section class="sec" id="by-building" aria-labelledby="bb-h">
   <div class="wrap">
     <div class="head-split" data-reveal>
-      <div><span class="kicker">Row houses to detached homes</span><h2 id="bb-h">Brooklyn roof replacement cost by type of building</h2></div>
-      <p class="lead">The building sets the size of the roof and how hard it is to reach, which is most of the price. Here's an estimate for each kind of Brooklyn home, calculated from our average Brooklyn price.</p>
+      <div><span class="kicker">{c.building.kicker}</span><h2 id="bb-h">{c.building.h2}</h2></div>
+      <p class="lead">{c.building.lead}</p>
     </div>
     <div class="bc-types">
-      {bkTypes.map((b) => (
+      {c.types.map((b) => (
         <article class="bc-type" data-reveal>
           <div class="bc-type-top"><h3>{b.t}</h3><b>{b.p}</b></div>
           <p class="bc-size">{b.size}</p>
@@ -146,16 +148,11 @@ const facts = [
 <section class="sec bone" id="boroughs" aria-labelledby="bor-h">
   <div class="wrap bc-split">
     <div data-reveal>
-      <span class="kicker">Brooklyn vs. the other boroughs</span>
-      <h2 id="bor-h">Why does a roof cost more in Brooklyn?</h2>
-      <p class="lead">The same 1,000 sq ft flat roof costs about <strong>$6,500–$17,000</strong> in Brooklyn, against <strong>$5,000–$13,000</strong> on Staten Island and <strong>$8,000–$22,000+</strong> in Manhattan. Brooklyn runs about 30% above Staten Island for reasons that have nothing to do with the roofing materials:</p>
-      <ul class="bc-why">
-        <li><strong>Attached buildings.</strong> Parapets and party walls on both sides need careful flashing into the neighbors' roofs.</li>
-        <li><strong>No driveway.</strong> Materials go up through the roof hatch or by hoist from the street, and debris comes down the same way.</li>
-        <li><strong>Older roofs.</strong> Two or three old layers and decades of patches have to come off first.</li>
-        <li><strong>Paperwork.</strong> Co-op and condo boards, landmark rules for visible work and any DOB permit add time before work starts.</li>
-      </ul>
-      <p>Detached homes with driveways in southern Brooklyn, like Marine Park and Mill Basin, price closer to our base shingle rate of <strong>$3–$10 per sq ft</strong>.</p>
+      <span class="kicker">{c.versus.kicker}</span>
+      <h2 id="bor-h">{c.versus.h2}</h2>
+      <p class="lead" set:html={c.versus.lead} />
+      <ul class="bc-why">{c.versus.why.map(([t, x]) => <li><strong>{t}</strong> {x}</li>)}</ul>
+      <p set:html={c.versus.after} />
     </div>
     <figure class="bc-fig" data-reveal data-reveal-d="1">
       <img src={img.boroughs.src} {...srcset(img.boroughs.src, FIG)} alt={img.boroughs.alt} width={img.boroughs.w} height={img.boroughs.h} loading="lazy" decoding="async" />
@@ -168,12 +165,12 @@ const facts = [
   <div class="wrap bc-split bc-split-r">
     <div data-reveal>
       <span class="kicker">Why quotes differ</span>
-      <h2 id="pf-h">7 things that set the price of a Brooklyn roof</h2>
-      <p class="lead">Two quotes for the same row house can be thousands of dollars apart. These are the items that explain the difference, so make sure every quote covers them.</p>
+      <h2 id="pf-h">{c.factors.h2}</h2>
+      <p class="lead">{c.factors.lead}</p>
       <ol class="bc-drv">
-        {bkDrivers.map(([t, s], i) => <li><span class="bc-n">{i + 1}</span><div><strong>{t}</strong><p>{s}</p></div></li>)}
+        {c.drivers.map(([t, s], i) => <li><span class="bc-n">{i + 1}</span><div><strong>{t}</strong><p>{s}</p></div></li>)}
       </ol>
-      <div class="cta-row"><a class="btn btn-lg" href={form}>Get an itemized Brooklyn quote <Icon name="arrow" /></a></div>
+      <div class="cta-row"><a class="btn btn-lg" href={form}>{c.factors.cta} <Icon name="arrow" /></a></div>
     </div>
     <figure class="bc-fig" data-reveal data-reveal-d="1">
       <img src={img.drivers.src} {...srcset(img.drivers.src, FIG)} alt={img.drivers.alt} width={img.drivers.w} height={img.drivers.h} loading="lazy" decoding="async" />
@@ -187,8 +184,8 @@ const facts = [
 <section class="sec bone" id="repair-or-replace" aria-labelledby="rr-h">
   <div class="wrap">
     <div class="head-split" data-reveal>
-      <div><span class="kicker">Before you spend $6,500+</span><h2 id="rr-h">Does your Brooklyn roof need replacing, or just a repair?</h2></div>
-      <p class="lead">Most Brooklyn roof repairs cost <strong>$300–$1,200</strong>. Tick what you've noticed for an honest first read, and we'll confirm it with photos at a free inspection.</p>
+      <div><span class="kicker">{c.repair.kicker}</span><h2 id="rr-h">{c.repair.h2}</h2></div>
+      <p class="lead">Most {c.area} roof repairs cost <strong>$300–$1,200</strong>. Tick what you've noticed for an honest first read, and we'll confirm it with photos at a free inspection.</p>
     </div>
     <ReplaceCheck formHref={form} />
   </div>
@@ -203,11 +200,11 @@ const facts = [
     <div class="wrap faq-split">
       <div data-reveal>
         <span class="kicker">FAQ</span>
-        <h2>Brooklyn roof replacement cost: your questions, answered</h2>
-        <p class="lead">Don't see yours? Call or text and you'll talk to someone who actually works on Brooklyn roofs.</p>
+        <h2>{c.area} roof replacement cost: your questions, answered</h2>
+        <p class="lead">Don't see yours? Call or text and you'll talk to someone who actually works on {c.area} roofs.</p>
         <a class="btn btn-lg" href={telHref}><Icon name="phone" /> {business.phone}</a>
       </div>
-      <div data-reveal data-reveal-d="1"><Faq items={d.faq} id="faq-list" title="Brooklyn roof replacement cost: common questions" bare /></div>
+      <div data-reveal data-reveal-d="1"><Faq items={d.faq} id="faq-list" title={`${c.area} roof replacement cost: common questions`} bare /></div>
     </div>
   </section>
 )}
@@ -218,12 +215,12 @@ const facts = [
       <span class="avatar-s" aria-hidden="true">M</span>
       <div>
         <h2>Written by Marke, owner of {business.name}</h2>
-        <p>Marke runs {business.name}, a family-owned roofing contractor based on Staten Island with {business.yearsInRoofing}+ years in roofing, and is part of every job the company does across Brooklyn, Staten Island, Queens, Manhattan and the Bronx, including hundreds of Brooklyn brownstone, row house and townhouse roofs. Prices start from the company's average Brooklyn price; totals by size and building type are calculated from it. GAF Master Elite® contractor · NYC DCWP Home Improvement Contractor #{business.license.number}.</p>
+        <p>Marke runs {business.name}, a family-owned roofing contractor based on Staten Island with {business.yearsInRoofing}+ years in roofing, and {c.author} GAF Master Elite® contractor · NYC DCWP Home Improvement Contractor #{business.license.number}.</p>
       </div>
     </div>
     {related.length > 0 && (
       <div class="gh-related">
-        <h2>Brooklyn roofing services and guides</h2>
+        <h2>{c.area} roofing services and guides</h2>
         <div class="rel-grid">
           {related.map((r) => (
             <a class="rel" href={r.data.path}>
@@ -237,7 +234,7 @@ const facts = [
   </div>
 </section>
 
-<FinalCta title="Get a real number for your Brooklyn roof." text="Free inspection with photos of the roof, parapets and drains, and a written, itemized price, usually within 24 hours. If a repair will do, we'll tell you." service="Roof replacement" />
+<FinalCta title={`Get a real number for your ${c.area} roof.`} text="Free inspection with photos of the whole roof, and a written, itemized price, usually within 24 hours. If a repair will do, we'll tell you." service="Roof replacement" />
 
 <JumpSpy />
 

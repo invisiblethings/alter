@@ -58,7 +58,7 @@ faq:
   - q: "How long does a roof replacement take in Eltingville?"
     a: "Most homes are finished in a single day, from tear-off to cleanup. Roofs with several old layers or a lot of rotted decking can take a second day."
 published: "2026-11-19"
-modified: "2026-11-20"
+modified: "2026-12-25"
 ---
 ## Roofing in Eltingville: what we see on these homes
 
@@ -98,7 +98,7 @@ Balanced ventilation helps the new shingles reach their full lifespan and is par
 
 ## What a roof costs in Eltingville
 
-Eltingville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**. Asphalt shingle roofs cost **$3–$10 per sq ft** installed with tear-off, so a **1,500 sq ft roof costs about $5,500–$15,000** and a **2,000 sq ft roof about $6,000–$20,000**. The biggest variables on Eltingville homes are how many old layers come off, how much decking is rotted and whether low-slope sections need a membrane. You get an itemized price in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/).
+Eltingville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**. Asphalt shingle roofs cost **$3–$10 per sq ft** installed with tear-off, so a **1,500 sq ft roof costs about $5,500–$15,000** and a **2,000 sq ft roof about $6,000–$20,000**. The biggest variables on Eltingville homes are how many old layers come off, how much decking is rotted and whether low-slope sections need a membrane. You get an itemized price in writing, usually within 24 hours of a free inspection. See the full [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
 ## Why Eltingville homeowners call Alter Phase Roofing Contracting
 

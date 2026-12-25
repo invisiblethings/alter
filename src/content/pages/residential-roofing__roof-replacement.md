@@ -19,6 +19,7 @@ image: "/wp-content/uploads/2025/05/New-Roof-10314-Staten-Island-NY.jpg"
 imageAlt: "New architectural shingle roof installed by Alter Phase Roofing Contracting on a home in Staten Island 10314"
 answer: "A roof replacement on a Staten Island home typically costs <strong>$5,500–$30,000</strong>. Asphalt shingles run $3–$10 per sq ft installed, and a 1,000 sq ft flat roof $5,000–$13,000. Most homes are finished in a single day. Replace when the roof is 20+ years old, leaks in several places, or the deck is soft."
 related:
+  - "/roof-replacement-cost-staten-island/"
   - "/roof-replacement-guide-nyc/"
   - "/top-roofing-materials-for-homes-in-new-york/"
   - "/types-of-asphalt-shingles/"
@@ -34,10 +35,10 @@ faq:
   - q: "Can you install a new roof over my old one?"
     a: "Sometimes, but we usually don't recommend it. A full tear-off lets us inspect and fix the deck, install proper underlayment and flashing, and keeps manufacturer warranties fully valid."
   - q: "What warranty comes with a new roof?"
-    a: "Up to 50 years on materials from the manufacturer and up to 25 years on our workmanship, both in writing."
+    a: "On shingle roofs, up to 50 years from GAF on a complete system, and up to 25 years on our workmanship, both in writing."
   - q: "Do I need to be home during the replacement?"
     a: "No, but we'll walk the job with you before we start and after we finish. Expect noise during the tear-off; pets are usually happier elsewhere that day."
-modified: "2026-11-11"
+modified: "2026-12-25"
 ---
 ## Signs it's time for a new roof
 
@@ -54,7 +55,7 @@ If only one area is damaged, a [repair](/roof-repair/) may be all you need. We'l
 
 Most Staten Island homes, from colonials and capes to high-ranches and two-families, have pitched roofs, and architectural asphalt shingles run $3–$10 per sq ft installed. Flat roofs over extensions and garages run $5–$14 per sq ft depending on the system. Staten Island is usually the least expensive borough for roofing because driveways and wider streets make staging and debris removal easier.
 
-The price tables and estimator below show the ranges for your roof size. For the full breakdown, read our [roof replacement cost guide](/roof-replacement-guide-nyc/).
+The price tables and estimator below show the ranges for your roof size. For the full breakdown, read our [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
 ## What's included in every replacement
 
@@ -102,7 +103,7 @@ Our own crew, not subcontractors. Owner Marke is part of every job and checks th
 
 ### What if something goes wrong in ten years?
 
-You have up to 25 years on our workmanship and up to 50 years from the manufacturer, in writing. As a GAF Master Elite® contractor, we install complete GAF roofing systems and offer GAF system warranties of up to 50 years.
+You have up to 25 years on our workmanship and up to 50 years from GAF on shingle systems, in writing. As a GAF Master Elite® contractor, we install complete GAF roofing systems and offer GAF system warranties of up to 50 years.
 
 ## Choosing the right material
 

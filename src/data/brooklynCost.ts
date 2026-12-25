@@ -37,3 +37,39 @@ export const bkDrivers = [
   ['Access and hoisting', 'No driveway or alley means materials go up through the roof hatch or by hoist from the street, and debris comes down the same way.'],
   ['Permits and approvals', 'A DOB permit when the job needs one ($300–$1,000+), plus co-op or condo board paperwork and Landmarks approval when visible work in a historic district needs it.'],
 ];
+
+// Page wording for BoroughCostView. The Staten Island guide has the same shape.
+export const bkPage = {
+  path: '/roof-replacement-cost-in-brooklyn-ny/',
+  area: 'Brooklyn',
+  images: bkImages, quick: bkQuick, types: bkTypes, drivers: bkDrivers,
+  calcStart: 'flat' as 'flat' | 'shingle',
+  permitFact: ['Permits and board paperwork', 'DOB, co-op, condo and landmark filings handled'],
+  ticks: [
+    'Typical 1,000 sq ft flat roof: <strong>$6,500–$17,000</strong>, priced in writing first',
+    'Brownstones, row houses, two-families and detached homes',
+    'Party walls, parapets, permits and board paperwork <strong>handled for you</strong>',
+  ],
+  callLabel: 'Free Brooklyn estimate · Call or text',
+  wizardTitle: 'Get your free Brooklyn roof estimate',
+  costs: {
+    kicker: '2026 Brooklyn prices', h2: 'How much does a new roof cost in Brooklyn?',
+    lead: "A typical 1,000 sq ft flat roof in Brooklyn costs <strong>$6,500–$17,000</strong> to replace, including tear-off. That is Alter Phase Roofing Contracting's average for Brooklyn; the other sizes and building types here are estimates calculated from it.",
+    glance: 'Brooklyn roof prices at a glance', depends: 'layers, the deck, parapets and access', calc: 'Build your Brooklyn roof and see the price',
+  },
+  building: { kicker: 'Row houses to detached homes', h2: 'Brooklyn roof replacement cost by type of building', lead: "The building sets the size of the roof and how hard it is to reach, which is most of the price. Here's an estimate for each kind of Brooklyn home, calculated from our average Brooklyn price." },
+  versus: {
+    kicker: 'Brooklyn vs. the other boroughs', h2: 'Why does a roof cost more in Brooklyn?',
+    lead: 'The same 1,000 sq ft flat roof costs about <strong>$6,500–$17,000</strong> in Brooklyn, against <strong>$5,000–$13,000</strong> on Staten Island and <strong>$8,000–$22,000+</strong> in Manhattan. Brooklyn runs about 30% above Staten Island for reasons that have nothing to do with the roofing materials:',
+    why: [
+      ['Attached buildings.', "Parapets and party walls on both sides need careful flashing into the neighbors' roofs."],
+      ['No driveway.', 'Materials go up through the roof hatch or by hoist from the street, and debris comes down the same way.'],
+      ['Older roofs.', 'Two or three old layers and decades of patches have to come off first.'],
+      ['Paperwork.', 'Co-op and condo boards, landmark rules for visible work and any DOB permit add time before work starts.'],
+    ],
+    after: 'Detached homes with driveways in southern Brooklyn, like Marine Park and Mill Basin, price closer to our base shingle rate of <strong>$3–$10 per sq ft</strong>.',
+  },
+  factors: { h2: '7 things that set the price of a Brooklyn roof', lead: 'Two quotes for the same row house can be thousands of dollars apart. These are the items that explain the difference, so make sure every quote covers them.', cta: 'Get an itemized Brooklyn quote' },
+  repair: { kicker: 'Before you spend $6,500+', h2: 'Does your Brooklyn roof need replacing, or just a repair?' },
+  author: "is part of every job the company does across Brooklyn, Staten Island, Queens, Manhattan and the Bronx, including hundreds of Brooklyn brownstone, row house and townhouse roofs. Prices start from the company's average Brooklyn price; totals by size and building type are calculated from it.",
+};

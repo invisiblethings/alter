@@ -9,7 +9,7 @@ intro: "New York City is hard on roofs: nor'easters, freeze-thaw winters, hot su
 image: "/wp-content/uploads/2024/04/NYC-Roofs-From-Above.jpg"
 imageAlt: "Aerial view of New York City rooftops"
 published: "2024-10-07"
-modified: "2026-10-26"
+modified: "2026-12-25"
 answer: "Most roof repairs in NYC cost <strong>$300–$1,200</strong>. The most common problems are failed flashing at chimneys and walls, wind-damaged shingles, open seams and ponding on flat roofs, and leaking skylights. Repair when the roof is under ~15 years old and the damage is localized; hire a contractor with an active NYC DCWP license."
 takeaways:
   - "Most repairs: <strong>$300–$1,200</strong>; storm or deck damage up to about $3,500."
@@ -86,7 +86,7 @@ Repair when the roof is **under about 15 years old**, the damage is **localized*
 
 Ask how they find leaks. A roofer who uses an infrared (thermal imaging) camera can see hidden moisture in the roof and ceilings, which means fewer guesses and fewer repeat visits. We use one on every leak call.
 
-- **Licensed:** an active NYC DCWP Home Improvement Contractor license
+- **Licensed:** an active [NYC DCWP Home Improvement Contractor license](https://www.nyc.gov/site/dca/consumers/shopping-services-home-improvement.page)
 - **Insured:** liability and workers' compensation; ask for certificates
 - **Written contract:** required in NYC for home improvement work over $200
 - **Explains the cause:** a good roofer shows you photos of what's wrong

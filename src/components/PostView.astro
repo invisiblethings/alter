@@ -2,6 +2,7 @@
 import { thumb } from '../lib/thumb';
 import Icon from './Icon.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
+import LeadCalculator from './LeadCalculator.astro';
 import Estimator from './Estimator.astro';
 import Faq from './Faq.astro';
 import FinalCta from './FinalCta.astro';
@@ -16,6 +17,8 @@ const mins = readTime(entry);
 const related = (await posts()).filter((p) => p.data.path !== d.path && !d.related.includes(p.data.path)).slice(0, 3);
 const relatedPinned = (await posts()).filter((p) => d.related.includes(p.data.path));
 const more = [...relatedPinned, ...related].slice(0, 3);
+// The calculator goes where the article has <div data-calc-slot></div>.
+const [before, after = ''] = html.split(/<div data-calc-slot[^>]*>\s*<\/div>/);
 ---
 <section class="ghero">
   <div class="wrap">
@@ -48,7 +51,13 @@ const more = [...relatedPinned, ...related].slice(0, 3);
         </details>
       )}
       {d.estimator && <section id="Roof_Replacement_Cost_Calculator" style="margin:0 0 2.5rem"><Estimator heading="h2" /></section>}
-      <div class="prose" set:html={html} />
+      {d.calculator ? (
+        <Fragment>
+          <div class="prose" set:html={before} />
+          <div class="post-calc"><LeadCalculator area="Staten Island" start="flat" material={d.calculator} id="pcalc" pickArea /></div>
+          <div class="prose" set:html={after} />
+        </Fragment>
+      ) : <div class="prose" set:html={html} />}
 
       <aside class="callout" aria-label="Free estimate">
         <div><h2>Want a real number for your roof?</h2><p>Free inspection and a written estimate from a family-owned Staten Island roofer. No pressure.</p></div>
@@ -94,3 +103,9 @@ const more = [...relatedPinned, ...related].slice(0, 3);
 </section>
 
 <FinalCta />
+
+
+<style>
+  .post-calc { margin: 2rem 0 2.5rem; }
+  .post-calc :global(.calc-form) { grid-template-columns: minmax(0, 1fr); }
+</style>

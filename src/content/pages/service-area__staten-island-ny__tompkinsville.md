@@ -52,7 +52,7 @@ faq:
   - q: "How long does a flat roof replacement take?"
     a: "Most flat roofs on two- and three-family houses are replaced in one to two days, depending on size, the number of old layers and how much wet insulation or rotted decking we find. We keep the roof watertight at the end of every day."
 published: "2026-11-29"
-modified: "2026-11-30"
+modified: "2026-12-25"
 ---
 ## Tompkinsville buildings and their roofs
 
@@ -78,7 +78,7 @@ Mixed-use buildings along Bay Street and Victory Boulevard have flat roofs with 
 - **Clogged drains and scuppers.** Cleared and repaired so the roof drains after every storm.
 - **Wet insulation.** Found with an infrared (thermal imaging) camera and replaced, so the new roof isn't laid over hidden water.
 
-Not sure whether your flat roof needs a repair or a new roof? Read our guide to [flat roof repair vs. replacement](/flat-roof-repair-and-replacement-in-nyc/).
+Not sure whether your flat roof needs a repair or a new roof? Read our guide to [flat roof repair vs. replacement](/flat-roof-repair-and-replacement-in-nyc/), or see sizes and prices in our [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
 ## For landlords and building owners
 

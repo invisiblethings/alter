@@ -2,14 +2,14 @@
 path: "/service-area/staten-island-ny/tottenville/"
 template: location
 seoTitle: "Roofer in Tottenville, Staten Island | Alter Phase Roofing"
-description: "Roof repair and roof replacement in Tottenville, Staten Island (10307). Wind-rated shingles and flashing built for the waterfront. Free inspection."
+description: "Tottenville, Staten Island roofer (10307) for old houses and newer builds. Storm-ready shingle roofs by the water, repairs and free inspections."
 kicker: "Tottenville · Staten Island 10307"
 h1: "Roof repair and replacement in Tottenville, Staten Island"
-intro: "Tottenville sits at the very southern tip of New York, between Raritan Bay and the Arthur Kill. Wind, rain and salt air off the water are hard on roofs here, and we build every roof to handle them."
+intro: "Tottenville has two kinds of houses: ones from before the war and ones from the last few decades. They sit on the same windy point, but their roofs need different things."
 highlights:
-  - "Wind-rated shingles and ice-and-water shield for the waterfront"
-  - "Older homes and post-Sandy rebuilds alike"
-  - "Free inspection with photos and an infrared leak scan"
+  - "Old houses and newer builds across ZIP 10307"
+  - "Storm-ready details for wind-driven rain"
+  - "Free inspection with photos after a storm"
 service: "Roofing"
 area: "Staten Island"
 neighborhood: "Tottenville"
@@ -17,7 +17,7 @@ wizard: "Roof replacement"
 prices: ["pitched", "repairs"]
 image: "/wp-content/uploads/2025/04/New-roof-replacement-in-Staten-Island.jpg"
 imageAlt: "New roof replacement by Alter Phase Roofing Contracting on Staten Island"
-answer: "Alter Phase Roofing Contracting repairs and replaces roofs in Tottenville, Staten Island (ZIP 10307). Homes near Raritan Bay and the Arthur Kill take strong wind and salt air, so we install wind-rated architectural shingles with ice-and-water shield at the edges. Most repairs cost <strong>$300–$1,200</strong> and shingle roofs cost <strong>$3–$10 per sq ft</strong> installed."
+answer: "Alter Phase Roofing Contracting repairs and replaces roofs in Tottenville, Staten Island (ZIP 10307). Most repairs cost <strong>$300–$1,200</strong>, storm-damaged sections with new decking <strong>$1,500–$3,500</strong>, and a 2,000 sq ft shingle roof about <strong>$6,000–$20,000</strong>. Near the water we use wind-rated shingles, ice-and-water shield and new metal flashing."
 projects:
   - title: "New roof replacement"
     location: "Staten Island, NY"
@@ -39,55 +39,57 @@ related:
   - "/residential-roofing/roof-inspections/"
   - "/all-seasons-roofing-staten-island/"
 faq:
-  - q: "Do you work in Tottenville?"
-    a: "Yes. We repair and replace roofs all over Tottenville (ZIP 10307), from the waterfront blocks to the streets around Main Street and Amboy Road, and we answer emergency leak calls 24/7."
-  - q: "What's the best roof for a Tottenville home near the water?"
-    a: "Wind-rated architectural asphalt shingles installed to the manufacturer's high-wind specifications, with ice-and-water shield at the eaves and valleys and new metal flashing. That combination handles wind-driven rain off the bay far better than a basic roof."
-  - q: "My home was rebuilt after Hurricane Sandy. Does the roof need checking?"
-    a: "Many Tottenville homes were repaired or rebuilt after Sandy in 2012, so those roofs are now more than ten years old. A free inspection after a strong storm is worth it: we check the shingles, flashing and seals and photograph anything that needs attention."
-  - q: "Can you repair the roof on an older Tottenville house?"
-    a: "Yes. Older homes often have steeper roofs, dormers and chimneys, and the flashing around them is where leaks start. We repair what can be saved and tell you honestly when a section needs replacing."
-  - q: "How much does a new roof cost in Tottenville?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island, and most full replacements land between $5,500 and $30,000, depending mostly on size. Steep or complex roofs cost more. You get an exact written price after a free inspection."
+  - q: "What makes a shingle roof storm-ready?"
+    a: "Wind-rated architectural shingles, the nailing pattern the manufacturer calls for in high wind, a sealed starter strip along the edges, ice-and-water shield at the eaves and valleys, and metal drip edge. Most wind damage starts at an edge, so that's where the details count."
+  - q: "My house was built in the 1990s. Is the roof due?"
+    a: "If it's the original roof, very likely. Asphalt shingles last about 20–30 years, and less when they face open water. Get it inspected before the next storm season, even if it isn't leaking."
+  - q: "Can you work on an older Tottenville house without spoiling its look?"
+    a: "Yes. We keep the roof lines, porch details and trim, choose a shingle that suits the house, and rebuild the flashing at chimneys and dormers in metal instead of tar."
+  - q: "Should I check my roof after every big storm?"
+    a: "Look from the ground after any storm that brings down branches. If you see missing or lifted shingles, bent flashing or a new ceiling stain, call for a free inspection. We take dated photos you can use for an insurance claim."
+  - q: "My home was rebuilt after Hurricane Sandy. How is that roof doing?"
+    a: "A roof from 2013 or 2014 is now over ten years old, so it should still have life in it. The first things to go near salt water are the metal parts: flashing, vents, fasteners. An inspection catches those before they leak."
 published: "2026-11-11"
-modified: "2026-11-11"
+modified: "2026-12-25"
 ---
-## Roofing in Tottenville: what we see on these homes
+## Two Tottenvilles, two kinds of roof
 
-Tottenville is the southernmost neighborhood in New York City. It's bounded by Page Avenue on the east, Raritan Bay on the south and the Arthur Kill on the west, and Ward's Point in Conference House Park is the southernmost point in New York State. That waterfront location is great for living and hard on roofs.
+City property records for ZIP 10307 show an unusual gap. About **a quarter of homes were built before 1940** and about **two thirds since 1980**, with little in between ([NYC PLUTO data](https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks); some years are estimates). Which side you're on tells us a lot before we climb up.
 
-### Wind and salt air off the water
+### If your house is from before 1940
 
-Storms come in off Raritan Bay with wind-driven rain that pushes water under loose shingles and lifted flashing. Salt air corrodes metal flashing, vents and fasteners faster than inland. We use wind-rated architectural shingles installed to the manufacturer's high-wind specifications, ice-and-water shield at the eaves and valleys, and new metal flashing.
+Expect steep slopes, porches, dormers and brick chimneys, over plank boards instead of plywood. Problems usually start at a joint: tar smeared over old flashing, a porch roof pulling away, boards that no longer hold a nail. We strip it to the boards, replace the bad ones and rebuild the flashing in metal.
 
-### Homes rebuilt after Hurricane Sandy
+### If your house was built since 1980
 
-Hurricane Sandy hit Tottenville's waterfront hard in 2012, and many homes were repaired or rebuilt afterward. Those roofs are now more than ten years old, and a free inspection after a strong storm is the easiest way to catch a problem early.
+The roof is plywood and shingles, often with several gables and skylights. Homes from the 1980s and 1990s are at or past the 20 to 30 years shingles last. About 4 in 10 homes in the ZIP are two-families, so many have a second, lower roof over a rear extension that ages faster than the main one.
 
-### Older homes with character
+## Built for the end of the island
 
-Some of Tottenville's houses are much older, with steep roofs, dormers, porches and chimneys. Each of those joints needs proper flashing, and that's where we find most leaks on older homes.
+Tottenville is the southernmost neighborhood in New York City, with Raritan Bay on one side and the Arthur Kill on the other. Wind arrives with nothing in front of it, and rain comes sideways. On every roof near the water we use:
 
-## Roofing services in Tottenville
+- **Wind-rated architectural shingles,** nailed to the manufacturer's high-wind pattern
+- **A sealed starter course** on eaves and rakes, where wind gets its first grip
+- **Ice-and-water shield** at eaves, valleys, chimneys and skylights
+- **New drip edge and flashing,** because salt air eats the old metal
+- **Balanced attic vents** that keep out wind-driven rain
 
-- **Roof repair.** Storm damage, lifted shingles, flashing and chimney leaks. Most repairs cost $300–$1,200. See [roof repair](/roof-repair/).
-- **Emergency repair, 24/7.** Same-day tarping when water is coming in. See [emergency roof repair](/roof-repair/emergency-service/).
-- **Roof replacement.** Full tear-off, wind-rated shingles and new flashing, usually in one day. See [roof replacement](/residential-roofing/roof-replacement/).
-- **Roof inspections.** A free check with photos, plus an infrared scan for hidden moisture. See [roof inspections](/residential-roofing/roof-inspections/).
-- **Gutters.** Seamless gutters sized to carry heavy storm runoff away from the house. See [gutters](/siding-gutter/gutter-installation-repair/).
+## After a storm: a two-minute check
 
-## What a roof costs in Tottenville
+From the ground, look for shingles in the yard, dark patches where a shingle used to be, bent edge metal, and gutters pulled off the fascia. Inside, look at the ceilings upstairs and the attic around the chimney. If something's wrong, we can [tarp it the same day](/roof-repair/emergency-service/) and price the repair after the weather clears. Homeowners insurance often covers sudden wind damage, not wear; ask your insurer about your policy.
 
-Tottenville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$5,500 and $30,000**, depending mostly on size. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
+## What Tottenville jobs cost
 
-## Why Tottenville homeowners call Alter Phase Roofing Contracting
+- **Lifted or missing shingles:** $350–$800
+- **Flashing replacement:** $450–$900
+- **Storm-damaged section with new decking:** $1,500–$3,500
+- **New 1,500 sq ft shingle roof:** $5,500–$15,000
+- **New 2,000 sq ft shingle roof:** $6,000–$20,000
 
-- **Based on Staten Island.** We're a family-owned roofer at 61 Appleby Ave, so Tottenville is a short drive, not a trip over the bridge.
-- **The owner is on every job.** Marke, the owner, is part of every job, and our own crew does the work.
-- **Leaks found, not guessed.** We trace leaks with an infrared (thermal imaging) camera and show you photos of the source.
-- **Most new roofs in one day.** Tear-off to cleanup, with up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
-- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews.
+Roof totals are estimates at $3–$10 per sq ft installed, with a $5,500 minimum. Use the calculator in our [Staten Island roof cost guide](/roof-replacement-cost-staten-island/) for your size.
 
-## More Staten Island neighborhoods near Tottenville
+## Local, licensed and on the job
 
-We work all over Staten Island from our base at 61 Appleby Ave. See our pages for [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/), [Stapleton](/service-area/staten-island-ny/stapleton/), [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Great Kills](/service-area/staten-island-ny/great-kills/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/) and [Huguenot](/service-area/staten-island-ny/huguenot/), or [all of Staten Island](/service-area/staten-island-ny/).
+We're a family-owned roofer on Staten Island, so a call from Tottenville never waits on bridge traffic. The owner, Marke, is part of every job. GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, 5.0 stars from 163 reviews. Start with a [roof inspection](/residential-roofing/roof-inspections/) or go straight to [roof replacement](/residential-roofing/roof-replacement/).
+
+Up the South Shore we work in [Huguenot](/service-area/staten-island-ny/huguenot/), [Annadale](/service-area/staten-island-ny/annadale/), [Eltingville](/service-area/staten-island-ny/eltingville/) and [Great Kills](/service-area/staten-island-ny/great-kills/). We also cover [New Springville](/service-area/staten-island-ny/new-springville/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Stapleton](/service-area/staten-island-ny/stapleton/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/) and [St. George](/service-area/staten-island-ny/st-george/) and [the rest of Staten Island](/service-area/staten-island-ny/).

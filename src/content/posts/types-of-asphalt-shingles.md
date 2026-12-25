@@ -9,7 +9,7 @@ intro: "Almost every pitched roof on Staten Island and in Queens is asphalt shin
 image: "/wp-content/uploads/2024/06/Types-of-Asphalt-Shingles-GAF-Alterphaseroofing.webp"
 imageAlt: "Types of asphalt shingles by GAF"
 published: "2024-05-16"
-modified: "2026-10-26"
+modified: "2026-12-25"
 categories: [13, 1]
 answer: "There are three types of asphalt shingles: <strong>3-tab</strong> (flat, single-layer, cheapest, shortest life), <strong>architectural</strong> or dimensional (two laminated layers, better wind resistance, the most popular choice) and <strong>luxury</strong> or designer (extra-thick, mimics slate or shake, highest cost). For most New York homes, architectural shingles are the best value."
 takeaways:
@@ -81,4 +81,4 @@ For almost every pitched-roof home on Staten Island, in Queens or in southern Br
 
 A shingle roof is a system. What's under the shingles decides how long it lasts: solid [roof sheathing](/roof-sheathing-explained/), synthetic underlayment, ice and water protection at eaves and valleys, proper ventilation, and new flashing. As a GAF Master Elite® contractor, we install complete GAF systems, which is what qualifies a roof for GAF's enhanced warranties.
 
-Compare shingles with metal, slate and flat roof options in our [best roofing materials guide](/top-roofing-materials-for-homes-in-new-york/), or see prices in the [NYC roof cost guide](/roof-replacement-guide-nyc/).
+Compare shingles with metal, slate and flat roof options in our [best roofing materials guide](/top-roofing-materials-for-homes-in-new-york/), or see prices in the [Staten Island roof cost guide](/roof-replacement-cost-staten-island/). One rule to know before you pick a color: NYC sets a [minimum reflectance for new and replacement roofs](https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter15_RoofsRooftopsWBwm.pdf), including shingles, so ask your roofer for a product that meets it.

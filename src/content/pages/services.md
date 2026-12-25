@@ -32,7 +32,7 @@ faq:
     a: "After a free on-site inspection, you usually get a written, itemized estimate within 24 hours."
   - q: "Do you use subcontractors?"
     a: "No. Our own crew does the work, and owner Marke is part of every job."
-modified: "2026-11-11"
+modified: "2026-12-25"
 ---
 ## Roofing for your home
 
@@ -94,7 +94,7 @@ Board-ready proposals, multi-building bids and inspection programs.
 
 ## What it costs
 
-Prices depend on your roof, but you shouldn't have to guess. Most repairs on Staten Island run $300–$1,200. Asphalt shingle roofs cost $3–$10 per sq ft installed, and a typical 1,000 sq ft flat roof runs $5,000–$13,000. See the [roof replacement cost guide](/roof-replacement-guide-nyc/) and the [roof leak repair cost guide](/cost-to-repair-roof-leak/) for the details.
+Prices depend on your roof, but you shouldn't have to guess. Most repairs on Staten Island run $300–$1,200. Asphalt shingle roofs cost $3–$10 per sq ft installed, and a typical 1,000 sq ft flat roof runs $5,000–$13,000. See the [Staten Island roof cost guide](/roof-replacement-cost-staten-island/) and the [roof leak repair cost guide](/cost-to-repair-roof-leak/) for the details.
 
 ## Why Staten Island homeowners pick us
 

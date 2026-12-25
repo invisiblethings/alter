@@ -49,6 +49,8 @@ const posts = defineCollection({
     ...base,
     template: z.literal('post').default('post'),
     cardTitle: z.string().optional(),
+    // flat-roof system preselected in the calculator shown at <div data-calc-slot>
+    calculator: z.enum(['epdm', 'tpo', 'modbit', 'pvc']).optional(),
     // 'hybrid': guide that also sells the service (GuideHybridView).
     layout: z.enum(['article', 'hybrid', 'leak', 'borough-cost']).default('article'),
     takeaways: z.array(z.string()).default([]),

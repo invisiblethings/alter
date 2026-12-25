@@ -2,13 +2,13 @@
 path: "/service-area/staten-island-ny/new-springville/"
 template: location
 seoTitle: "Roofer in New Springville, Staten Island | Alter Phase"
-description: "Roof repair and roof replacement in New Springville, Staten Island (10314). Family-owned local roofer, most new roofs in one day. Free inspection."
+description: "Roofer in New Springville, Staten Island (10314) for townhouses, attached homes and high-ranches. One-unit roof replacement, HOA paperwork, free inspection."
 kicker: "New Springville · Staten Island 10314"
 h1: "Roof repair and replacement in New Springville, Staten Island"
-intro: "New Springville's houses, townhouses and high-ranches are now on their second or third roof. We're a family-owned Staten Island roofer, a few minutes away, and most of our new roofs are finished in one day."
+intro: "In New Springville, your roof often touches your neighbor's. We replace one unit in a row, seal it into the roofs on both sides and handle the HOA paperwork."
 highlights:
-  - "Townhouses, high-ranches and detached homes in ZIP 10314"
-  - "Most roof replacements finished in <strong>one day</strong>"
+  - "Attached and semi-attached homes: one unit or the whole row"
+  - "HOA scope, insurance certificates and photos provided"
   - "Free inspection with photos and an infrared leak scan"
 service: "Roofing"
 area: "Staten Island"
@@ -17,7 +17,7 @@ wizard: "Roof replacement"
 prices: ["pitched", "repairs"]
 image: "/wp-content/uploads/2025/05/New-Roof-10314-Staten-Island-NY.jpg"
 imageAlt: "New architectural shingle roof installed by Alter Phase Roofing Contracting in Staten Island, NY 10314"
-answer: "Alter Phase Roofing Contracting repairs and replaces roofs in New Springville, Staten Island (ZIP 10314). Most roof repairs cost <strong>$300–$1,200</strong>, asphalt shingle roofs cost <strong>$3–$10 per sq ft</strong> installed, and most new roofs are finished in one day. Every job starts with a free inspection with photos."
+answer: "Alter Phase Roofing Contracting repairs and replaces roofs in New Springville, Staten Island (ZIP 10314), including single units in attached rows. Most repairs cost <strong>$300–$1,200</strong>. A 900 to 1,200 sq ft townhouse roof costs about <strong>$5,500–$12,000</strong> in asphalt shingles, with tear-off. Every job starts with a free inspection with photos."
 projects:
   - title: "New architectural shingle roof"
     location: "Staten Island, NY 10314"
@@ -39,56 +39,53 @@ related:
   - "/residential-roofing/skylight-installation-repair/"
   - "/siding-gutter/gutter-installation-repair/"
 faq:
-  - q: "Do you work in New Springville?"
-    a: "Yes. New Springville is in the middle of Staten Island, a short drive from our base at 61 Appleby Ave. We repair and replace roofs on houses, townhouses and high-ranches all over ZIP 10314, and we answer emergency leak calls 24/7."
-  - q: "How much does a new roof cost in New Springville?"
-    a: "Asphalt shingle roofs cost $3–$10 per sq ft installed, the same as the rest of Staten Island, and most full replacements land between $5,500 and $30,000, depending mostly on size. A townhouse roof is usually at the lower end and a large detached house at the higher end. You get an exact written price after a free inspection."
-  - q: "Can you replace one townhouse roof in a row?"
-    a: "Yes. We replace a single unit's roof and tie the new shingles and flashing into the neighboring roofs on both sides, so water can't get in at the seams. Ask your HOA first if your development has rules about shingle color."
+  - q: "Can you replace just my roof in an attached row?"
+    a: "Yes. We tear off your section only, protect the roofs on both sides, and flash or weave the new shingles into them at the shared lines. You get photos of both joints when we're done."
+  - q: "Who pays for the roof in a townhouse development?"
+    a: "It depends on your HOA or condo documents. In some developments the association owns the roofs, in others each owner does. Check the bylaws or ask the managing agent before you sign anything. We can send the scope and insurance certificates they ask for."
+  - q: "Do my new shingles have to match my neighbors'?"
+    a: "Some associations require a specific color or style, so ask first. We bring samples and match as closely as current shingle colors allow. Older shingles will have faded, so a new roof always looks a little fresher."
   - q: "Why does my high-ranch leak where the flat roof meets the shingles?"
-    a: "That joint is the classic leak spot on high-ranch homes: water runs off the pitched roof onto the low-slope section and gets under the edge. We rebuild the transition with new flashing and membrane, and check the flat section for ponding while we're there."
-  - q: "How long does a roof replacement take in New Springville?"
-    a: "Most homes are finished in a single day, including tear-off and cleanup. Larger roofs or roofs that need deck repairs can take a second day."
+    a: "Water runs off the pitched roof onto the low-slope section and can back up under the shingles there. The fix is membrane that runs up under the shingles, new flashing at the joint and a clear path for the water to drain."
+  - q: "Can the whole row be done together?"
+    a: "Yes, and it's often the cleaner job: fewer joints between old and new roofing, one setup and one cleanup. We still give each owner a separate written price."
 published: "2026-11-11"
-modified: "2026-11-11"
+modified: "2026-12-25"
 ---
-## Roofing in New Springville: what we see on these homes
+## A neighborhood of shared roofs
 
-New Springville sits in the middle of Staten Island, around the Staten Island Mall and Richmond Avenue. Much of its housing went up in the decades after the Verrazzano-Narrows Bridge opened in 1964, which means many original roofs have already been replaced once and the replacements are now reaching the end of their life.
+New Springville and the blocks around it filled in after the Verrazzano-Narrows Bridge opened in 1964. In city property records for New Springville, Willowbrook, Bulls Head and Travis, about **8 in 10 homes date from 1965 to 1999**, and nearly half are one-family semi-attached or attached houses ([NYC PLUTO data](https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks); some years are estimates). Two things follow from that. Many roofs are on their second set of shingles, and a lot of them share an edge with the house next door.
 
-### Townhouses and attached rows
+## How we replace one roof in a row
 
-Many New Springville developments are rows of attached townhouses. The roofs share edges with the neighbors, so the flashing where your roof meets the next unit is where most leaks start. We replace one unit at a time and seal it properly into the roofs on either side.
+1. **Check the shared lines.** We photograph both edges and the condition of the neighbors' shingles, so there's no argument later about what was there.
+2. **Give notice.** Your neighbors and the association know the date, where the truck goes and when we'll be done.
+3. **Strip only your section.** The old roof is cut cleanly at the line and the roofs next door are covered.
+4. **Fix the deck.** Soft plywood is replaced at the per-sheet price in your estimate.
+5. **Tie it in.** New underlayment, flashing and shingles are joined to the neighbors' roofs, not just caulked to them.
+6. **Clean up and document.** Magnet sweep on all sides, then photos of both joints for you and the HOA.
 
-### High-ranch homes
+Most single units are finished in one day.
 
-High-ranches often have a low-slope or flat section over the garage next to a pitched shingle roof. The joint between the two is the most common leak we fix in the area, and we rebuild it with new flashing and membrane.
+## If you have an HOA or condo board
 
-### Detached and semi-detached houses
+Read the bylaws before you collect quotes. You want to know who owns the roof, whether a color is required and what paperwork the board needs. We provide a written scope, a certificate of insurance naming the association, our license and photos. Boards planning several buildings can start with our page for [property managers and HOAs](/property-managers/).
 
-Colonials, capes and split-levels with asphalt shingle roofs. After 20 years, curling shingles, granules in the gutters and worn pipe boots are the usual signs it's time for a new roof.
+## High-ranches and two-families
 
-## Roofing services in New Springville
+About 4 in 10 homes in this area are two-families, and many houses mix a pitched shingle roof with a low-slope section over a garage or extension. The two need different materials. Shingles don't belong on a nearly flat section, so we use [EPDM, TPO or modified bitumen](/flat-roofing/) there and run it up under the shingles where they meet.
 
-- **Roof repair.** Leaks, missing shingles, flashing and pipe boots. Most repairs cost $300–$1,200. See [roof repair](/roof-repair/).
-- **Roof replacement.** Full tear-off, new underlayment and flashing, and GAF architectural shingles, usually in one day. See [roof replacement](/residential-roofing/roof-replacement/).
-- **Flat roofs over garages and extensions.** EPDM, TPO and modified bitumen. See [flat roofing](/flat-roofing/).
-- **Skylights.** Leaking skylights resealed, reflashed or replaced. See [skylight repair](/residential-roofing/skylight-installation-repair/).
-- **Gutters.** Seamless gutters and guards, often done with the roof. See [gutters](/siding-gutter/gutter-installation-repair/).
-- **Free inspections.** Photos of the whole roof and an infrared scan for hidden moisture.
+## What it costs
 
-## What a roof costs in New Springville
+- **Townhouse, 900 sq ft of roof:** about $5,500–$9,000
+- **Semi-attached, 1,200 sq ft:** about $5,500–$12,000
+- **Detached, 1,800 sq ft:** about $5,500–$18,000
+- **Leak or flashing repair:** most cost $300–$1,200
 
-New Springville uses the same Staten Island prices as the rest of the island. Most roof repairs cost **$300–$1,200**, and asphalt shingle roofs cost **$3–$10 per sq ft** installed, so most full replacements on Staten Island land between **$5,500 and $30,000**, depending mostly on size. Your exact price depends on the size and pitch of the roof, how many layers come off and the condition of the deck. You get it in writing, usually within 24 hours of a free inspection. See the full [roof replacement cost guide](/roof-replacement-guide-nyc/) or [what a leak repair costs](/cost-to-repair-roof-leak/).
+These are shingle roof estimates at $3–$10 per sq ft installed, with a $5,500 minimum for a full roof. See more sizes in our [Staten Island roof cost guide](/roof-replacement-cost-staten-island/).
 
-## Why New Springville homeowners call Alter Phase Roofing Contracting
+## Your roofer in 10314
 
-- **Based on Staten Island.** We're a family-owned roofer at 61 Appleby Ave, so New Springville is a short drive, not a trip over the bridge.
-- **The owner is on every job.** Marke, the owner, is part of every job, and our own crew does the work.
-- **Leaks found, not guessed.** We trace leaks with an infrared (thermal imaging) camera and show you photos of the source.
-- **Most new roofs in one day.** Tear-off to cleanup, with up to 50-year GAF warranties and up to 25 years on our workmanship, in writing.
-- **Credentials you can check.** GAF Master Elite®, BBB Accredited, NYC DCWP license #2129904-DCWP, rated 5.0 stars from 163 reviews.
+We're family-owned, based at 61 Appleby Ave on Staten Island, and the owner, Marke, is part of every job. GAF Master Elite® contractor, NYC DCWP license #2129904-DCWP, BBB Accredited, 5.0 stars across 163 reviews. Need only a small fix? See [roof repair](/roof-repair/).
 
-## More Staten Island neighborhoods near New Springville
-
-We work all over Staten Island from our base at 61 Appleby Ave. See our pages for [St. George](/service-area/staten-island-ny/st-george/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/), [Stapleton](/service-area/staten-island-ny/stapleton/), [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Great Kills](/service-area/staten-island-ny/great-kills/), [Eltingville](/service-area/staten-island-ny/eltingville/), [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/) and [Tottenville](/service-area/staten-island-ny/tottenville/), or [all of Staten Island](/service-area/staten-island-ny/).
+Nearby, we cover [Todt Hill](/service-area/staten-island-ny/todt-hill/), [Great Kills](/service-area/staten-island-ny/great-kills/) and [Eltingville](/service-area/staten-island-ny/eltingville/). Farther out: [Annadale](/service-area/staten-island-ny/annadale/), [Huguenot](/service-area/staten-island-ny/huguenot/), [Tottenville](/service-area/staten-island-ny/tottenville/), [Arrochar](/service-area/staten-island-ny/arrochar/), [Stapleton](/service-area/staten-island-ny/stapleton/), [Tompkinsville](/service-area/staten-island-ny/tompkinsville/) and [St. George](/service-area/staten-island-ny/st-george/), plus the rest of [Staten Island](/service-area/staten-island-ny/).
